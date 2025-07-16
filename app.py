@@ -5,7 +5,3 @@ app = Flask(__name__)
 @app.route('/')
 def index():
     return render_template('index.html')
-
-@app.route('/assets/index_bg.png')
-def index_bg():
-    return None
