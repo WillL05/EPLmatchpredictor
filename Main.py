@@ -61,9 +61,25 @@ def get_data():
             dicts.update({"HT_score":HT_score})
             dicts.update({"FT_score":FT_score})
             #print(dicts)
-            print(json.dumps(data, indent=2))
-            all_data.append(dicts)     
+            all_data.append(dicts.copy())     
                   
-            
+def percentage_win():
+    win_count = 0
+    for x in range(0,len(all_data),1):
+        home_team = all_data[x]["home_team"]
+        hm_tm_list = [*home_team[1].items()]
+        win_bool = hm_tm_list[3] 
+        if(win_bool[1] == True):
+            win_count += 1
+        else:
+            pass
+    win_percent = win_count / len(all_data)
+    win_percent = win_percent * 100
+    return win_percent
+
+
+
+
 get_data()
-print(all_data)
+win_percent = percentage_win()
+print(win_percent,"%")
