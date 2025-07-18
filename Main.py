@@ -15,8 +15,8 @@ dicts = {
     "FT_score":""
 }
 
-def get_data():
-    #url = "https://v3.football.api-sports.io/fixtures/headtohead?h2h=36-35"
+def get_h2h_data():
+    #url = "https://v3.football.api-sports.io/fixtures/headtohead?h2h={home_team_id}-{away_team_id}"
     #headers = {
     #    "x-rapidapi-host": "v3.football.api-sports.io",
     #    "x-rapidapi-key": api_key
@@ -77,9 +77,29 @@ def percentage_win():
     win_percent = win_percent * 100
     return win_percent
 
+def home_team_data(home_team_id):
+    #url = f"https://v3.football.api-sports.io/teams/statistics?league=39&season=2021&team={home_team_id}&date=2025-07-19"
+    #headers = {
+    #    "x-rapidapi-host": "v3.football.api-sports.io",
+    #    "x-rapidapi-key": api_key
+    #}
+    #response = requests.get(url, headers=headers)
+    #if response.status_code == 200 :
+    #    data = response.json()
+    #    print(json.dumps(data, indent=2))
+    #    for i in range(0,0,1):
+    #        print("for loop",data[i])    
+    #else:
+    #    print(f"Error {response.status_code}: {response.text}")
+    with open('home_team.json','r') as file:
+        home_team_data = json.load(file)
+    
+    home_team_data = [*home_team_data.items()]
+    print(type(home_team_data))
+    pass
 
 
-
-get_data()
+get_h2h_data()
 win_percent = percentage_win()
 print(win_percent,"%")
+home_team_data(35)
