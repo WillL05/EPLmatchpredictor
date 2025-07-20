@@ -60,7 +60,7 @@ body .content {
   display: flex;
   width: 1200px;
   height: auto;
-  border: solid 2px rgb(255, 255, 255);
+  /* border: solid 2px rgb(255, 255, 255); */
   margin: auto;
 }
 
@@ -122,7 +122,7 @@ body .content {
   background-color: #ffffff28;
 }
 
-.dropdown > .dropdown-btn:focus + .dropdown-list {
+.dropdown.active > .dropdown-btn + .dropdown-list {
   opacity: 1;
   pointer-events: auto;
 }
