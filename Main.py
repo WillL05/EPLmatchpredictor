@@ -78,25 +78,28 @@ def percentage_win():
     return win_percent
 
 def home_team_data(home_team_id):
-    #url = f"https://v3.football.api-sports.io/teams/statistics?league=39&season=2021&team={home_team_id}&date=2025-07-19"
+    #url = f"https://v3.football.api-sports.io/teams/statistics?league=39&season=2021&team=35&date=2025-07-20"
     #headers = {
     #    "x-rapidapi-host": "v3.football.api-sports.io",
     #    "x-rapidapi-key": api_key
     #}
     #response = requests.get(url, headers=headers)
     #if response.status_code == 200 :
-    #    data = response.json()
-    #    print(json.dumps(data, indent=2))
-    #    for i in range(0,0,1):
-    #        print("for loop",data[i])    
+    #    home_team_data = response.json()
+           
     #else:
     #    print(f"Error {response.status_code}: {response.text}")
+
     with open('home_team.json','r') as file:
         home_team_data = json.load(file)
     
     home_team_data = [*home_team_data.items()]
-    print(type(home_team_data))
-    pass
+    #print(type(home_team_data[5][1]))
+    home_team_data = [*home_team_data[5][1].items()]
+    #print(home_team_data[2])
+    form = home_team_data[2]
+    
+    
 
 
 get_h2h_data()
