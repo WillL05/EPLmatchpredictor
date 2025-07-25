@@ -1,6 +1,8 @@
 /* importing google fonts */
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
 
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+
 body {
   position: relative;
   width: 100vw;
@@ -58,7 +60,6 @@ body .content {
 
 #predictor {
   display: flex;
-  width: 1200px;
   height: auto;
   /* border: solid 2px rgb(255, 255, 255); */
   margin: auto;
@@ -66,6 +67,7 @@ body .content {
 
 .team {
   flex-grow: 0;
+  flex-shrink: 1;
   height: 350px;
   width: 300px;
   background-color: rgba(255, 255, 255, 0.051);
@@ -129,6 +131,22 @@ body .content {
   pointer-events: auto;
 }
 
-#predictions {
-  flex-grow: 2;
+.vs {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.vs > button {
+  font-size: 4rem;
+  font-family: "Audiowide";
+  color: white;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.vs > button:hover {
+  text-shadow: 0 0 6px white;
 }

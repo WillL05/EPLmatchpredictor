@@ -1,83 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EPLPredictor</title>
+<!-- prettier-ignore -->
+{% extends "base.html" %}
 
-    <link rel="stylesheet" href="styles/reset.css" />
-    <link rel="stylesheet" href="/static/stylesheets/styles.css" />
-  </head>
-  <body>
-    <div class="content">
-      <div id="predictor">
-        <div class="team" team-box>
-          <div class="dropdown" data-dropdown>
-            <button class="dropdown-btn" data-dropdown-btn>
-              Select a team
-            </button>
-            <ul class="dropdown-list">
-              <li>Arsenal</li>
-              <li>Aston Villa</li>
-              <li>Bournemouth</li>
-              <li>Brentford</li>
-              <li>Brighton</li>
-              <li>Burnley</li>
-              <li>Chelsea</li>
-              <li>Crystal Palace</li>
-              <li>Everton</li>
-              <li>Fulham</li>
-              <li>Leeds</li>
-              <li>Liverpool</li>
-              <li>Man City</li>
-              <li>Man Utd</li>
-              <li>Newcastle</li>
-              <li>Nott'm Forest</li>
-              <li>Sunderland</li>
-              <li>Spurs</li>
-              <li>West Ham</li>
-              <li>Wolves</li>
-            </ul>
-          </div>
-          <div id="team1-emblem">
-            <img src="{{team1_emblem}}" alt="" />
-          </div>
-        </div>
-        <div id="predictions"></div>
-        <div class="team" team-box>
-          <div class="dropdown" data-dropdown>
-            <button class="dropdown-btn" data-dropdown-btn>
-              Select a team
-            </button>
-            <ul class="dropdown-list">
-              <li>Arsenal</li>
-              <li>Aston Villa</li>
-              <li>Bournemouth</li>
-              <li>Brentford</li>
-              <li>Brighton</li>
-              <li>Burnley</li>
-              <li>Chelsea</li>
-              <li>Crystal Palace</li>
-              <li>Everton</li>
-              <li>Fulham</li>
-              <li>Leeds</li>
-              <li>Liverpool</li>
-              <li>Man City</li>
-              <li>Man Utd</li>
-              <li>Newcastle</li>
-              <li>Nott'm Forest</li>
-              <li>Sunderland</li>
-              <li>Spurs</li>
-              <li>West Ham</li>
-              <li>Wolves</li>
-            </ul>
-          </div>
-          <div id="team2-emblem">
-            <img src="{{team2_emblem}}" alt="" />
-          </div>
-        </div>
-      </div>
+{% block title %}EPLPredictor{% endblock %}
+
+{% block content %}
+<form action="POST" id="predictor">
+  <div class="team" style="order: 0">
+    <div class="dropdown" data-dropdown>
+      <button class="dropdown-btn" data-dropdown-btn name="team1" type="button">
+        Select a team
+      </button>
+      <ul class="dropdown-list">
+        <li>Arsenal</li>
+        <li>Aston Villa</li>
+        <li>Bournemouth</li>
+        <li>Brentford</li>
+        <li>Brighton</li>
+        <li>Burnley</li>
+        <li>Chelsea</li>
+        <li>Crystal Palace</li>
+        <li>Everton</li>
+        <li>Fulham</li>
+        <li>Leeds</li>
+        <li>Liverpool</li>
+        <li>Man City</li>
+        <li>Man Utd</li>
+        <li>Newcastle</li>
+        <li>Nott'm Forest</li>
+        <li>Sunderland</li>
+        <li>Spurs</li>
+        <li>West Ham</li>
+        <li>Wolves</li>
+      </ul>
     </div>
-    <script src="/static/scripts/main.js"></script>
-  </body>
-</html>
+  </div>
+  <div class="team" style="order: 2">
+    <div class="dropdown" data-dropdown>
+      <button class="dropdown-btn" data-dropdown-btn name="team2" type="button">
+        Select a team
+      </button>
+      <ul class="dropdown-list">
+        <li>Arsenal</li>
+        <li>Aston Villa</li>
+        <li>Bournemouth</li>
+        <li>Brentford</li>
+        <li>Brighton</li>
+        <li>Burnley</li>
+        <li>Chelsea</li>
+        <li>Crystal Palace</li>
+        <li>Everton</li>
+        <li>Fulham</li>
+        <li>Leeds</li>
+        <li>Liverpool</li>
+        <li>Man City</li>
+        <li>Man Utd</li>
+        <li>Newcastle</li>
+        <li>Nott'm Forest</li>
+        <li>Sunderland</li>
+        <li>Spurs</li>
+        <li>West Ham</li>
+        <li>Wolves</li>
+      </ul>
+    </div>
+  </div>
+  <div class="vs" style="order: 1">
+    <button type="submit">VS</button>
+  </div>
+</form>
+{% endblock %}
