@@ -78,26 +78,37 @@ def percentage_win():
     return win_percent
 
 def home_team_data(home_team_id):
-    #url = f"https://v3.football.api-sports.io/teams/statistics?league=39&season=2021&team=35&date=2025-07-20"
-    #headers = {
-    #    "x-rapidapi-host": "v3.football.api-sports.io",
-    #    "x-rapidapi-key": api_key
-    #}
-    #response = requests.get(url, headers=headers)
-    #if response.status_code == 200 :
-    #    home_team_data = response.json()
-           
-    #else:
-    #    print(f"Error {response.status_code}: {response.text}")
+    form_list = []
+    season = 2021
+    while(season < 2024):
+        #url = f"https://v3.football.api-sports.io/teams/statistics?league=39&season={season}&team={home_team_id}"
+        headers = {
+            "x-rapidapi-host": "v3.football.api-sports.io",
+            "x-rapidapi-key": api_key
+        }
+        response = requests.get(url, headers=headers)
+        if response.status_code == 200 :
+            print("response success")
+            home_team_data = response.json()
+            
+        else:
+            print(f"Error {response.status_code}: {response.text}")
+        
 
-    with open('home_team.json','r') as file:
-        home_team_data = json.load(file)
+        home_team_data = [*home_team_data.items()]
+        #print(type(home_team_data[5][1]))
+        home_team_data = [*home_team_data[5][1].items()]
+        #print(home_team_data[2])
+        form = home_team_data[2][1]
+        if(form != None):
+            form_list.append(form)
+        season+=1
+    return form_list
+
     
-    home_team_data = [*home_team_data.items()]
-    #print(type(home_team_data[5][1]))
-    home_team_data = [*home_team_data[5][1].items()]
-    #print(home_team_data[2])
-    form = home_team_data[2]
+    
+    
+
     
     
 
@@ -105,4 +116,5 @@ def home_team_data(home_team_id):
 get_h2h_data()
 win_percent = percentage_win()
 print(win_percent,"%")
-home_team_data(35)
+form = home_team_data(35)
+print(form)
