@@ -116,12 +116,18 @@ body .content {
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.054);
 }
 
-.dropdown-list li {
+.dropdown-list button {
   transition: text-shadow 100ms ease-in-out;
   padding: 10px 0;
+  background-color: transparent;
+  border-color: transparent;
+  color: white;
+  font-family: "Josefin Sans";
+  font-weight: lighter;
+  font-size: 1.2rem;
 }
 
-.dropdown-list li:hover {
+.dropdown-list button:hover {
   text-shadow: 0 0 1px white;
   background-color: #ffffff28;
 }

@@ -20,13 +20,17 @@ document.addEventListener("click", (e) => {
   if (isDropdownBtn) {
     currentDropdown = e.target.closest("[data-dropdown]");
     currentDropdown.classList.toggle("active");
-
-    for (let i = 0; i < 20; i++) {
-      
-    }
   }
   document.querySelectorAll("[data-dropdown].active").forEach((dropdown) => {
     if (dropdown === currentDropdown) return;
     dropdown.classList.remove("active");
+  });
+});
+
+//team selection
+document.querySelectorAll("[data-team-name]").forEach((team) => {
+  team.addEventListener("click", () => {
+    const currentDropdown = querySelectorAll("[data-dropdown].active");
+    currentDropdown.classList.remove("active");
   });
 });
