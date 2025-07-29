@@ -109,12 +109,15 @@ def home_team_data(home_team_id):
     
     
 
-    
+def load_csv():
+    csv = pd.read_csv("matches.csv",index_col=0)
+    print(csv.head().to_string())
     
 
 
-get_h2h_data()
-win_percent = percentage_win()
-print(win_percent,"%")
-form = home_team_data(35)
-print(form)
+#get_h2h_data()
+#win_percent = percentage_win()
+#print(win_percent,"%")
+#form = home_team_data(35)
+#print(form)
+load_csv()
