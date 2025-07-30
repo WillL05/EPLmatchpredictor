@@ -30,7 +30,6 @@ def get_h2h_data():
     #else:
     #    print(f"Error {response.status_code}: {response.text}")
 
-
     with open('h2h.json','r') as file:
         data = json.load(file)
     
@@ -48,9 +47,6 @@ def get_h2h_data():
         teams_list = [*teams.items()]
         home_team = teams_list[0]
         home_team_data = [*home_team[1].items()]
-        
-        
-        
 
         if(home_team_data[3][1] == None):
             pass
@@ -105,19 +101,28 @@ def home_team_data(home_team_id):
         season+=1
     return form_list
 
-    
-    
-    
-
-def load_csv():
+def load_csv(redundant_teams):
     csv = pd.read_csv("matches.csv",index_col=0)
-    print(csv.head().to_string())
-    
+    #print(csv.head().to_string())
+    #print(csv["team"])
 
+    csv = csv[~csv['team'].isin(redundant_teams)]
+    print(csv["team"].value_counts())
+
+    #for i in redundant_teams:
+        
+    #    redun_teams = csv.loc[csv['team'] == i]
+    #    print(redun_teams)
+    #    if(str(redun_teams) != "Empty DataFrame"):
+    #        csv.drop([i],inplace=True)
+    #    else:
+    #        continue
+    #print(csv["team"].value_counts())
 
 #get_h2h_data()
 #win_percent = percentage_win()
 #print(win_percent,"%")
 #form = home_team_data(35)
 #print(form)
-load_csv()
+redundant_teams = ["Leeds United","Burnley","West Bromwich Albion","Norwich City", "Watford"]
+load_csv(redundant_teams)
