@@ -103,21 +103,11 @@ def home_team_data(home_team_id):
 
 def load_csv(redundant_teams):
     csv = pd.read_csv("matches.csv",index_col=0)
-    #print(csv.head().to_string())
-    #print(csv["team"])
-
     csv = csv[~csv['team'].isin(redundant_teams)]
-    print(csv["team"].value_counts())
+    return csv
+    
 
-    #for i in redundant_teams:
-        
-    #    redun_teams = csv.loc[csv['team'] == i]
-    #    print(redun_teams)
-    #    if(str(redun_teams) != "Empty DataFrame"):
-    #        csv.drop([i],inplace=True)
-    #    else:
-    #        continue
-    #print(csv["team"].value_counts())
+    
 
 #get_h2h_data()
 #win_percent = percentage_win()
@@ -125,4 +115,4 @@ def load_csv(redundant_teams):
 #form = home_team_data(35)
 #print(form)
 redundant_teams = ["Leeds United","Burnley","West Bromwich Albion","Norwich City", "Watford"]
-load_csv(redundant_teams)
+cleaned_data = load_csv(redundant_teams)
