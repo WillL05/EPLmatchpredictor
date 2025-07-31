@@ -3,6 +3,9 @@ import requests
 from dotenv import load_dotenv
 import json
 import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+
+
 
 load_dotenv()
 api_key = os.getenv('KEY')
@@ -101,18 +104,30 @@ def home_team_data(home_team_id):
         season+=1
     return form_list
 
-def load_csv(redundant_teams):
+def load_csv():
     csv = pd.read_csv("matches.csv",index_col=0)
-    csv = csv[~csv['team'].isin(redundant_teams)]
+    csv["date"] = pd.to_datetime(csv["date"])
+    csv["home/away"] = csv["venue"].astype("category").cat.codes
+    csv["team_code"] = csv["team"].astype("category").cat.codes
+    csv["opponent_code"] = csv["opponent"].astype("category").cat.codes
+    csv["hour"] = csv["time"].str.replace(":.+","",regex=True).astype(int)
+    csv["day_code"] = csv["date"].dt.dayofweek
+    csv["target"] = (csv["result"] == "W").astype("int")
     return csv
     
+def train_ml(data):
+    random_forest = RandomForestClassifier(n_estimators=50, min_samples_split=10, random_state=1)
+    train = data[data["date"] < '2022-01-01']
+    test = data[data["date"] > "2022-01-01"]
+    predictors = ["venue_code","opponent_code","hour","day_code","target"]
 
-    
+
 
 #get_h2h_data()
 #win_percent = percentage_win()
 #print(win_percent,"%")
 #form = home_team_data(35)
 #print(form)
-redundant_teams = ["Leeds United","Burnley","West Bromwich Albion","Norwich City", "Watford"]
-cleaned_data = load_csv(redundant_teams)
+#redundant_teams = ["Leeds United","Burnley","West Bromwich Albion","Norwich City", "Watford","Sheffield United"]
+cleaned_data = load_csv()
+train_ml(cleaned_data)

@@ -5,22 +5,15 @@ Brighton and Hove Albion    72
 Southampton                 72
 Tottenham Hotspur           71
 Manchester City             71
-Leeds United                71
 Wolverhampton Wanderers     71
 Arsenal                     71
 Crystal Palace              71
-Burnley                     71
 Chelsea                     70
 Aston Villa                 70
 Leicester City              70
 Everton                     70
-West Bromwich Albion        38
 Fulham                      38
 Liverpool                   38
-Sheffield United            38
 Brentford                   34
-Norwich City                33
-Watford                     33
 
-
-Ipswich
+Ipswich,nottingham forest, bournemouth
