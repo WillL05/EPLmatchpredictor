@@ -1,15 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EPLPredictor</title>
+<!-- prettier-ignore -->
+{% extends "base.html" %}
 
-    <link rel="stylesheet" href="styles/reset.css">
-    <link rel="stylesheet" href="/static/stylesheets/styles.css">
-</head>
-<body>
-    
-    <script src="/static/scripts/main.js"></script>
-</body>
-</html>
+{% block title %}EPLPredictor{% endblock %}
+
+{% block content %}
+<form action="POST" id="predictor">
+  <div class="team" style="order: 0">
+    <div class="dropdown" data-dropdown>
+      <button class="dropdown-btn" data-dropdown-btn name="team1" type="button">
+        Select a team
+      </button>
+      <ul class="dropdown-list">
+        <button type="button" data-team-name>Arsenal</button>
+        <button type="button" data-team-name>Aston Villa</button>
+        <button type="button" data-team-name>Bournemouth</button>
+        <button type="button" data-team-name>Brentford</button>
+        <button type="button" data-team-name>Brighton</button>
+        <button type="button" data-team-name>Burnley</button>
+        <button type="button" data-team-name>Chelsea</button>
+        <button type="button" data-team-name>Crystal Palace</button>
+        <button type="button" data-team-name>Everton</button>
+        <button type="button" data-team-name>Fulham</button>
+        <button type="button" data-team-name>Leeds</button>
+        <button type="button" data-team-name>Liverpool</button>
+        <button type="button" data-team-name>Man City</button>
+        <button type="button" data-team-name>Man Utd</button>
+        <button type="button" data-team-name>Newcastle</button>
+        <button type="button" data-team-name>Nott'm Forest</button>
+        <button type="button" data-team-name>Sunderland</button>
+        <button type="button" data-team-name>Spurs</button>
+        <button type="button" data-team-name>West Ham</button>
+        <button type="button" data-team-name>Wolves</button>
+      </ul>
+    </div>
+  </div>
+  <div class="team" style="order: 2">
+    <div class="dropdown" data-dropdown>
+      <button class="dropdown-btn" data-dropdown-btn name="team2" type="button">
+        Select a team
+      </button>
+      <ul class="dropdown-list">
+        <button type="button" data-team-name>Arsenal</button>
+        <button type="button" data-team-name>Aston Villa</button>
+        <button type="button" data-team-name>Bournemouth</button>
+        <button type="button" data-team-name>Brentford</button>
+        <button type="button" data-team-name>Brighton</button>
+        <button type="button" data-team-name>Burnley</button>
+        <button type="button" data-team-name>Chelsea</button>
+        <button type="button" data-team-name>Crystal Palace</button>
+        <button type="button" data-team-name>Everton</button>
+        <button type="button" data-team-name>Fulham</button>
+        <button type="button" data-team-name>Leeds</button>
+        <button type="button" data-team-name>Liverpool</button>
+        <button type="button" data-team-name>Man City</button>
+        <button type="button" data-team-name>Man Utd</button>
+        <button type="button" data-team-name>Newcastle</button>
+        <button type="button" data-team-name>Nott'm Forest</button>
+        <button type="button" data-team-name>Sunderland</button>
+        <button type="button" data-team-name>Spurs</button>
+        <button type="button" data-team-name>West Ham</button>
+        <button type="button" data-team-name>Wolves</button>
+      </ul>
+    </div>
+  </div>
+  <div class="vs" style="order: 1">
+    <button type="submit">VS</button>
+  </div>
+</form>
+{% endblock %}

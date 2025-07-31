@@ -4,8 +4,6 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
+    team1_emblem = None
+    team2_emblem = None
     return render_template('index.html')
-
-@app.route('/assets/index_bg.png')
-def index_bg():
-    return None

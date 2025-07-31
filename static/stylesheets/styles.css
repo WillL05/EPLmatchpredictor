@@ -1,12 +1,158 @@
+/* importing google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+
 body {
-    width: 100vw;
-    height: 100vh;
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 100vw;
+  max-height: 100vh;
+  margin: 0;
+  background-image: url(/static/assets/index_bg.png);
+  background-size: cover;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
 }
 
-@media only screen and (min-width: 1400px){
-    body {
-        background-image: url('/static/assets/index_bg.png');
-        background-repeat: no-repeat;
-        background-size: 100vw 100vh;
-    }
+nav {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  background: #050505;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 5, 5, 0.7) 0%,
+    rgba(145, 197, 110, 0.2) 100%
+  );
+  height: 5rem;
+  border-bottom: solid 1px rgba(255, 255, 255, 0.398);
+  padding-left: 50px;
+  padding-right: 50px;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: "Josefin Sans";
+  font-weight: 200;
+  padding: 0 0;
+  margin: 0 0;
+  font-size: 2rem;
+}
+
+.nav-brand {
+  padding: 0 0;
+  color: white;
+  font-size: 2.6rem;
+  z-index: 1;
+}
+
+body .content {
+  position: absolute;
+  width: inherit;
+  height: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#predictor {
+  display: flex;
+  height: auto;
+  /* border: solid 2px rgb(255, 255, 255); */
+  margin: auto;
+}
+
+.team {
+  flex-grow: 0;
+  flex-shrink: 1;
+  height: 350px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.051);
+  border-bottom-left-radius: 5%;
+  border-bottom-right-radius: 5%;
+}
+
+.team .dropdown {
+  width: inherit;
+  position: relative;
+}
+
+.dropdown-btn {
+  width: inherit;
+  height: 50px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.077);
+  color: white;
+  font-family: "Josefin Sans";
+  font-size: 1.3rem;
+  font-weight: normal;
+  text-shadow: 1px 1px 3px black;
+}
+
+.dropdown-list {
+  opacity: 0;
+  transition: opacity 150ms ease-in-out;
+  pointer-events: none;
+  margin: 0;
+  position: absolute;
+  padding: 0;
+  width: 100%;
+  height: 400px;
+  overflow-y: scroll;
+  scrollbar-width: thin;
+  display: flex;
+  flex-direction: column;
+  object-fit: contain;
+  background-color: #ffffff28;
+  list-style: none;
+  text-align: center;
+  color: white;
+  font-family: "Josefin Sans";
+  font-weight: lighter;
+  font-size: 1.3rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.054);
+}
+
+.dropdown-list button {
+  transition: text-shadow 100ms ease-in-out;
+  padding: 10px 0;
+  background-color: transparent;
+  border-color: transparent;
+  color: white;
+  font-family: "Josefin Sans";
+  font-weight: lighter;
+  font-size: 1.2rem;
+}
+
+.dropdown-list button:hover {
+  text-shadow: 0 0 1px white;
+  background-color: #ffffff28;
+}
+
+.dropdown.active > .dropdown-btn + .dropdown-list {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.vs {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.vs > button {
+  font-size: 4rem;
+  font-family: "Audiowide";
+  color: white;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.vs > button:hover {
+  text-shadow: 0 0 6px white;
 }
