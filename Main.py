@@ -120,8 +120,10 @@ def train_ml(data):
     train = data[data["date"] < '2022-01-01']
     test = data[data["date"] > "2022-01-01"]
     predictors = ["venue_code","opponent_code","hour","day_code","target"]
-
-
+    random_forest.fit(train[predictors], train["target"])
+    RandomForestClassifier(min_samples_split=10, n_estimators=50, random_state=1)
+    preds = random_forest.predict(test[predictors])
+    f
 
 #get_h2h_data()
 #win_percent = percentage_win()
