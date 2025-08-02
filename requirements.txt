@@ -1,0 +1,8 @@
+pandas
+matplotlib
+sklearn
+flask
+os
+requests
+dotenv
+json
