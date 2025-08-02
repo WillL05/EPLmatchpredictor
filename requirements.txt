@@ -1,8 +1,6 @@
 pandas
 matplotlib
-sklearn
+scikit-learn
 flask
-os
 requests
 dotenv
-json
