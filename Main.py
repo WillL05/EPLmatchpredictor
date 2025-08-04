@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import json
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-
+from sklearn.metrics import precision_score
 
 
 load_dotenv()
@@ -109,6 +109,7 @@ def load_csv():
     csv["date"] = pd.to_datetime(csv["date"])
     csv["home/away"] = csv["venue"].astype("category").cat.codes
     csv["team_code"] = csv["team"].astype("category").cat.codes
+    csv["venue_code"] = csv["venue"].astype("category").cat.codes
     csv["opponent_code"] = csv["opponent"].astype("category").cat.codes
     csv["hour"] = csv["time"].str.replace(":.+","",regex=True).astype(int)
     csv["day_code"] = csv["date"].dt.dayofweek
@@ -123,7 +124,29 @@ def train_ml(data):
     random_forest.fit(train[predictors], train["target"])
     RandomForestClassifier(min_samples_split=10, n_estimators=50, random_state=1)
     preds = random_forest.predict(test[predictors])
-    f
+    combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
+    pd.crosstab(index=combined["actual"],columns=["prediction"])
+    precision_score(test["target"],preds)
+    grouped_matches = data.groupby("team")
+    group = grouped_matches.get_group("Manchester City")
+    return group
+
+def rolling_averages(group,cols,new_cols):
+    group = group.sort_values("date")
+    rolling_stats = group[cols].rolling(3,closed='left').mean()#does not include current weeks data, only previous
+    group[new_cols] = rolling_stats
+    group = group.dropna(subset=new_cols)
+    return group
+
+def make_predictions(data,predictors):
+    random_forest = RandomForestClassifier(n_estimators=50, min_samples_split=10, random_state=1)
+    train = data[data["date"] < '2022-01-01']
+    test = data[data["date"] > "2022-01-01"]
+    random_forest.fit(train[predictors], train["target"])
+    preds = random_forest.predict(test[predictors])
+    combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
+    precision = precision_score(test["target"],preds)
+    return combined,precision
 
 #get_h2h_data()
 #win_percent = percentage_win()
@@ -132,4 +155,18 @@ def train_ml(data):
 #print(form)
 #redundant_teams = ["Leeds United","Burnley","West Bromwich Albion","Norwich City", "Watford","Sheffield United"]
 cleaned_data = load_csv()
-train_ml(cleaned_data)
+group = train_ml(cleaned_data)
+
+
+cols = ["gf","ga","sh","sot","dist","fk","pk","pkatt"]
+new_cols = [f"{c}_rolling" for c in cols]
+rolling_averages(group,cols,new_cols)
+matches_rolling = cleaned_data.groupby("team").apply(lambda x: rolling_averages(x,cols,new_cols))
+matches_rolling = matches_rolling.droplevel('team')
+print(matches_rolling)
+matches_rolling.index = range(matches_rolling.shape[0])
+
+predictors = ["venue_code","opponent_code","hour","day_code","target"]
+combined,precision = make_predictions(matches_rolling,predictors+new_cols)
+combined = combined.merge(matches_rolling[["date","team","opponent","result"]],left_index=True,right_index=True)
+print(combined)
