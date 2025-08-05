@@ -21,12 +21,12 @@ class Data:
     def get_df(self):
         return self.df
     
-    def teams(self):
-        teams = self.df["team"].unique()
-        teams_df = {}
-        for team in teams:
-            teams_df[f"{team}"] = self.df[self.df["team"].isin([f"{team}"])]
-        return teams_df
+    def get_teams(self):
+        self.team_list = self.df["team"].unique()
+        self.teams_dict = {}
+        for team in self.team_list:
+            self.teams_dict[f"{team}"] = self.df[self.df["team"].isin([f"{team}"])].sort_values(by="date")
+        return self.teams_dict
 
     def __str__(self):
         return(f"DataFrame shape: {self.df.shape[0]} x {self.df.shape[1]}")
