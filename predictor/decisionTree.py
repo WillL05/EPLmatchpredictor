@@ -7,4 +7,4 @@ dt = Data(file)
 dt.prep()
 df = dt.get_df()
 
-print(df[1000:1020])
+print(dt.teams())
