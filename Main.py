@@ -122,22 +122,6 @@ def web_scraping():
     print(data.text)
 
 
-    
-#def train_ml(data):
-    random_forest = RandomForestClassifier(n_estimators=50, min_samples_split=10, random_state=1)
-    train = data[data["date"] < '2022-01-01']
-    test = data[data["date"] > "2022-01-01"]
-    predictors = ["venue_code","opponent_code","hour","day_code","target"]
-    random_forest.fit(train[predictors], train["target"])
-    RandomForestClassifier(min_samples_split=10, n_estimators=50, random_state=1)
-    preds = random_forest.predict(test[predictors])
-    combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
-    pd.crosstab(index=combined["actual"],columns=["prediction"])
-    precision_score(test["target"],preds)
-    grouped_matches = data.groupby("team")
-    group = grouped_matches.get_group("Manchester City")
-    return group
-
 def rolling_averages(group,cols,new_cols):
     group = group.sort_values("date")
     rolling_stats = group[cols].rolling(3,closed='left').mean()#does not include current weeks data, only previous
