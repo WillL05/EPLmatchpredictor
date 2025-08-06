@@ -24,7 +24,7 @@ def load_csv():
 def web_scraping():
     url = "https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats"
     data = requests.get(url)
-    print(data.text)
+    
 
 
 def rolling_averages(group,cols,new_cols):
