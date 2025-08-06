@@ -1,10 +1,10 @@
 import os
 import requests
 #from dotenv import load_dotenv
-import json
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score
+from bs4 import BeautifulSoup
 
 
 #load_dotenv()
@@ -76,3 +76,4 @@ def main():
 
 
 main()
+web_scraping()
