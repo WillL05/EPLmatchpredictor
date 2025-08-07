@@ -5,7 +5,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score
 from bs4 import BeautifulSoup
-
+from selenium import webdriver
 
 #load_dotenv()
 #api_key = os.getenv('KEY')
@@ -24,8 +24,10 @@ def load_csv():
 def web_scraping():
     url = "https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats"
     data = requests.get(url)
-    
-
+    print(data)
+    soup = BeautifulSoup(data.text)
+    standings_table = soup.select('#results2024-202591_overall')
+    print(standings_table)
 
 def rolling_averages(group,cols,new_cols):
     group = group.sort_values("date")
@@ -70,10 +72,15 @@ def main():
     }
     mapping = MissingDict(**maps_values)
     combined["new_team"] = combined["team"].map(mapping)
-    merged = combined.merge(combined, left_on=["date","new_team"], right_on=["date", "opponent"])
+    merged = combined.merge(combined, left_on=["date","new_team"],urlright_on=["date", "opponent"])
     print(merged[(merged["prediction_x"] == 1) & (merged["prediction_y"] == 0)]["actual_x"].value_counts())
     print(merged)
 
 
-main()
-web_scraping()
+
+#web_scraping()
+
+driver_path = 'C:\Users\wlord\Downloads\chrome-win64\chrome-win64'
+driver = webdriver.Chrome(executable_path=driver_path)
+driver.get('https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats')
+driver.quit()
