@@ -5,8 +5,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score
 from bs4 import BeautifulSoup
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
+import cloudscraper
 
 #load_dotenv()
 #api_key = os.getenv('KEY')
@@ -24,10 +23,11 @@ def load_csv():
 
 def web_scraping():
     url = "https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats"
-    data = requests.get(url)
-    print(data)
-    soup = BeautifulSoup(data.text)
-    standings_table = soup.select('#results2024-202591_overall')
+    scraper = cloudscraper.create_scraper()
+    html = scraper.get(url)
+    print(html)
+    soup = BeautifulSoup(html.text)
+    standings_table = soup.select('table.stats_table')[0]
     print(standings_table)
 
 def rolling_averages(group,cols,new_cols):
@@ -79,9 +79,4 @@ def main():
 
 
 
-#web_scraping()
-driver_path = '/workspaces/EPLmatchpredictor/chromedriver-win64/chromedriver-win64/chromedriver.exe'
-service = Service(driver_path)
-driver = webdriver.Chrome(service=service)
-driver.get('https://google.com')
-driver.quit()
+web_scraping()
