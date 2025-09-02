@@ -28,7 +28,21 @@ def web_scraping():
     print(html)
     soup = BeautifulSoup(html.text)
     standings_table = soup.select('table.stats_table')[0]
-    print(standings_table)
+    links = standings_table.find_all('a')
+    links = [l.get("href") for l in links]
+    links = [l for l in links if '/squads/' in l]
+    team_urls = [f"https://fbref.com{l}" for l in links]
+    team_url = team_urls[0]
+    scraper = cloudscraper.create_scraper()
+    data = scraper.get(team_url)
+    matches = pd.read_html(data.text, match = "Scores & Fixtures")
+    print(matches)
+    #print(matches[0]["Comp"])
+    index = matches[0][((matches[0].Comp != "Premier League"))].index
+    print(index)
+    matches = matches[0].drop(index)
+    print(matches)
+
 
 def rolling_averages(group,cols,new_cols):
     group = group.sort_values("date")
