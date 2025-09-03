@@ -25,7 +25,6 @@ def web_scraping():
     url = "https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats"
     scraper = cloudscraper.create_scraper()
     html = scraper.get(url)
-    print(html)
     soup = BeautifulSoup(html.text)
     standings_table = soup.select('table.stats_table')[0]
     links = standings_table.find_all('a')
@@ -36,12 +35,34 @@ def web_scraping():
     scraper = cloudscraper.create_scraper()
     data = scraper.get(team_url)
     matches = pd.read_html(data.text, match = "Scores & Fixtures")
-    print(matches)
+    #print(matches)
     #print(matches[0]["Comp"])
+    soup = BeautifulSoup(data.text)
+    links = soup.find_all('a')
+    links = [l.get("href") for l in links]
+    links = [l for l in links if l and 'all_comps/shooting/' in l]
+    scraper = cloudscraper.create_scraper()
+    data = scraper.get(f"https://fbref.com{links[0]}")
+    shooting = pd.read_html(data.text,match="Shooting", header=[1])[0]
+    print(shooting['Comp'])
+    
+    index = shooting[(shooting['Comp'] != "Premier League")].index
+    shooting = shooting.drop(index)
+    print(shooting)
+    shooting = shooting.drop(['Date','Time','Comp','Round','Day','Venue','Result','GF','GA','Opponent','Match Report'],axis=1)
+    shooting = shooting.drop([])
+    shooting_csv = shooting.to_csv()
+    with open("shooting_test.csv","w") as outfile:
+        outfile.write(shooting_csv)
+    #drop items not in matches.csv
     index = matches[0][((matches[0].Comp != "Premier League"))].index
-    print(index)
     matches = matches[0].drop(index)
-    print(matches)
+    #print(matches)
+    matches_csv = matches.to_csv()
+    #print(matches_csv)
+    with open("test.csv","w") as outfile:
+        outfile.write(matches_csv)
+
 
 
 def rolling_averages(group,cols,new_cols):
