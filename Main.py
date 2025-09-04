@@ -31,38 +31,38 @@ def web_scraping():
     links = [l.get("href") for l in links]
     
     links = [l for l in links if '/squads/' in l]
-    team_name = links[2].split('/')#replace with i for loop
-    team_name = team_name[5].strip("-Stats")
-    for i in team_name:
-        if i == '-':
-            team_name = team_name.split('-')
-            team_name = team_name[0]+" "+team_name[1]
+    team_name_list = []
+    for i in range(0,len(links),1):
+        team_name = links[i].split('/')[5]          
+        team_name = team_name.replace("-Stats", "") 
+        team_name = team_name.replace("-", " ")
+        team_name_list.append(team_name)  
 
     team_urls = [f"https://fbref.com{l}" for l in links]
-    team_url = team_urls[0]
-    scraper = cloudscraper.create_scraper()
-    data = scraper.get(team_url)
-    matches = pd.read_html(data.text, match = "Scores & Fixtures")
-    soup = BeautifulSoup(data.text)
-    links = soup.find_all('a')
-    links = [l.get("href") for l in links]
-    links = [l for l in links if l and 'all_comps/shooting/' in l]
-    scraper = cloudscraper.create_scraper()
-    data = scraper.get(f"https://fbref.com{links[0]}")
-    
-    shooting = pd.read_html(data.text,match="Shooting", header=[1])[0]    
-    index = shooting[(shooting['Comp'] != "Premier League")].index
-    shooting = shooting.drop(index)
-    shooting = shooting.drop(['Date','Time','Comp','Round','Day','Venue','Result','GF','GA','Opponent','Match Report'],axis=1)
-    shooting = shooting.drop(['Gls','SoT%','G/Sh','G/SoT','xG','npxG', 'npxG/Sh', 'G-xG','np:G-xG'],axis=1)
-    shooting_csv = shooting.to_csv()
-    with open("shooting_test.csv","w") as outfile:
-        outfile.write(shooting_csv)
-    index = matches[0][((matches[0].Comp != "Premier League"))].index
-    matches = matches[0].drop(index)
-    matches_csv = matches.to_csv()
-    with open("test.csv","w") as outfile:
-        outfile.write(matches_csv)
+    for i in range(0,len(team_urls),1):
+        team_url = team_urls[i]
+        scraper = cloudscraper.create_scraper()
+        data = scraper.get(team_url)
+        matches = pd.read_html(data.text, match = "Scores & Fixtures")
+        soup = BeautifulSoup(data.text)
+        links = soup.find_all('a')
+        links = [l.get("href") for l in links]
+        links = [l for l in links if l and 'all_comps/shooting/' in l]
+        scraper = cloudscraper.create_scraper()
+        data = scraper.get(f"https://fbref.com{links[0]}")
+        
+        shooting = pd.read_html(data.text,match="Shooting", header=[1])[0]    
+        index = shooting[(shooting['Comp'] != "Premier League")].index
+        shooting = shooting.drop(index)
+        shooting = shooting.drop(['Date','Time','Comp','Round','Day','Venue','Result','GF','GA','Opponent','Match Report'],axis=1)
+        shooting = shooting.drop(['Gls','SoT%','G/Sh','G/SoT','xG','npxG', 'npxG/Sh', 'G-xG','np:G-xG'],axis=1)
+        index = matches[0][((matches[0].Comp != "Premier League"))].index
+        matches = matches[0].drop(index)
+        matches = pd.concat([matches,shooting])
+        matches['team'] = team_name_list[i]
+        matches_csv = matches.to_csv()
+        with open("test2.csv","a") as outfile:
+            outfile.write(matches_csv)
 
 
 
