@@ -1,9 +1,41 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
-@app.route('/')
+# Form
+TEAMS = [
+    "Arsenal",
+    "Aston Villa",
+    "AFC Bournemouth",
+    "Brentford",
+    "Brighton & Hove Albion",
+    "Chelsea",
+    "Crystal Palace",
+    "Everton",
+    "Fulham",
+    "Ipswich Town",
+    "Leicester City",
+    "Liverpool",
+    "Manchester City",
+    "Manchester United",
+    "Newcastle United",
+    "Nottingham Forest",
+    "Southampton",
+    "Tottenham Hotspur",
+    "West Ham United",
+    "Wolverhampton Wanderers"
+]
+
+def match_sim(t1, t2):
+    return "hello"
+
+@app.route("/", methods=["GET","POST"])
 def index():
-    team1_emblem = None
-    team2_emblem = None
-    return render_template('index.html')
+
+    if request.method == "POST":
+        team1 = request.form.get("team1")
+        team2 = request.form.get("team2")
+        result = match_sim(team1, team2)
+        return render_template("index.html", teams = TEAMS, result = result)
+    
+    return render_template('index.html', teams = TEAMS)

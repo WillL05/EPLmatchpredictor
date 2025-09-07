@@ -2,5 +2,8 @@ pandas
 matplotlib
 scikit-learn
 flask
+flask_wtf
 requests
 dotenv
+cloudscraper
+beautifulsoup4
