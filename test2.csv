@@ -152,3 +152,542 @@
 55,,,,,,,,,,,,,,,,,,,,,15.0,6.0,15.5,0.0,0.0,0.0,Arsenal
 56,,,,,,,,,,,,,,,,,,,,,12.0,4.0,18.1,0.0,0.0,0.0,Arsenal
 57,,,,,,,,,,,,,,,,,,,,,23.0,7.0,15.9,0.0,0.0,0.0,Arsenal
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-17,12:30,Premier League,Matchweek 1,Sat,Away,W,2,0,Ipswich Town,2.6,0.5,62.0,30014.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Tim Robinson,Match Report,,,,,,,,Liverpool
+1,2024-08-25,16:30,Premier League,Matchweek 2,Sun,Home,W,2,0,Brentford,2.5,0.5,62.0,60017.0,Virgil van Dijk,4-2-3-1,4-4-2,Stuart Attwell,Match Report,,,,,,,,Liverpool
+2,2024-09-01,16:00,Premier League,Matchweek 3,Sun,Away,W,3,0,Manchester Utd,1.8,1.4,47.0,73738.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Liverpool
+3,2024-09-14,15:00,Premier League,Matchweek 4,Sat,Home,L,0,1,Nott'ham Forest,0.9,0.4,68.0,60344.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Liverpool
+4,2024-09-21,15:00,Premier League,Matchweek 5,Sat,Home,W,3,0,Bournemouth,2.0,1.1,58.0,60347.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Tony Harrington,Match Report,,,,,,,,Liverpool
+5,2024-09-28,17:30,Premier League,Matchweek 6,Sat,Away,W,2,1,Wolves,2.5,0.6,55.0,31413.0,Virgil van Dijk,4-2-3-1,4-1-4-1,Anthony Taylor,Match Report,,,,,,,,Liverpool
+6,2024-10-05,12:30,Premier League,Matchweek 7,Sat,Away,W,1,0,Crystal Palace,1.4,0.6,68.0,25185.0,Virgil van Dijk,4-2-3-1,3-4-3,Simon Hooper,Match Report,,,,,,,,Liverpool
+7,2024-10-20,16:30,Premier League,Matchweek 8,Sun,Home,W,2,1,Chelsea,1.9,1.0,43.0,60277.0,Virgil van Dijk,4-2-3-1,4-2-3-1,John Brooks,Match Report,,,,,,,,Liverpool
+8,2024-10-27,16:30,Premier League,Matchweek 9,Sun,Away,D,2,2,Arsenal,0.8,0.9,55.0,60383.0,Virgil van Dijk,4-2-3-1,4-4-2,Anthony Taylor,Match Report,,,,,,,,Liverpool
+9,2024-11-02,15:00,Premier League,Matchweek 10,Sat,Home,W,2,1,Brighton,1.6,1.0,49.0,60331.0,Virgil van Dijk,4-2-3-1,4-4-2,Tony Harrington,Match Report,,,,,,,,Liverpool
+10,2024-11-09,20:00,Premier League,Matchweek 11,Sat,Home,W,2,0,Aston Villa,2.0,1.2,62.0,60292.0,Virgil van Dijk,4-2-3-1,4-2-3-1,David Coote,Match Report,,,,,,,,Liverpool
+11,2024-11-24,14:00,Premier League,Matchweek 12,Sun,Away,W,3,2,Southampton,3.1,1.3,62.0,31278.0,Virgil van Dijk,4-2-3-1,5-4-1,Samuel Barrott,Match Report,,,,,,,,Liverpool
+12,2024-12-01,16:00,Premier League,Matchweek 13,Sun,Home,W,2,0,Manchester City,3.4,0.8,44.0,60248.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Liverpool
+13,2024-12-04,19:30,Premier League,Matchweek 14,Wed,Away,D,3,3,Newcastle Utd,1.9,2.1,58.0,52237.0,Virgil van Dijk,4-2-3-1,4-3-3,Andy Madley,Match Report,,,,,,,,Liverpool
+14,2024-12-14,15:00,Premier League,Matchweek 16,Sat,Home,D,2,2,Fulham,2.1,1.2,61.0,60333.0,Virgil van Dijk,4-3-3,4-2-3-1,Tony Harrington,Match Report,,,,,,,,Liverpool
+15,2024-12-22,16:30,Premier League,Matchweek 17,Sun,Away,W,6,3,Tottenham,5.6,1.3,48.0,61439.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Liverpool
+16,2024-12-26,20:00,Premier League,Matchweek 18,Thu,Home,W,3,1,Leicester City,2.0,0.3,68.0,60300.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Darren Bond,Match Report,,,,,,,,Liverpool
+17,2024-12-29,17:15,Premier League,Matchweek 19,Sun,Away,W,5,0,West Ham,3.1,0.4,54.0,62476.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Liverpool
+18,2025-01-05,16:30,Premier League,Matchweek 20,Sun,Home,D,2,2,Manchester Utd,2.7,1.0,53.0,60275.0,Virgil van Dijk,4-2-3-1,3-4-3,Michael Oliver,Match Report,,,,,,,,Liverpool
+19,2025-01-14,20:00,Premier League,Matchweek 21,Tue,Away,D,1,1,Nott'ham Forest,2.0,0.3,70.0,30249.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Liverpool
+20,2025-01-18,15:00,Premier League,Matchweek 22,Sat,Away,W,2,0,Brentford,3.4,0.7,60.0,17215.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Andy Madley,Match Report,,,,,,,,Liverpool
+21,2025-01-25,15:00,Premier League,Matchweek 23,Sat,Home,W,4,1,Ipswich Town,2.0,0.5,70.0,60420.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Salisbury,Match Report,,,,,,,,Liverpool
+22,2025-02-01,15:00,Premier League,Matchweek 24,Sat,Away,W,2,0,Bournemouth,2.5,1.6,51.0,11239.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Darren England,Match Report,,,,,,,,Liverpool
+23,2025-02-12,19:30,Premier League,Matchweek 15,Wed,Away,D,2,2,Everton,0.6,1.0,63.0,39280.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Liverpool
+24,2025-02-16,14:00,Premier League,Matchweek 25,Sun,Home,W,2,1,Wolves,1.7,1.5,50.0,60248.0,Virgil van Dijk,4-2-3-1,3-4-3,Simon Hooper,Match Report,,,,,,,,Liverpool
+25,2025-02-19,19:30,Premier League,Matchweek 29,Wed,Away,D,2,2,Aston Villa,2.5,0.6,48.0,41910.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Liverpool
+26,2025-02-23,16:30,Premier League,Matchweek 26,Sun,Away,W,2,0,Manchester City,0.7,0.6,34.0,52803.0,Virgil van Dijk,4-2-2-2,4-1-4-1,Anthony Taylor,Match Report,,,,,,,,Liverpool
+27,2025-02-26,20:15,Premier League,Matchweek 27,Wed,Home,W,2,0,Newcastle Utd,1.7,0.2,61.0,60374.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Liverpool
+28,2025-03-08,15:00,Premier League,Matchweek 28,Sat,Home,W,3,1,Southampton,3.9,0.4,71.0,60399.0,Virgil van Dijk,4-3-3,4-2-3-1,Lewis Smith,Match Report,,,,,,,,Liverpool
+29,2025-04-02,20:00,Premier League,Matchweek 30,Wed,Home,W,1,0,Everton,1.5,0.9,73.0,60457.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Liverpool
+30,2025-04-06,14:00,Premier League,Matchweek 31,Sun,Away,L,2,3,Fulham,1.5,0.7,63.0,27770.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Liverpool
+31,2025-04-13,14:00,Premier League,Matchweek 32,Sun,Home,W,2,1,West Ham,1.8,1.4,55.0,60376.0,Virgil van Dijk,4-2-3-1,3-5-2,Andy Madley,Match Report,,,,,,,,Liverpool
+32,2025-04-20,16:30,Premier League,Matchweek 33,Sun,Away,W,1,0,Leicester City,2.5,0.3,58.0,30402.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Liverpool
+33,2025-04-27,16:30,Premier League,Matchweek 34,Sun,Home,W,5,1,Tottenham,2.2,0.5,61.0,60415.0,Virgil van Dijk,4-2-3-1,4-3-3,Thomas Bramall,Match Report,,,,,,,,Liverpool
+34,2025-05-04,16:30,Premier League,Matchweek 35,Sun,Away,L,1,3,Chelsea,1.0,3.1,64.0,39829.0,Virgil van Dijk,4-2-3-1,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Liverpool
+35,2025-05-11,16:30,Premier League,Matchweek 36,Sun,Home,D,2,2,Arsenal,2.4,2.6,45.0,60324.0,Virgil van Dijk,4-2-3-1,4-3-3,Anthony Taylor,Match Report,,,,,,,,Liverpool
+36,2025-05-19,20:00,Premier League,Matchweek 37,Mon,Away,L,2,3,Brighton,2.2,2.2,51.0,31611.0,Mohamed Salah,4-2-3-1,4-2-3-1,Andy Madley,Match Report,,,,,,,,Liverpool
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Home,D,1,1,Crystal Palace,2.1,1.8,69.0,60382.0,Virgil van Dijk,4-2-3-1,3-4-3,Darren England,Match Report,,,,,,,,Liverpool
+0,,,,,,,,,,,,,,,,,,,,,18.0,5.0,14.8,0.0,0.0,0.0,Liverpool
+1,,,,,,,,,,,,,,,,,,,,,19.0,8.0,13.6,1.0,0.0,0.0,Liverpool
+2,,,,,,,,,,,,,,,,,,,,,11.0,3.0,13.4,0.0,0.0,0.0,Liverpool
+3,,,,,,,,,,,,,,,,,,,,,14.0,5.0,14.9,0.0,0.0,0.0,Liverpool
+4,,,,,,,,,,,,,,,,,,,,,19.0,12.0,16.6,0.0,0.0,0.0,Liverpool
+5,,,,,,,,,,,,,,,,,,,,,9.0,5.0,18.0,1.0,1.0,1.0,Liverpool
+6,,,,,,,,,,,,,,,,,,,,,16.0,4.0,18.9,0.0,0.0,0.0,Liverpool
+7,,,,,,,,,,,,,,,,,,,,,8.0,4.0,22.7,1.0,1.0,1.0,Liverpool
+8,,,,,,,,,,,,,,,,,,,,,9.0,4.0,17.8,0.0,0.0,0.0,Liverpool
+9,,,,,,,,,,,,,,,,,,,,,16.0,8.0,14.0,0.0,0.0,0.0,Liverpool
+10,,,,,,,,,,,,,,,,,,,,,14.0,5.0,16.1,0.0,0.0,0.0,Liverpool
+11,,,,,,,,,,,,,,,,,,,,,26.0,10.0,18.2,1.0,1.0,1.0,Liverpool
+12,,,,,,,,,,,,,,,,,,,,,17.0,6.0,17.5,0.0,1.0,1.0,Liverpool
+13,,,,,,,,,,,,,,,,,,,,,16.0,5.0,12.7,0.0,0.0,0.0,Liverpool
+14,,,,,,,,,,,,,,,,,,,,,16.0,4.0,13.9,0.0,0.0,0.0,Liverpool
+15,,,,,,,,,,,,,,,,,,,,,24.0,11.0,13.3,0.0,0.0,0.0,Liverpool
+16,,,,,,,,,,,,,,,,,,,,,19.0,7.0,15.3,0.0,0.0,0.0,Liverpool
+17,,,,,,,,,,,,,,,,,,,,,22.0,13.0,15.8,0.0,0.0,0.0,Liverpool
+18,,,,,,,,,,,,,,,,,,,,,18.0,5.0,16.9,1.0,1.0,1.0,Liverpool
+19,,,,,,,,,,,,,,,,,,,,,23.0,6.0,17.0,0.0,0.0,0.0,Liverpool
+20,,,,,,,,,,,,,,,,,,,,,37.0,8.0,15.4,0.0,0.0,0.0,Liverpool
+21,,,,,,,,,,,,,,,,,,,,,16.0,6.0,17.8,0.0,0.0,0.0,Liverpool
+22,,,,,,,,,,,,,,,,,,,,,18.0,6.0,18.5,0.0,1.0,1.0,Liverpool
+23,,,,,,,,,,,,,,,,,,,,,6.0,4.0,15.4,0.0,0.0,0.0,Liverpool
+24,,,,,,,,,,,,,,,,,,,,,9.0,2.0,16.9,0.0,1.0,1.0,Liverpool
+25,,,,,,,,,,,,,,,,,,,,,17.0,3.0,14.2,0.0,0.0,0.0,Liverpool
+26,,,,,,,,,,,,,,,,,,,,,8.0,4.0,16.4,0.0,0.0,0.0,Liverpool
+27,,,,,,,,,,,,,,,,,,,,,12.0,3.0,16.2,0.0,0.0,0.0,Liverpool
+28,,,,,,,,,,,,,,,,,,,,,26.0,5.0,16.3,0.0,2.0,2.0,Liverpool
+29,,,,,,,,,,,,,,,,,,,,,17.0,3.0,17.2,1.0,0.0,0.0,Liverpool
+30,,,,,,,,,,,,,,,,,,,,,14.0,6.0,16.4,0.0,0.0,0.0,Liverpool
+31,,,,,,,,,,,,,,,,,,,,,15.0,6.0,15.5,1.0,0.0,0.0,Liverpool
+32,,,,,,,,,,,,,,,,,,,,,28.0,8.0,12.6,1.0,0.0,0.0,Liverpool
+33,,,,,,,,,,,,,,,,,,,,,25.0,6.0,19.3,0.0,0.0,0.0,Liverpool
+34,,,,,,,,,,,,,,,,,,,,,11.0,2.0,13.5,1.0,0.0,0.0,Liverpool
+35,,,,,,,,,,,,,,,,,,,,,14.0,5.0,16.6,1.0,0.0,0.0,Liverpool
+36,,,,,,,,,,,,,,,,,,,,,18.0,5.0,16.1,1.0,0.0,0.0,Liverpool
+37,,,,,,,,,,,,,,,,,,,,,14.0,3.0,14.3,0.0,0.0,0.0,Liverpool
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-17,15:00,Premier League,Matchweek 1,Sat,Home,W,2,0,Wolves,1.2,0.5,53.0,60261.0,Martin Ødegaard,4-3-3,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Arsenal
+1,2024-08-24,17:30,Premier League,Matchweek 2,Sat,Away,W,2,0,Aston Villa,0.9,1.2,60.0,41587.0,Martin Ødegaard,4-3-3,4-4-2,Michael Oliver,Match Report,,,,,,,,Arsenal
+2,2024-08-31,12:30,Premier League,Matchweek 3,Sat,Home,D,1,1,Brighton,2.1,1.7,36.0,60326.0,Martin Ødegaard,4-3-3,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Arsenal
+3,2024-09-15,14:00,Premier League,Matchweek 4,Sun,Away,W,1,0,Tottenham,0.7,0.7,37.0,61645.0,Jorginho,4-4-2,4-3-3,Jarred Gillett,Match Report,,,,,,,,Arsenal
+4,2024-09-22,16:30,Premier League,Matchweek 5,Sun,Away,D,2,2,Manchester City,0.7,2.1,23.0,52846.0,Bukayo Saka,4-4-2,4-3-3,Michael Oliver,Match Report,,,,,,,,Arsenal
+5,2024-09-28,15:00,Premier League,Matchweek 6,Sat,Home,W,4,2,Leicester City,4.4,0.3,74.0,60323.0,Bukayo Saka,4-4-2,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Arsenal
+6,2024-10-05,15:00,Premier League,Matchweek 7,Sat,Home,W,3,1,Southampton,2.8,0.6,59.0,60307.0,Jorginho,4-4-2,5-4-1,Tony Harrington,Match Report,,,,,,,,Arsenal
+7,2024-10-19,17:30,Premier League,Matchweek 8,Sat,Away,L,0,2,Bournemouth,0.7,1.8,51.0,11235.0,Gabriel Magalhães,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Arsenal
+8,2024-10-27,16:30,Premier League,Matchweek 9,Sun,Home,D,2,2,Liverpool,0.9,0.8,45.0,60383.0,Bukayo Saka,4-4-2,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Arsenal
+9,2024-11-02,12:30,Premier League,Matchweek 10,Sat,Away,L,0,1,Newcastle Utd,1.1,0.5,63.0,52249.0,Bukayo Saka,4-4-2,4-3-3,John Brooks,Match Report,,,,,,,,Arsenal
+10,2024-11-10,16:30,Premier League,Matchweek 11,Sun,Away,D,1,1,Chelsea,1.5,1.5,51.0,39780.0,Martin Ødegaard,4-3-3,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Arsenal
+11,2024-11-23,15:00,Premier League,Matchweek 12,Sat,Home,W,3,0,Nott'ham Forest,1.2,0.3,66.0,60298.0,Martin Ødegaard,4-3-3,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Arsenal
+12,2024-11-30,17:30,Premier League,Matchweek 13,Sat,Away,W,5,2,West Ham,3.5,1.5,60.0,62475.0,Martin Ødegaard,4-3-3,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Arsenal
+13,2024-12-04,20:15,Premier League,Matchweek 14,Wed,Home,W,2,0,Manchester Utd,2.1,0.2,51.0,60256.0,Martin Ødegaard,4-3-3,3-4-3,Samuel Barrott,Match Report,,,,,,,,Arsenal
+14,2024-12-08,14:00,Premier League,Matchweek 15,Sun,Away,D,1,1,Fulham,1.8,0.2,66.0,26954.0,Martin Ødegaard,4-3-3,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Arsenal
+15,2024-12-14,15:00,Premier League,Matchweek 16,Sat,Home,D,0,0,Everton,1.2,0.1,76.0,60176.0,Martin Ødegaard,4-3-3,4-3-3,Craig Pawson,Match Report,,,,,,,,Arsenal
+16,2024-12-21,17:30,Premier League,Matchweek 17,Sat,Away,W,5,1,Crystal Palace,2.5,1.6,58.0,25167.0,Martin Ødegaard,4-3-3,3-4-3,Simon Hooper,Match Report,,,,,,,,Arsenal
+17,2024-12-27,20:15,Premier League,Matchweek 18,Fri,Home,W,1,0,Ipswich Town,1.8,0.2,68.0,60271.0,Martin Ødegaard,4-3-3,5-4-1,Darren England,Match Report,,,,,,,,Arsenal
+18,2025-01-01,17:30,Premier League,Matchweek 19,Wed,Away,W,3,1,Brentford,1.9,0.3,50.0,47190.0,Martin Ødegaard,4-3-3,4-3-1-2,Peter Bankes,Match Report,,,,,,,,Arsenal
+19,2025-01-04,17:30,Premier League,Matchweek 20,Sat,Away,D,1,1,Brighton,0.9,1.5,55.0,31714.0,Jorginho,4-3-3,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Arsenal
+20,2025-01-15,20:00,Premier League,Matchweek 21,Wed,Home,W,2,1,Tottenham,1.4,0.8,53.0,60287.0,Martin Ødegaard,4-3-3,4-3-3,Simon Hooper,Match Report,,,,,,,,Arsenal
+21,2025-01-18,17:30,Premier League,Matchweek 22,Sat,Home,D,2,2,Aston Villa,1.3,1.0,66.0,60067.0,Martin Ødegaard,4-3-3,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Arsenal
+22,2025-01-25,15:00,Premier League,Matchweek 23,Sat,Away,W,1,0,Wolves,1.0,0.7,49.0,31503.0,Gabriel Magalhães,4-3-3,3-4-3,Michael Oliver,Match Report,,,,,,,,Arsenal
+23,2025-02-02,16:30,Premier League,Matchweek 24,Sun,Home,W,5,1,Manchester City,1.0,0.8,46.0,60355.0,Martin Ødegaard,4-3-3,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Arsenal
+24,2025-02-15,12:30,Premier League,Matchweek 25,Sat,Away,W,2,0,Leicester City,1.4,0.2,60.0,31968.0,Martin Ødegaard,4-3-3,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Arsenal
+25,2025-02-22,15:00,Premier League,Matchweek 26,Sat,Home,L,0,1,West Ham,1.2,1.1,68.0,60262.0,Martin Ødegaard,4-3-3,5-3-2,Craig Pawson,Match Report,,,,,,,,Arsenal
+26,2025-02-26,19:30,Premier League,Matchweek 27,Wed,Away,D,0,0,Nott'ham Forest,1.0,0.4,64.0,30200.0,Martin Ødegaard,4-3-3,4-2-3-1,Andy Madley,Match Report,,,,,,,,Arsenal
+27,2025-03-09,16:30,Premier League,Matchweek 28,Sun,Away,D,1,1,Manchester Utd,1.6,1.5,68.0,73812.0,Martin Ødegaard,4-3-3,3-4-3,Anthony Taylor,Match Report,,,,,,,,Arsenal
+28,2025-03-16,13:30,Premier League,Matchweek 29,Sun,Home,W,1,0,Chelsea,0.7,0.4,42.0,60311.0,Martin Ødegaard,4-3-3,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Arsenal
+29,2025-04-01,19:45,Premier League,Matchweek 30,Tue,Home,W,2,1,Fulham,2.2,1.0,51.0,60256.0,Martin Ødegaard,4-3-3,3-4-3,John Brooks,Match Report,,,,,,,,Arsenal
+30,2025-04-05,12:30,Premier League,Matchweek 31,Sat,Away,D,1,1,Everton,1.8,1.1,69.0,39316.0,Jorginho,4-3-3,4-2-3-1,Darren England,Match Report,,,,,,,,Arsenal
+31,2025-04-12,17:30,Premier League,Matchweek 32,Sat,Home,D,1,1,Brentford,1.0,0.2,63.0,60184.0,Jorginho,4-3-3,4-4-2,Simon Hooper,Match Report,,,,,,,,Arsenal
+32,2025-04-20,14:00,Premier League,Matchweek 33,Sun,Away,W,4,0,Ipswich Town,2.4,0.2,75.0,29549.0,Martin Ødegaard,4-3-3,4-4-1-1,Chris Kavanagh,Match Report,,,,,,,,Arsenal
+33,2025-04-23,20:00,Premier League,Matchweek 34,Wed,Home,D,2,2,Crystal Palace,1.2,1.7,67.0,60167.0,Martin Ødegaard,4-3-3,3-4-3,Michael Salisbury,Match Report,,,,,,,,Arsenal
+34,2025-05-03,17:30,Premier League,Matchweek 35,Sat,Home,L,1,2,Bournemouth,1.4,0.9,51.0,60110.0,Martin Ødegaard,4-3-3,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Arsenal
+35,2025-05-11,16:30,Premier League,Matchweek 36,Sun,Away,D,2,2,Liverpool,2.6,2.4,55.0,60324.0,Martin Ødegaard,4-3-3,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Arsenal
+36,2025-05-18,16:30,Premier League,Matchweek 37,Sun,Home,W,1,0,Newcastle Utd,0.6,1.5,51.0,60160.0,Martin Ødegaard,4-3-3,3-4-3,Simon Hooper,Match Report,,,,,,,,Arsenal
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Away,W,2,1,Southampton,2.3,0.6,62.0,31289.0,Declan Rice,4-2-3-1,5-4-1,Darren Bond,Match Report,,,,,,,,Arsenal
+0,,,,,,,,,,,,,,,,,,,,,18.0,6.0,17.3,0.0,0.0,0.0,Arsenal
+1,,,,,,,,,,,,,,,,,,,,,9.0,4.0,18.8,0.0,0.0,0.0,Arsenal
+2,,,,,,,,,,,,,,,,,,,,,11.0,7.0,12.9,0.0,0.0,0.0,Arsenal
+3,,,,,,,,,,,,,,,,,,,,,7.0,4.0,12.1,0.0,0.0,0.0,Arsenal
+4,,,,,,,,,,,,,,,,,,,,,5.0,3.0,11.3,0.0,0.0,0.0,Arsenal
+5,,,,,,,,,,,,,,,,,,,,,35.0,16.0,14.1,0.0,0.0,0.0,Arsenal
+6,,,,,,,,,,,,,,,,,,,,,29.0,6.0,14.6,0.0,0.0,0.0,Arsenal
+7,,,,,,,,,,,,,,,,,,,,,6.0,1.0,15.1,0.0,0.0,0.0,Arsenal
+8,,,,,,,,,,,,,,,,,,,,,9.0,3.0,14.1,0.0,0.0,0.0,Arsenal
+9,,,,,,,,,,,,,,,,,,,,,10.0,0.0,14.9,0.0,0.0,0.0,Arsenal
+10,,,,,,,,,,,,,,,,,,,,,13.0,3.0,16.3,0.0,0.0,0.0,Arsenal
+11,,,,,,,,,,,,,,,,,,,,,19.0,6.0,17.7,0.0,0.0,0.0,Arsenal
+12,,,,,,,,,,,,,,,,,,,,,14.0,5.0,15.4,1.0,2.0,2.0,Arsenal
+13,,,,,,,,,,,,,,,,,,,,,14.0,6.0,11.0,0.0,0.0,0.0,Arsenal
+14,,,,,,,,,,,,,,,,,,,,,12.0,4.0,12.2,0.0,0.0,0.0,Arsenal
+15,,,,,,,,,,,,,,,,,,,,,13.0,5.0,13.0,0.0,0.0,0.0,Arsenal
+16,,,,,,,,,,,,,,,,,,,,,14.0,6.0,11.5,0.0,0.0,0.0,Arsenal
+17,,,,,,,,,,,,,,,,,,,,,13.0,5.0,15.7,1.0,0.0,0.0,Arsenal
+18,,,,,,,,,,,,,,,,,,,,,14.0,4.0,14.7,0.0,0.0,0.0,Arsenal
+19,,,,,,,,,,,,,,,,,,,,,9.0,3.0,15.3,0.0,0.0,0.0,Arsenal
+20,,,,,,,,,,,,,,,,,,,,,14.0,4.0,15.2,0.0,0.0,0.0,Arsenal
+21,,,,,,,,,,,,,,,,,,,,,18.0,6.0,15.5,0.0,0.0,0.0,Arsenal
+22,,,,,,,,,,,,,,,,,,,,,9.0,3.0,14.8,1.0,0.0,0.0,Arsenal
+23,,,,,,,,,,,,,,,,,,,,,12.0,7.0,15.8,0.0,0.0,0.0,Arsenal
+24,,,,,,,,,,,,,,,,,,,,,11.0,5.0,17.1,0.0,0.0,0.0,Arsenal
+25,,,,,,,,,,,,,,,,,,,,,20.0,2.0,16.2,1.0,0.0,0.0,Arsenal
+26,,,,,,,,,,,,,,,,,,,,,13.0,1.0,14.1,0.0,0.0,0.0,Arsenal
+27,,,,,,,,,,,,,,,,,,,,,17.0,6.0,19.6,1.0,0.0,0.0,Arsenal
+28,,,,,,,,,,,,,,,,,,,,,12.0,4.0,16.2,1.0,0.0,0.0,Arsenal
+29,,,,,,,,,,,,,,,,,,,,,17.0,4.0,12.0,0.0,0.0,0.0,Arsenal
+30,,,,,,,,,,,,,,,,,,,,,14.0,4.0,13.3,2.0,0.0,0.0,Arsenal
+31,,,,,,,,,,,,,,,,,,,,,14.0,3.0,18.3,0.0,0.0,0.0,Arsenal
+32,,,,,,,,,,,,,,,,,,,,,24.0,7.0,15.2,1.0,0.0,0.0,Arsenal
+33,,,,,,,,,,,,,,,,,,,,,12.0,4.0,15.0,0.0,0.0,0.0,Arsenal
+34,,,,,,,,,,,,,,,,,,,,,13.0,4.0,14.1,1.0,0.0,0.0,Arsenal
+35,,,,,,,,,,,,,,,,,,,,,15.0,6.0,15.5,0.0,0.0,0.0,Arsenal
+36,,,,,,,,,,,,,,,,,,,,,12.0,4.0,18.1,0.0,0.0,0.0,Arsenal
+37,,,,,,,,,,,,,,,,,,,,,23.0,7.0,15.9,0.0,0.0,0.0,Arsenal
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-18,16:30,Premier League,Matchweek 1,Sun,Away,W,2,0,Chelsea,0.8,1.0,52.0,39818.0,Kevin De Bruyne,3-2-4-1,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Manchester City
+1,2024-08-24,15:00,Premier League,Matchweek 2,Sat,Home,W,4,1,Ipswich Town,3.3,0.3,75.0,53147.0,Kevin De Bruyne,3-2-4-1,5-4-1,Samuel Allison,Match Report,,,,,,,,Manchester City
+2,2024-08-31,17:30,Premier League,Matchweek 3,Sat,Away,W,3,1,West Ham,3.0,0.7,67.0,62469.0,Kevin De Bruyne,3-2-4-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Manchester City
+3,2024-09-14,15:00,Premier League,Matchweek 4,Sat,Home,W,2,1,Brentford,2.1,1.0,54.0,52148.0,Kyle Walker,4-2-3-1,5-3-2,Darren Bond,Match Report,,,,,,,,Manchester City
+4,2024-09-22,16:30,Premier League,Matchweek 5,Sun,Home,D,2,2,Arsenal,2.1,0.7,77.0,52846.0,Kyle Walker,4-3-3,4-4-2,Michael Oliver,Match Report,,,,,,,,Manchester City
+5,2024-09-28,12:30,Premier League,Matchweek 6,Sat,Away,D,1,1,Newcastle Utd,0.9,1.6,62.0,52248.0,Kyle Walker,4-2-3-1,4-3-3,Jarred Gillett,Match Report,,,,,,,,Manchester City
+6,2024-10-05,15:00,Premier League,Matchweek 7,Sat,Home,W,3,2,Fulham,1.6,2.6,58.0,53017.0,Rúben Dias,4-1-4-1,5-4-1,Peter Bankes,Match Report,,,,,,,,Manchester City
+7,2024-10-20,14:00,Premier League,Matchweek 8,Sun,Away,W,2,1,Wolves,1.6,0.8,77.0,31319.0,Rúben Dias,4-1-4-1,3-5-2,Chris Kavanagh,Match Report,,,,,,,,Manchester City
+8,2024-10-26,15:00,Premier League,Matchweek 9,Sat,Home,W,1,0,Southampton,2.9,0.2,57.0,52844.0,Rúben Dias,4-1-4-1,5-4-1,Tony Harrington,Match Report,,,,,,,,Manchester City
+9,2024-11-02,15:00,Premier League,Matchweek 10,Sat,Away,L,1,2,Bournemouth,1.6,2.0,64.0,11231.0,Kyle Walker,4-1-4-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Manchester City
+10,2024-11-09,17:30,Premier League,Matchweek 11,Sat,Away,L,1,2,Brighton,2.1,2.3,60.0,31715.0,Kyle Walker,4-1-4-1,4-4-2,Samuel Barrott,Match Report,,,,,,,,Manchester City
+11,2024-11-23,17:30,Premier League,Matchweek 12,Sat,Home,L,0,4,Tottenham,2.1,2.5,58.0,52478.0,Kyle Walker,4-3-3,4-3-3,John Brooks,Match Report,,,,,,,,Manchester City
+12,2024-12-01,16:00,Premier League,Matchweek 13,Sun,Away,L,0,2,Liverpool,0.8,3.4,56.0,60248.0,Kyle Walker,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Manchester City
+13,2024-12-04,19:30,Premier League,Matchweek 14,Wed,Home,W,3,0,Nott'ham Forest,2.4,1.0,66.0,51764.0,Kevin De Bruyne,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Manchester City
+14,2024-12-07,15:00,Premier League,Matchweek 15,Sat,Away,D,2,2,Crystal Palace,1.4,1.3,68.0,25142.0,Kyle Walker,4-2-3-1,3-4-3,Robert Jones,Match Report,,,,,,,,Manchester City
+15,2024-12-15,16:30,Premier League,Matchweek 16,Sun,Home,L,1,2,Manchester Utd,0.9,2.1,52.0,53184.0,Kyle Walker,4-1-4-1,3-4-3,Anthony Taylor,Match Report,,,,,,,,Manchester City
+16,2024-12-21,12:30,Premier League,Matchweek 17,Sat,Away,L,1,2,Aston Villa,1.0,1.6,56.0,42345.0,Bernardo Silva,4-2-3-1,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Manchester City
+17,2024-12-26,12:30,Premier League,Matchweek 18,Thu,Home,D,1,1,Everton,2.1,0.7,66.0,55527.0,Bernardo Silva,4-1-4-1,4-3-3,Simon Hooper,Match Report,,,,,,,,Manchester City
+18,2024-12-29,14:30,Premier League,Matchweek 19,Sun,Away,W,2,0,Leicester City,1.3,1.3,47.0,32057.0,Kevin De Bruyne,4-1-4-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Manchester City
+19,2025-01-04,15:00,Premier League,Matchweek 20,Sat,Home,W,4,1,West Ham,1.9,1.4,56.0,52737.0,Kevin De Bruyne,4-1-4-1,4-2-3-1,Michael Salisbury,Match Report,,,,,,,,Manchester City
+20,2025-01-14,19:30,Premier League,Matchweek 21,Tue,Away,D,2,2,Brentford,2.2,2.5,55.0,17048.0,Kevin De Bruyne,4-2-3-1,4-3-3,Anthony Taylor,Match Report,,,,,,,,Manchester City
+21,2025-01-19,16:30,Premier League,Matchweek 22,Sun,Away,W,6,0,Ipswich Town,3.0,0.5,67.0,29841.0,Kevin De Bruyne,4-2-3-1,5-4-1,Samuel Barrott,Match Report,,,,,,,,Manchester City
+22,2025-01-25,17:30,Premier League,Matchweek 23,Sat,Home,W,3,1,Chelsea,2.2,1.8,56.0,52687.0,Bernardo Silva,4-3-3,4-2-3-1,John Brooks,Match Report,,,,,,,,Manchester City
+23,2025-02-02,16:30,Premier League,Matchweek 24,Sun,Away,L,1,5,Arsenal,0.8,1.0,54.0,60355.0,Bernardo Silva,4-2-3-1,4-3-3,Peter Bankes,Match Report,,,,,,,,Manchester City
+24,2025-02-15,15:00,Premier League,Matchweek 25,Sat,Home,W,4,0,Newcastle Utd,1.9,0.5,61.0,52479.0,Erling Haaland,4-2-3-1,4-3-3,Andy Madley,Match Report,,,,,,,,Manchester City
+25,2025-02-23,16:30,Premier League,Matchweek 26,Sun,Home,L,0,2,Liverpool,0.6,0.7,66.0,52803.0,Kevin De Bruyne,4-1-4-1,4-2-2-2,Anthony Taylor,Match Report,,,,,,,,Manchester City
+26,2025-02-26,19:30,Premier League,Matchweek 27,Wed,Away,W,1,0,Tottenham,2.1,1.3,45.0,60820.0,Rúben Dias,4-2-3-1,4-3-3,Jarred Gillett,Match Report,,,,,,,,Manchester City
+27,2025-03-08,12:30,Premier League,Matchweek 28,Sat,Away,L,0,1,Nott'ham Forest,0.9,0.7,69.0,30252.0,Rúben Dias,4-1-4-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Manchester City
+28,2025-03-15,15:00,Premier League,Matchweek 29,Sat,Home,D,2,2,Brighton,1.7,2.0,60.0,52471.0,Rúben Dias,4-2-3-1,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Manchester City
+29,2025-04-02,19:45,Premier League,Matchweek 30,Wed,Home,W,2,0,Leicester City,2.2,0.1,72.0,52148.0,Rúben Dias,4-2-3-1,3-4-3,Darren England,Match Report,,,,,,,,Manchester City
+30,2025-04-06,16:30,Premier League,Matchweek 31,Sun,Away,D,0,0,Manchester Utd,0.5,0.9,58.0,73738.0,Kevin De Bruyne,4-1-2-1-2◆,3-4-3,John Brooks,Match Report,,,,,,,,Manchester City
+31,2025-04-12,12:30,Premier League,Matchweek 32,Sat,Home,W,5,2,Crystal Palace,3.7,1.8,67.0,52489.0,Kevin De Bruyne,4-2-3-1,3-4-3,Jarred Gillett,Match Report,,,,,,,,Manchester City
+32,2025-04-19,15:00,Premier League,Matchweek 33,Sat,Away,W,2,0,Everton,2.0,0.9,67.0,39332.0,Kevin De Bruyne,4-2-3-1,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Manchester City
+33,2025-04-22,20:00,Premier League,Matchweek 34,Tue,Home,W,2,1,Aston Villa,1.3,1.8,61.0,51834.0,Kevin De Bruyne,4-1-4-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Manchester City
+34,2025-05-02,20:00,Premier League,Matchweek 35,Fri,Home,W,1,0,Wolves,0.7,0.4,63.0,53282.0,Kevin De Bruyne,4-2-3-1,3-4-3,Peter Bankes,Match Report,,,,,,,,Manchester City
+35,2025-05-10,15:00,Premier League,Matchweek 36,Sat,Away,D,0,0,Southampton,1.7,0.1,72.0,30937.0,Kevin De Bruyne,4-2-3-1,3-4-3,Tim Robinson,Match Report,,,,,,,,Manchester City
+36,2025-05-20,20:00,Premier League,Matchweek 37,Tue,Home,W,3,1,Bournemouth,1.5,1.1,57.0,52487.0,Kevin De Bruyne,4-2-3-1,4-2-3-1,Thomas Bramall,Match Report,,,,,,,,Manchester City
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Away,W,2,0,Fulham,3.0,1.3,53.0,27671.0,Rúben Dias,4-2-3-1,4-2-3-1,Andy Madley,Match Report,,,,,,,,Manchester City
+0,,,,,,,,,,,,,,,,,,,,,11.0,5.0,19.1,0.0,0.0,0.0,Manchester City
+1,,,,,,,,,,,,,,,,,,,,,13.0,4.0,17.8,1.0,1.0,1.0,Manchester City
+2,,,,,,,,,,,,,,,,,,,,,23.0,8.0,15.0,1.0,0.0,0.0,Manchester City
+3,,,,,,,,,,,,,,,,,,,,,18.0,7.0,17.2,0.0,0.0,0.0,Manchester City
+4,,,,,,,,,,,,,,,,,,,,,33.0,11.0,20.2,1.0,0.0,0.0,Manchester City
+5,,,,,,,,,,,,,,,,,,,,,16.0,6.0,17.6,0.0,0.0,0.0,Manchester City
+6,,,,,,,,,,,,,,,,,,,,,20.0,7.0,17.6,1.0,0.0,0.0,Manchester City
+7,,,,,,,,,,,,,,,,,,,,,22.0,7.0,18.3,2.0,0.0,0.0,Manchester City
+8,,,,,,,,,,,,,,,,,,,,,22.0,7.0,16.6,0.0,0.0,0.0,Manchester City
+9,,,,,,,,,,,,,,,,,,,,,18.0,4.0,14.5,0.0,0.0,0.0,Manchester City
+10,,,,,,,,,,,,,,,,,,,,,15.0,6.0,14.1,0.0,0.0,0.0,Manchester City
+11,,,,,,,,,,,,,,,,,,,,,23.0,5.0,14.4,0.0,0.0,0.0,Manchester City
+12,,,,,,,,,,,,,,,,,,,,,8.0,2.0,16.2,0.0,0.0,0.0,Manchester City
+13,,,,,,,,,,,,,,,,,,,,,17.0,6.0,15.2,1.0,0.0,0.0,Manchester City
+14,,,,,,,,,,,,,,,,,,,,,12.0,4.0,15.1,0.0,0.0,0.0,Manchester City
+15,,,,,,,,,,,,,,,,,,,,,10.0,3.0,18.7,0.0,0.0,0.0,Manchester City
+16,,,,,,,,,,,,,,,,,,,,,12.0,6.0,18.4,0.0,0.0,0.0,Manchester City
+17,,,,,,,,,,,,,,,,,,,,,23.0,4.0,17.2,1.0,0.0,1.0,Manchester City
+18,,,,,,,,,,,,,,,,,,,,,14.0,5.0,18.3,1.0,0.0,0.0,Manchester City
+19,,,,,,,,,,,,,,,,,,,,,10.0,7.0,16.6,0.0,0.0,0.0,Manchester City
+20,,,,,,,,,,,,,,,,,,,,,21.0,8.0,15.1,0.0,0.0,0.0,Manchester City
+21,,,,,,,,,,,,,,,,,,,,,17.0,9.0,14.9,0.0,0.0,0.0,Manchester City
+22,,,,,,,,,,,,,,,,,,,,,15.0,6.0,17.1,1.0,0.0,0.0,Manchester City
+23,,,,,,,,,,,,,,,,,,,,,7.0,4.0,12.6,0.0,0.0,0.0,Manchester City
+24,,,,,,,,,,,,,,,,,,,,,11.0,7.0,15.2,0.0,0.0,0.0,Manchester City
+25,,,,,,,,,,,,,,,,,,,,,16.0,5.0,21.4,1.0,0.0,0.0,Manchester City
+26,,,,,,,,,,,,,,,,,,,,,12.0,5.0,17.2,1.0,0.0,0.0,Manchester City
+27,,,,,,,,,,,,,,,,,,,,,14.0,3.0,20.3,1.0,0.0,0.0,Manchester City
+28,,,,,,,,,,,,,,,,,,,,,10.0,2.0,16.1,0.0,1.0,1.0,Manchester City
+29,,,,,,,,,,,,,,,,,,,,,18.0,5.0,16.6,2.0,0.0,0.0,Manchester City
+30,,,,,,,,,,,,,,,,,,,,,9.0,5.0,21.5,1.0,0.0,0.0,Manchester City
+31,,,,,,,,,,,,,,,,,,,,,21.0,8.0,15.4,1.0,0.0,0.0,Manchester City
+32,,,,,,,,,,,,,,,,,,,,,12.0,6.0,15.6,0.0,0.0,0.0,Manchester City
+33,,,,,,,,,,,,,,,,,,,,,14.0,6.0,14.4,0.0,0.0,0.0,Manchester City
+34,,,,,,,,,,,,,,,,,,,,,9.0,2.0,20.3,0.0,0.0,0.0,Manchester City
+35,,,,,,,,,,,,,,,,,,,,,26.0,4.0,17.5,2.0,0.0,0.0,Manchester City
+36,,,,,,,,,,,,,,,,,,,,,12.0,5.0,20.7,1.0,0.0,0.0,Manchester City
+37,,,,,,,,,,,,,,,,,,,,,19.0,4.0,15.2,1.0,1.0,1.0,Manchester City
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-18,16:30,Premier League,Matchweek 1,Sun,Home,L,0.0,2.0,Manchester City,1.0,0.8,48.0,39818.0,Enzo Fernández,4-2-3-1,3-2-4-1,Anthony Taylor,Match Report,,,,,,,,Chelsea
+1,2024-08-25,14:00,Premier League,Matchweek 2,Sun,Away,W,6.0,2.0,Wolves,1.6,1.9,60.0,31235.0,Enzo Fernández,4-2-3-1,4-2-3-1,Darren England,Match Report,,,,,,,,Chelsea
+2,2024-09-01,13:30,Premier League,Matchweek 3,Sun,Home,D,1.0,1.0,Crystal Palace,2.4,0.5,62.0,39298.0,Enzo Fernández,4-2-3-1,3-4-3,Jarred Gillett,Match Report,,,,,,,,Chelsea
+3,2024-09-14,20:00,Premier League,Matchweek 4,Sat,Away,W,1.0,0.0,Bournemouth,0.8,1.7,66.0,11235.0,Moisés Caicedo,4-2-3-1,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Chelsea
+4,2024-09-21,12:30,Premier League,Matchweek 5,Sat,Away,W,3.0,0.0,West Ham,2.2,0.9,47.0,62473.0,Enzo Fernández,4-2-3-1,3-4-3,Samuel Barrott,Match Report,,,,,,,,Chelsea
+5,2024-09-28,15:00,Premier League,Matchweek 6,Sat,Home,W,4.0,2.0,Brighton,4.2,1.1,41.0,39495.0,Enzo Fernández,4-2-3-1,4-3-3,Peter Bankes,Match Report,,,,,,,,Chelsea
+6,2024-10-06,14:00,Premier League,Matchweek 7,Sun,Home,D,1.0,1.0,Nott'ham Forest,2.3,0.9,65.0,39501.0,Enzo Fernández,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+7,2024-10-20,16:30,Premier League,Matchweek 8,Sun,Away,L,1.0,2.0,Liverpool,1.0,1.9,57.0,60277.0,Reece James,4-2-3-1,4-2-3-1,John Brooks,Match Report,,,,,,,,Chelsea
+8,2024-10-27,14:00,Premier League,Matchweek 9,Sun,Home,W,2.0,1.0,Newcastle Utd,1.6,1.8,50.0,39526.0,Reece James,4-2-3-1,4-3-3,Simon Hooper,Match Report,,,,,,,,Chelsea
+9,2024-11-03,16:30,Premier League,Matchweek 10,Sun,Away,D,1.0,1.0,Manchester Utd,1.1,2.0,54.0,73813.0,Reece James,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Chelsea
+10,2024-11-10,16:30,Premier League,Matchweek 11,Sun,Home,D,1.0,1.0,Arsenal,1.5,1.5,49.0,39780.0,Moisés Caicedo,4-2-3-1,4-3-3,Michael Oliver,Match Report,,,,,,,,Chelsea
+11,2024-11-23,12:30,Premier League,Matchweek 12,Sat,Away,W,2.0,1.0,Leicester City,2.7,1.1,63.0,31880.0,Enzo Fernández,4-2-3-1,4-4-1-1,Andy Madley,Match Report,,,,,,,,Chelsea
+12,2024-12-01,13:30,Premier League,Matchweek 13,Sun,Home,W,3.0,0.0,Aston Villa,1.6,1.2,64.0,40853.0,Enzo Fernández,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Chelsea
+13,2024-12-04,19:30,Premier League,Matchweek 14,Wed,Away,W,5.0,1.0,Southampton,5.2,1.6,55.0,31193.0,Enzo Fernández,4-2-3-1,5-3-2,Tony Harrington,Match Report,,,,,,,,Chelsea
+14,2024-12-08,16:30,Premier League,Matchweek 15,Sun,Away,W,4.0,3.0,Tottenham,2.8,2.8,61.0,61184.0,Enzo Fernández,4-2-3-1,4-3-3,Anthony Taylor,Match Report,,,,,,,,Chelsea
+15,2024-12-15,19:00,Premier League,Matchweek 16,Sun,Home,W,2.0,1.0,Brentford,2.2,1.6,62.0,39571.0,Enzo Fernández,4-2-3-1,3-5-2,Peter Bankes,Match Report,,,,,,,,Chelsea
+16,2024-12-22,14:00,Premier League,Matchweek 17,Sun,Away,D,0.0,0.0,Everton,1.2,1.0,75.0,39358.0,Enzo Fernández,4-2-3-1,4-3-3,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+17,2024-12-26,15:00,Premier League,Matchweek 18,Thu,Home,L,1.0,2.0,Fulham,1.1,1.8,47.0,39687.0,Enzo Fernández,4-2-3-1,4-5-1,Samuel Barrott,Match Report,,,,,,,,Chelsea
+18,2024-12-30,19:45,Premier League,Matchweek 19,Mon,Away,L,0.0,2.0,Ipswich Town,2.0,1.6,76.0,29968.0,Enzo Fernández,4-2-3-1,5-4-1,John Brooks,Match Report,,,,,,,,Chelsea
+19,2025-01-04,15:00,Premier League,Matchweek 20,Sat,Away,D,1.0,1.0,Crystal Palace,1.2,1.1,61.0,25179.0,Enzo Fernández,4-2-3-1,3-4-3,Tim Robinson,Match Report,,,,,,,,Chelsea
+20,2025-01-14,19:30,Premier League,Matchweek 21,Tue,Home,D,2.0,2.0,Bournemouth,2.5,1.2,57.0,39092.0,Enzo Fernández,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Chelsea
+21,2025-01-20,20:00,Premier League,Matchweek 22,Mon,Home,W,3.0,1.0,Wolves,3.1,0.8,63.0,39221.0,Reece James,4-2-3-1,3-4-3,Simon Hooper,Match Report,,,,,,,,Chelsea
+22,2025-01-25,17:30,Premier League,Matchweek 23,Sat,Away,L,1.0,3.0,Manchester City,1.8,2.2,44.0,52687.0,Reece James,4-2-3-1,4-3-3,John Brooks,Match Report,,,,,,,,Chelsea
+23,2025-02-03,20:00,Premier League,Matchweek 24,Mon,Home,W,2.0,1.0,West Ham,1.6,1.2,68.0,39459.0,Reece James,4-2-3-1,3-4-3,Stuart Attwell,Match Report,,,,,,,,Chelsea
+24,2025-02-14,20:00,Premier League,Matchweek 25,Fri,Away,L,0.0,3.0,Brighton,0.5,1.4,69.0,31324.0,Enzo Fernández,4-2-3-1,5-4-1,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+25,2025-02-22,17:30,Premier League,Matchweek 26,Sat,Away,L,1.0,2.0,Aston Villa,2.3,2.3,48.0,42423.0,Reece James,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Chelsea
+26,2025-02-25,20:15,Premier League,Matchweek 27,Tue,Home,W,4.0,0.0,Southampton,2.4,0.7,60.0,39485.0,Enzo Fernández,4-2-3-1,5-4-1,Thomas Bramall,Match Report,,,,,,,,Chelsea
+27,2025-03-09,14:00,Premier League,Matchweek 28,Sun,Home,W,1.0,0.0,Leicester City,1.7,0.1,56.0,39750.0,Enzo Fernández,4-2-3-1,3-4-3,Tim Robinson,Match Report,,,,,,,,Chelsea
+28,2025-03-16,13:30,Premier League,Matchweek 29,Sun,Away,L,0.0,1.0,Arsenal,0.4,0.7,58.0,60311.0,Reece James,4-2-3-1,4-3-3,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+29,2025-04-03,20:00,Premier League,Matchweek 30,Thu,Home,W,1.0,0.0,Tottenham,1.0,0.9,51.0,39852.0,Enzo Fernández,4-2-3-1,4-3-3,Craig Pawson,Match Report,,,,,,,,Chelsea
+30,2025-04-06,14:00,Premier League,Matchweek 31,Sun,Away,D,0.0,0.0,Brentford,1.2,1.1,58.0,17183.0,Reece James,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Chelsea
+31,2025-04-13,14:00,Premier League,Matchweek 32,Sun,Home,D,2.0,2.0,Ipswich Town,2.2,1.1,73.0,39805.0,Enzo Fernández,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Chelsea
+32,2025-04-20,14:00,Premier League,Matchweek 33,Sun,Away,W,2.0,1.0,Fulham,0.9,0.3,59.0,27712.0,Reece James,4-2-3-1,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Chelsea
+33,2025-04-26,12:30,Premier League,Matchweek 34,Sat,Home,W,1.0,0.0,Everton,0.8,0.4,55.0,39894.0,Enzo Fernández,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+34,2025-05-04,16:30,Premier League,Matchweek 35,Sun,Home,W,3.0,1.0,Liverpool,3.1,1.0,36.0,39829.0,Enzo Fernández,4-2-3-1,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Chelsea
+35,2025-05-11,12:00,Premier League,Matchweek 36,Sun,Away,L,0.0,2.0,Newcastle Utd,0.7,1.6,55.0,52231.0,Enzo Fernández,4-2-3-1,3-4-3,John Brooks,Match Report,,,,,,,,Chelsea
+36,2025-05-16,20:15,Premier League,Matchweek 37,Fri,Home,W,1.0,0.0,Manchester Utd,0.8,0.3,47.0,39849.0,Reece James,4-2-3-1,3-4-3,Chris Kavanagh,Match Report,,,,,,,,Chelsea
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Away,W,1.0,0.0,Nott'ham Forest,1.1,1.2,48.0,30263.0,Reece James,4-2-3-1,4-3-1-2,Anthony Taylor,Match Report,,,,,,,,Chelsea
+0,,,,,,,,,,,,,,,,,,,,,10.0,3.0,17.1,0.0,0.0,0.0,Chelsea
+1,,,,,,,,,,,,,,,,,,,,,14.0,8.0,15.4,1.0,0.0,0.0,Chelsea
+2,,,,,,,,,,,,,,,,,,,,,13.0,7.0,15.9,1.0,0.0,0.0,Chelsea
+3,,,,,,,,,,,,,,,,,,,,,10.0,3.0,18.2,0.0,0.0,0.0,Chelsea
+4,,,,,,,,,,,,,,,,,,,,,12.0,5.0,15.0,0.0,0.0,0.0,Chelsea
+5,,,,,,,,,,,,,,,,,,,,,14.0,5.0,15.7,1.0,1.0,1.0,Chelsea
+6,,,,,,,,,,,,,,,,,,,,,22.0,8.0,17.2,0.0,0.0,0.0,Chelsea
+7,,,,,,,,,,,,,,,,,,,,,12.0,2.0,16.1,1.0,0.0,0.0,Chelsea
+8,,,,,,,,,,,,,,,,,,,,,17.0,7.0,16.7,0.0,0.0,0.0,Chelsea
+9,,,,,,,,,,,,,,,,,,,,,12.0,3.0,16.0,0.0,0.0,0.0,Chelsea
+10,,,,,,,,,,,,,,,,,,,,,17.0,3.0,20.8,3.0,0.0,0.0,Chelsea
+11,,,,,,,,,,,,,,,,,,,,,16.0,6.0,14.2,0.0,0.0,0.0,Chelsea
+12,,,,,,,,,,,,,,,,,,,,,17.0,8.0,15.8,0.0,0.0,0.0,Chelsea
+13,,,,,,,,,,,,,,,,,,,,,26.0,11.0,12.6,1.0,0.0,0.0,Chelsea
+14,,,,,,,,,,,,,,,,,,,,,15.0,6.0,17.9,0.0,2.0,2.0,Chelsea
+15,,,,,,,,,,,,,,,,,,,,,26.0,8.0,16.2,0.0,0.0,0.0,Chelsea
+16,,,,,,,,,,,,,,,,,,,,,12.0,4.0,16.8,2.0,0.0,0.0,Chelsea
+17,,,,,,,,,,,,,,,,,,,,,12.0,8.0,18.7,1.0,0.0,0.0,Chelsea
+18,,,,,,,,,,,,,,,,,,,,,20.0,4.0,17.1,0.0,0.0,0.0,Chelsea
+19,,,,,,,,,,,,,,,,,,,,,15.0,1.0,16.2,0.0,0.0,0.0,Chelsea
+20,,,,,,,,,,,,,,,,,,,,,26.0,10.0,16.6,2.0,0.0,0.0,Chelsea
+21,,,,,,,,,,,,,,,,,,,,,19.0,6.0,14.0,0.0,0.0,0.0,Chelsea
+22,,,,,,,,,,,,,,,,,,,,,10.0,4.0,16.5,0.0,0.0,0.0,Chelsea
+23,,,,,,,,,,,,,,,,,,,,,22.0,3.0,17.0,1.0,0.0,0.0,Chelsea
+24,,,,,,,,,,,,,,,,,,,,,8.0,0.0,16.9,0.0,0.0,0.0,Chelsea
+25,,,,,,,,,,,,,,,,,,,,,15.0,6.0,16.3,0.0,0.0,0.0,Chelsea
+26,,,,,,,,,,,,,,,,,,,,,19.0,10.0,15.6,1.0,0.0,0.0,Chelsea
+27,,,,,,,,,,,,,,,,,,,,,19.0,6.0,20.0,0.0,0.0,1.0,Chelsea
+28,,,,,,,,,,,,,,,,,,,,,8.0,2.0,21.8,0.0,0.0,0.0,Chelsea
+29,,,,,,,,,,,,,,,,,,,,,11.0,5.0,17.3,0.0,0.0,0.0,Chelsea
+30,,,,,,,,,,,,,,,,,,,,,21.0,5.0,19.0,0.0,0.0,0.0,Chelsea
+31,,,,,,,,,,,,,,,,,,,,,34.0,9.0,18.0,0.0,0.0,0.0,Chelsea
+32,,,,,,,,,,,,,,,,,,,,,13.0,7.0,17.5,1.0,0.0,0.0,Chelsea
+33,,,,,,,,,,,,,,,,,,,,,10.0,7.0,18.3,0.0,0.0,0.0,Chelsea
+34,,,,,,,,,,,,,,,,,,,,,16.0,5.0,14.3,0.0,1.0,1.0,Chelsea
+35,,,,,,,,,,,,,,,,,,,,,10.0,3.0,17.3,0.0,0.0,0.0,Chelsea
+36,,,,,,,,,,,,,,,,,,,,,11.0,3.0,19.3,1.0,0.0,0.0,Chelsea
+37,,,,,,,,,,,,,,,,,,,,,6.0,2.0,14.3,0.0,0.0,0.0,Chelsea
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-17,15:00,Premier League,Matchweek 1,Sat,Home,W,1,0,Southampton,0.3,1.8,23.0,52196.0,Bruno Guimarães,4-3-3,3-5-2,Craig Pawson,Match Report,,,,,,,,Newcastle United
+1,2024-08-25,14:00,Premier League,Matchweek 2,Sun,Away,D,1,1,Bournemouth,1.6,2.2,61.0,11161.0,Bruno Guimarães,4-3-3,4-2-3-1,David Coote,Match Report,,,,,,,,Newcastle United
+2,2024-09-01,13:30,Premier League,Matchweek 3,Sun,Home,W,2,1,Tottenham,1.8,1.2,35.0,52211.0,Bruno Guimarães,4-3-3,4-2-3-1,Robert Jones,Match Report,,,,,,,,Newcastle United
+3,2024-09-15,16:30,Premier League,Matchweek 4,Sun,Away,W,2,1,Wolves,1.5,1.2,51.0,30255.0,Bruno Guimarães,4-3-3,4-4-1-1,Chris Kavanagh,Match Report,,,,,,,,Newcastle United
+4,2024-09-21,15:00,Premier League,Matchweek 5,Sat,Away,L,1,3,Fulham,1.5,2.2,61.0,25700.0,Bruno Guimarães,4-3-3,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Newcastle United
+5,2024-09-28,12:30,Premier League,Matchweek 6,Sat,Home,D,1,1,Manchester City,1.6,0.9,38.0,52248.0,Bruno Guimarães,4-3-3,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Newcastle United
+6,2024-10-05,17:30,Premier League,Matchweek 7,Sat,Away,D,0,0,Everton,2.1,0.7,67.0,39265.0,Bruno Guimarães,4-3-3,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Newcastle United
+7,2024-10-19,15:00,Premier League,Matchweek 8,Sat,Home,L,0,1,Brighton,2.0,1.1,60.0,52220.0,Bruno Guimarães,4-3-3,4-4-2,Peter Bankes,Match Report,,,,,,,,Newcastle United
+8,2024-10-27,14:00,Premier League,Matchweek 9,Sun,Away,L,1,2,Chelsea,1.8,1.6,50.0,39526.0,Bruno Guimarães,4-3-3,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Newcastle United
+9,2024-11-02,12:30,Premier League,Matchweek 10,Sat,Home,W,1,0,Arsenal,0.5,1.1,37.0,52249.0,Bruno Guimarães,4-3-3,4-4-2,John Brooks,Match Report,,,,,,,,Newcastle United
+10,2024-11-10,14:00,Premier League,Matchweek 11,Sun,Away,W,3,1,Nott'ham Forest,1.6,0.6,56.0,30145.0,Bruno Guimarães,4-3-3,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Newcastle United
+11,2024-11-25,20:00,Premier League,Matchweek 12,Mon,Home,L,0,2,West Ham,1.6,0.9,53.0,52094.0,Bruno Guimarães,4-3-3,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Newcastle United
+12,2024-11-30,15:00,Premier League,Matchweek 13,Sat,Away,D,1,1,Crystal Palace,0.0,1.7,51.0,25101.0,Bruno Guimarães,4-3-3,3-4-3,Darren England,Match Report,,,,,,,,Newcastle United
+13,2024-12-04,19:30,Premier League,Matchweek 14,Wed,Home,D,3,3,Liverpool,2.1,1.9,42.0,52237.0,Bruno Guimarães,4-3-3,4-2-3-1,Andy Madley,Match Report,,,,,,,,Newcastle United
+14,2024-12-07,15:00,Premier League,Matchweek 15,Sat,Away,L,2,4,Brentford,1.5,1.2,57.0,17078.0,Bruno Guimarães,4-3-3,3-4-3,Simon Hooper,Match Report,,,,,,,,Newcastle United
+15,2024-12-14,15:00,Premier League,Matchweek 16,Sat,Home,W,4,0,Leicester City,3.8,0.2,59.0,52235.0,Bruno Guimarães,4-3-3,4-2-3-1,Thomas Bramall,Match Report,,,,,,,,Newcastle United
+16,2024-12-21,15:00,Premier League,Matchweek 17,Sat,Away,W,4,0,Ipswich Town,2.3,0.7,58.0,29774.0,Bruno Guimarães,4-3-3,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Newcastle United
+17,2024-12-26,15:00,Premier League,Matchweek 18,Thu,Home,W,3,0,Aston Villa,2.7,0.3,62.0,52168.0,Bruno Guimarães,4-3-3,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Newcastle United
+18,2024-12-30,20:00,Premier League,Matchweek 19,Mon,Away,W,2,0,Manchester Utd,1.9,0.8,48.0,73809.0,Bruno Guimarães,4-3-3,3-4-3,Simon Hooper,Match Report,,,,,,,,Newcastle United
+19,2025-01-04,12:30,Premier League,Matchweek 20,Sat,Away,W,2,1,Tottenham,2.5,0.9,44.0,61293.0,Bruno Guimarães,4-3-3,4-2-3-1,Andy Madley,Match Report,,,,,,,,Newcastle United
+20,2025-01-15,19:30,Premier League,Matchweek 21,Wed,Home,W,3,0,Wolves,2.1,1.6,60.0,51975.0,Bruno Guimarães,4-3-3,3-4-3,Darren England,Match Report,,,,,,,,Newcastle United
+21,2025-01-18,12:30,Premier League,Matchweek 22,Sat,Home,L,1,4,Bournemouth,0.8,2.0,56.0,52227.0,Bruno Guimarães,4-3-3,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Newcastle United
+22,2025-01-25,15:00,Premier League,Matchweek 23,Sat,Away,W,3,1,Southampton,2.9,0.8,47.0,31141.0,Bruno Guimarães,4-3-3,3-4-1-2,Samuel Barrott,Match Report,,,,,,,,Newcastle United
+23,2025-02-01,15:00,Premier League,Matchweek 24,Sat,Home,L,1,2,Fulham,0.8,1.6,49.0,52173.0,Bruno Guimarães,4-3-3,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Newcastle United
+24,2025-02-15,15:00,Premier League,Matchweek 25,Sat,Away,L,0,4,Manchester City,0.5,1.9,39.0,52479.0,Bruno Guimarães,4-3-3,4-2-3-1,Andy Madley,Match Report,,,,,,,,Newcastle United
+25,2025-02-23,14:00,Premier League,Matchweek 26,Sun,Home,W,4,3,Nott'ham Forest,2.9,1.7,57.0,52223.0,Bruno Guimarães,4-3-3,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Newcastle United
+26,2025-02-26,20:15,Premier League,Matchweek 27,Wed,Away,L,0,2,Liverpool,0.2,1.7,39.0,60374.0,Bruno Guimarães,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Newcastle United
+27,2025-03-10,20:00,Premier League,Matchweek 28,Mon,Away,W,1,0,West Ham,1.4,0.7,49.0,62463.0,Bruno Guimarães,4-3-3,3-5-2,Michael Salisbury,Match Report,,,,,,,,Newcastle United
+28,2025-04-02,19:45,Premier League,Matchweek 30,Wed,Home,W,2,1,Brentford,1.3,1.5,49.0,52021.0,Bruno Guimarães,4-3-3,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Newcastle United
+29,2025-04-07,20:00,Premier League,Matchweek 31,Mon,Away,W,3,0,Leicester City,3.2,0.5,42.0,30403.0,Bruno Guimarães,4-3-3,3-4-3,Robert Jones,Match Report,,,,,,,,Newcastle United
+30,2025-04-13,16:30,Premier League,Matchweek 32,Sun,Home,W,4,1,Manchester Utd,2.2,0.7,48.0,52252.0,Bruno Guimarães,4-3-3,3-4-3,Chris Kavanagh,Match Report,,,,,,,,Newcastle United
+31,2025-04-16,19:30,Premier League,Matchweek 29,Wed,Home,W,5,0,Crystal Palace,1.5,2.0,59.0,52197.0,Bruno Guimarães,4-3-3,3-4-3,Darren England,Match Report,,,,,,,,Newcastle United
+32,2025-04-19,17:30,Premier League,Matchweek 33,Sat,Away,L,1,4,Aston Villa,1.0,2.2,52.0,42618.0,Bruno Guimarães,4-3-3,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Newcastle United
+33,2025-04-26,15:00,Premier League,Matchweek 34,Sat,Home,W,3,0,Ipswich Town,2.4,0.1,77.0,52171.0,Bruno Guimarães,4-3-3,4-4-1-1,Michael Salisbury,Match Report,,,,,,,,Newcastle United
+34,2025-05-04,14:00,Premier League,Matchweek 35,Sun,Away,D,1,1,Brighton,1.7,0.7,55.0,31580.0,Bruno Guimarães,4-3-3,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Newcastle United
+35,2025-05-11,12:00,Premier League,Matchweek 36,Sun,Home,W,2,0,Chelsea,1.6,0.7,45.0,52231.0,Bruno Guimarães,3-4-3,4-2-3-1,John Brooks,Match Report,,,,,,,,Newcastle United
+36,2025-05-18,16:30,Premier League,Matchweek 37,Sun,Away,L,0,1,Arsenal,1.5,0.6,49.0,60160.0,Bruno Guimarães,3-4-3,4-3-3,Simon Hooper,Match Report,,,,,,,,Newcastle United
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Home,L,0,1,Everton,1.2,1.2,65.0,52221.0,Bruno Guimarães,3-4-3,4-2-3-1,Tony Harrington,Match Report,,,,,,,,Newcastle United
+0,,,,,,,,,,,,,,,,,,,,,3.0,1.0,13.2,0.0,0.0,0.0,Newcastle United
+1,,,,,,,,,,,,,,,,,,,,,14.0,5.0,12.6,0.0,0.0,0.0,Newcastle United
+2,,,,,,,,,,,,,,,,,,,,,9.0,3.0,14.0,0.0,0.0,0.0,Newcastle United
+3,,,,,,,,,,,,,,,,,,,,,14.0,6.0,17.9,0.0,0.0,0.0,Newcastle United
+4,,,,,,,,,,,,,,,,,,,,,16.0,5.0,16.9,1.0,0.0,0.0,Newcastle United
+5,,,,,,,,,,,,,,,,,,,,,10.0,3.0,15.1,0.0,1.0,1.0,Newcastle United
+6,,,,,,,,,,,,,,,,,,,,,13.0,1.0,13.8,0.0,0.0,1.0,Newcastle United
+7,,,,,,,,,,,,,,,,,,,,,21.0,6.0,17.3,2.0,0.0,0.0,Newcastle United
+8,,,,,,,,,,,,,,,,,,,,,11.0,2.0,14.0,1.0,0.0,0.0,Newcastle United
+9,,,,,,,,,,,,,,,,,,,,,9.0,4.0,14.6,0.0,0.0,0.0,Newcastle United
+10,,,,,,,,,,,,,,,,,,,,,17.0,6.0,16.1,0.0,0.0,0.0,Newcastle United
+11,,,,,,,,,,,,,,,,,,,,,18.0,2.0,16.1,0.0,0.0,0.0,Newcastle United
+12,,,,,,,,,,,,,,,,,,,,,1.0,0.0,6.9,0.0,0.0,0.0,Newcastle United
+13,,,,,,,,,,,,,,,,,,,,,17.0,6.0,19.1,1.0,0.0,0.0,Newcastle United
+14,,,,,,,,,,,,,,,,,,,,,16.0,3.0,16.2,0.0,0.0,0.0,Newcastle United
+15,,,,,,,,,,,,,,,,,,,,,27.0,11.0,15.1,1.0,0.0,0.0,Newcastle United
+16,,,,,,,,,,,,,,,,,,,,,15.0,7.0,14.1,0.0,0.0,0.0,Newcastle United
+17,,,,,,,,,,,,,,,,,,,,,22.0,7.0,15.8,1.0,0.0,0.0,Newcastle United
+18,,,,,,,,,,,,,,,,,,,,,12.0,4.0,15.2,0.0,0.0,0.0,Newcastle United
+19,,,,,,,,,,,,,,,,,,,,,14.0,4.0,14.2,0.0,0.0,0.0,Newcastle United
+20,,,,,,,,,,,,,,,,,,,,,17.0,5.0,17.0,0.0,0.0,0.0,Newcastle United
+21,,,,,,,,,,,,,,,,,,,,,13.0,4.0,19.0,1.0,0.0,0.0,Newcastle United
+22,,,,,,,,,,,,,,,,,,,,,16.0,7.0,19.3,0.0,1.0,1.0,Newcastle United
+23,,,,,,,,,,,,,,,,,,,,,11.0,4.0,15.3,0.0,0.0,0.0,Newcastle United
+24,,,,,,,,,,,,,,,,,,,,,3.0,1.0,10.7,0.0,0.0,0.0,Newcastle United
+25,,,,,,,,,,,,,,,,,,,,,12.0,4.0,11.6,0.0,1.0,1.0,Newcastle United
+26,,,,,,,,,,,,,,,,,,,,,3.0,0.0,19.3,1.0,0.0,0.0,Newcastle United
+27,,,,,,,,,,,,,,,,,,,,,9.0,3.0,13.3,0.0,0.0,0.0,Newcastle United
+28,,,,,,,,,,,,,,,,,,,,,21.0,4.0,17.5,0.0,0.0,0.0,Newcastle United
+29,,,,,,,,,,,,,,,,,,,,,16.0,5.0,18.7,1.0,0.0,0.0,Newcastle United
+30,,,,,,,,,,,,,,,,,,,,,13.0,6.0,13.4,0.0,0.0,0.0,Newcastle United
+31,,,,,,,,,,,,,,,,,,,,,14.0,7.0,18.4,0.0,0.0,0.0,Newcastle United
+32,,,,,,,,,,,,,,,,,,,,,10.0,3.0,14.3,0.0,0.0,0.0,Newcastle United
+33,,,,,,,,,,,,,,,,,,,,,24.0,3.0,17.3,0.0,1.0,1.0,Newcastle United
+34,,,,,,,,,,,,,,,,,,,,,12.0,4.0,19.2,2.0,1.0,1.0,Newcastle United
+35,,,,,,,,,,,,,,,,,,,,,15.0,6.0,12.3,0.0,0.0,0.0,Newcastle United
+36,,,,,,,,,,,,,,,,,,,,,14.0,5.0,14.3,1.0,0.0,0.0,Newcastle United
+37,,,,,,,,,,,,,,,,,,,,,17.0,6.0,17.3,1.0,0.0,0.0,Newcastle United
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-17,17:30,Premier League,Matchweek 1,Sat,Away,W,2.0,1.0,West Ham,2.0,2.3,48.0,62463.0,John McGinn,4-2-3-1,4-1-4-1,Tony Harrington,Match Report,,,,,,,,Aston Villa
+1,2024-08-24,17:30,Premier League,Matchweek 2,Sat,Home,L,0.0,2.0,Arsenal,1.2,0.9,40.0,41587.0,John McGinn,4-4-2,4-3-3,Michael Oliver,Match Report,,,,,,,,Aston Villa
+2,2024-08-31,15:00,Premier League,Matchweek 3,Sat,Away,W,2.0,1.0,Leicester City,1.4,0.4,43.0,31725.0,John McGinn,4-4-2,4-2-3-1,David Coote,Match Report,,,,,,,,Aston Villa
+3,2024-09-14,17:30,Premier League,Matchweek 4,Sat,Home,W,3.0,2.0,Everton,2.1,0.9,72.0,41573.0,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Aston Villa
+4,2024-09-21,15:00,Premier League,Matchweek 5,Sat,Home,W,3.0,1.0,Wolves,1.7,0.5,53.0,39978.0,John McGinn,4-2-3-1,4-1-4-1,Tim Robinson,Match Report,,,,,,,,Aston Villa
+5,2024-09-29,14:00,Premier League,Matchweek 6,Sun,Away,D,2.0,2.0,Ipswich Town,0.8,1.2,56.0,29943.0,Emiliano Martínez,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Aston Villa
+6,2024-10-06,14:00,Premier League,Matchweek 7,Sun,Home,D,0.0,0.0,Manchester Utd,0.5,0.6,53.0,42682.0,Emiliano Martínez,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Aston Villa
+7,2024-10-19,15:00,Premier League,Matchweek 8,Sat,Away,W,3.0,1.0,Fulham,1.6,1.8,48.0,26743.0,Emiliano Martínez,4-2-3-1,4-2-3-1,Darren England,Match Report,,,,,,,,Aston Villa
+8,2024-10-26,15:00,Premier League,Matchweek 9,Sat,Home,D,1.0,1.0,Bournemouth,1.8,0.3,57.0,42165.0,John McGinn,4-4-1-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Aston Villa
+9,2024-11-03,14:00,Premier League,Matchweek 10,Sun,Away,L,1.0,4.0,Tottenham,1.8,2.4,49.0,61253.0,John McGinn,4-2-3-1,4-3-3,Craig Pawson,Match Report,,,,,,,,Aston Villa
+10,2024-11-09,20:00,Premier League,Matchweek 11,Sat,Away,L,0.0,2.0,Liverpool,1.2,2.0,38.0,60292.0,Emiliano Martínez,4-2-3-1,4-2-3-1,David Coote,Match Report,,,,,,,,Aston Villa
+11,2024-11-23,15:00,Premier League,Matchweek 12,Sat,Home,D,2.0,2.0,Crystal Palace,3.0,1.3,69.0,42175.0,John McGinn,4-2-3-1,3-4-3,Tim Robinson,Match Report,,,,,,,,Aston Villa
+12,2024-12-01,13:30,Premier League,Matchweek 13,Sun,Away,L,0.0,3.0,Chelsea,1.2,1.6,36.0,40853.0,John McGinn,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Aston Villa
+13,2024-12-04,20:15,Premier League,Matchweek 14,Wed,Home,W,3.0,1.0,Brentford,2.4,0.9,49.0,42148.0,John McGinn,4-2-3-1,4-3-3,Lewis Smith,Match Report,,,,,,,,Aston Villa
+14,2024-12-07,15:00,Premier League,Matchweek 15,Sat,Home,W,1.0,0.0,Southampton,2.3,0.3,47.0,42453.0,John McGinn,4-2-3-1,5-3-2,Darren Bond,Match Report,,,,,,,,Aston Villa
+15,2024-12-14,17:30,Premier League,Matchweek 16,Sat,Away,L,1.0,2.0,Nott'ham Forest,0.4,1.7,50.0,30117.0,John McGinn,4-2-3-1,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Aston Villa
+16,2024-12-21,12:30,Premier League,Matchweek 17,Sat,Home,W,2.0,1.0,Manchester City,1.6,1.0,44.0,42345.0,John McGinn,4-2-3-1,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Aston Villa
+17,2024-12-26,15:00,Premier League,Matchweek 18,Thu,Away,L,0.0,3.0,Newcastle Utd,0.3,2.7,38.0,52168.0,John McGinn,4-2-3-1,4-3-3,Anthony Taylor,Match Report,,,,,,,,Aston Villa
+18,2024-12-30,19:45,Premier League,Matchweek 19,Mon,Home,D,2.0,2.0,Brighton,1.8,1.1,59.0,41414.0,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Aston Villa
+19,2025-01-04,15:00,Premier League,Matchweek 20,Sat,Home,W,2.0,1.0,Leicester City,1.4,0.4,60.0,42386.0,John McGinn,4-2-3-1,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Aston Villa
+20,2025-01-15,19:30,Premier League,Matchweek 21,Wed,Away,W,1.0,0.0,Everton,1.2,1.1,50.0,39085.0,Emiliano Martínez,4-2-3-1,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Aston Villa
+21,2025-01-18,17:30,Premier League,Matchweek 22,Sat,Away,D,2.0,2.0,Arsenal,1.0,1.3,34.0,60067.0,Emiliano Martínez,4-2-3-1,4-3-3,Chris Kavanagh,Match Report,,,,,,,,Aston Villa
+22,2025-01-26,16:30,Premier League,Matchweek 23,Sun,Home,D,1.0,1.0,West Ham,0.9,1.3,46.0,41628.0,Emiliano Martínez,4-2-3-1,3-4-3,Peter Bankes,Match Report,,,,,,,,Aston Villa
+23,2025-02-01,17:30,Premier League,Matchweek 24,Sat,Away,L,0.0,2.0,Wolves,0.4,1.6,68.0,31385.0,John McGinn,4-2-3-1,3-4-3,Andy Madley,Match Report,,,,,,,,Aston Villa
+24,2025-02-15,15:00,Premier League,Matchweek 25,Sat,Home,D,1.0,1.0,Ipswich Town,2.4,0.4,75.0,42510.0,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Aston Villa
+25,2025-02-19,19:30,Premier League,Matchweek 29,Wed,Home,D,2.0,2.0,Liverpool,0.6,2.5,52.0,41910.0,John McGinn,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Aston Villa
+26,2025-02-22,17:30,Premier League,Matchweek 26,Sat,Home,W,2.0,1.0,Chelsea,2.3,2.3,52.0,42423.0,John McGinn,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Aston Villa
+27,2025-02-25,19:30,Premier League,Matchweek 27,Tue,Away,L,1.0,4.0,Crystal Palace,0.4,4.3,64.0,24712.0,John McGinn,3-4-3,3-4-3,Samuel Barrott,Match Report,,,,,,,,Aston Villa
+28,2025-03-08,17:30,Premier League,Matchweek 28,Sat,Away,W,1.0,0.0,Brentford,1.3,0.8,41.0,17171.0,John McGinn,4-2-3-1,4-2-3-1,Jarred Gillett,Match Report,,,,,,,,Aston Villa
+29,2025-04-02,19:45,Premier League,Matchweek 30,Wed,Away,W,3.0,0.0,Brighton,1.2,0.9,44.0,27895.0,John McGinn,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Aston Villa
+30,2025-04-05,17:30,Premier League,Matchweek 31,Sat,Home,W,2.0,1.0,Nott'ham Forest,3.0,1.5,52.0,42743.0,Emiliano Martínez,4-2-3-1,3-4-1-2,Simon Hooper,Match Report,,,,,,,,Aston Villa
+31,2025-04-12,15:00,Premier League,Matchweek 32,Sat,Away,W,3.0,0.0,Southampton,3.0,0.3,60.0,30199.0,Emiliano Martínez,4-2-3-1,3-4-3,Thomas Bramall,Match Report,,,,,,,,Aston Villa
+32,2025-04-19,17:30,Premier League,Matchweek 33,Sat,Home,W,4.0,1.0,Newcastle Utd,2.2,1.0,48.0,42618.0,John McGinn,4-2-3-1,4-3-3,Jarred Gillett,Match Report,,,,,,,,Aston Villa
+33,2025-04-22,20:00,Premier League,Matchweek 34,Tue,Away,L,1.0,2.0,Manchester City,1.8,1.3,39.0,51834.0,Emiliano Martínez,4-2-3-1,4-1-4-1,Craig Pawson,Match Report,,,,,,,,Aston Villa
+34,2025-05-03,12:30,Premier League,Matchweek 35,Sat,Home,W,1.0,0.0,Fulham,1.0,0.9,52.0,42515.0,John McGinn,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Aston Villa
+35,2025-05-10,17:30,Premier League,Matchweek 36,Sat,Away,W,1.0,0.0,Bournemouth,1.0,0.8,34.0,11187.0,Emiliano Martínez,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,,,,,,,Aston Villa
+36,2025-05-16,19:30,Premier League,Matchweek 37,Fri,Home,W,2.0,0.0,Tottenham,1.4,0.5,67.0,42239.0,John McGinn,4-2-3-1,4-2-3-1,Peter Bankes,Match Report,,,,,,,,Aston Villa
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Away,L,0.0,2.0,Manchester Utd,0.4,2.9,33.0,73839.0,John McGinn,4-2-3-1,3-4-3,Thomas Bramall,Match Report,,,,,,,,Aston Villa
+0,,,,,,,,,,,,,,,,,,,,,15.0,3.0,15.2,0.0,0.0,0.0,Aston Villa
+1,,,,,,,,,,,,,,,,,,,,,11.0,3.0,16.0,0.0,0.0,0.0,Aston Villa
+2,,,,,,,,,,,,,,,,,,,,,10.0,5.0,17.9,0.0,0.0,0.0,Aston Villa
+3,,,,,,,,,,,,,,,,,,,,,17.0,7.0,14.0,0.0,0.0,0.0,Aston Villa
+4,,,,,,,,,,,,,,,,,,,,,9.0,3.0,13.7,1.0,0.0,0.0,Aston Villa
+5,,,,,,,,,,,,,,,,,,,,,7.0,3.0,19.0,1.0,0.0,0.0,Aston Villa
+6,,,,,,,,,,,,,,,,,,,,,11.0,1.0,20.3,1.0,0.0,0.0,Aston Villa
+7,,,,,,,,,,,,,,,,,,,,,14.0,5.0,15.1,1.0,0.0,0.0,Aston Villa
+8,,,,,,,,,,,,,,,,,,,,,18.0,8.0,15.1,0.0,0.0,0.0,Aston Villa
+9,,,,,,,,,,,,,,,,,,,,,12.0,1.0,16.2,0.0,0.0,0.0,Aston Villa
+10,,,,,,,,,,,,,,,,,,,,,12.0,2.0,11.6,0.0,0.0,0.0,Aston Villa
+11,,,,,,,,,,,,,,,,,,,,,16.0,4.0,14.9,0.0,0.0,1.0,Aston Villa
+12,,,,,,,,,,,,,,,,,,,,,10.0,3.0,13.4,0.0,0.0,0.0,Aston Villa
+13,,,,,,,,,,,,,,,,,,,,,19.0,9.0,15.0,0.0,1.0,1.0,Aston Villa
+14,,,,,,,,,,,,,,,,,,,,,18.0,4.0,14.2,0.0,0.0,0.0,Aston Villa
+15,,,,,,,,,,,,,,,,,,,,,8.0,2.0,15.6,0.0,0.0,0.0,Aston Villa
+16,,,,,,,,,,,,,,,,,,,,,11.0,6.0,13.9,0.0,0.0,0.0,Aston Villa
+17,,,,,,,,,,,,,,,,,,,,,4.0,1.0,17.0,1.0,0.0,0.0,Aston Villa
+18,,,,,,,,,,,,,,,,,,,,,19.0,3.0,17.9,0.0,1.0,1.0,Aston Villa
+19,,,,,,,,,,,,,,,,,,,,,13.0,5.0,15.9,0.0,0.0,0.0,Aston Villa
+20,,,,,,,,,,,,,,,,,,,,,11.0,3.0,20.5,1.0,0.0,0.0,Aston Villa
+21,,,,,,,,,,,,,,,,,,,,,8.0,4.0,16.9,0.0,0.0,0.0,Aston Villa
+22,,,,,,,,,,,,,,,,,,,,,14.0,4.0,18.0,1.0,0.0,0.0,Aston Villa
+23,,,,,,,,,,,,,,,,,,,,,10.0,3.0,20.9,0.0,0.0,0.0,Aston Villa
+24,,,,,,,,,,,,,,,,,,,,,25.0,6.0,18.6,2.0,0.0,0.0,Aston Villa
+25,,,,,,,,,,,,,,,,,,,,,9.0,3.0,18.0,0.0,0.0,0.0,Aston Villa
+26,,,,,,,,,,,,,,,,,,,,,12.0,6.0,13.2,0.0,0.0,0.0,Aston Villa
+27,,,,,,,,,,,,,,,,,,,,,6.0,2.0,10.0,0.0,0.0,0.0,Aston Villa
+28,,,,,,,,,,,,,,,,,,,,,12.0,4.0,16.9,1.0,0.0,0.0,Aston Villa
+29,,,,,,,,,,,,,,,,,,,,,8.0,5.0,14.1,0.0,0.0,0.0,Aston Villa
+30,,,,,,,,,,,,,,,,,,,,,17.0,8.0,16.4,1.0,0.0,0.0,Aston Villa
+31,,,,,,,,,,,,,,,,,,,,,23.0,8.0,21.1,1.0,0.0,2.0,Aston Villa
+32,,,,,,,,,,,,,,,,,,,,,23.0,9.0,14.3,0.0,0.0,0.0,Aston Villa
+33,,,,,,,,,,,,,,,,,,,,,6.0,2.0,16.2,0.0,1.0,1.0,Aston Villa
+34,,,,,,,,,,,,,,,,,,,,,10.0,3.0,15.8,0.0,0.0,0.0,Aston Villa
+35,,,,,,,,,,,,,,,,,,,,,6.0,3.0,14.9,0.0,0.0,0.0,Aston Villa
+36,,,,,,,,,,,,,,,,,,,,,18.0,7.0,17.2,0.0,0.0,0.0,Aston Villa
+37,,,,,,,,,,,,,,,,,,,,,6.0,1.0,19.5,0.0,0.0,0.0,Aston Villa
+,Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Sh,SoT,Dist,FK,PK,PKatt,team
+0,2024-08-17,15:00,Premier League,Matchweek 1,Sat,Home,D,1,1,Bournemouth,1.3,1.2,53.0,29763.0,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Nottingham Forest
+1,2024-08-24,15:00,Premier League,Matchweek 2,Sat,Away,W,1,0,Southampton,2.2,0.1,36.0,31150.0,Morgan Gibbs-White,4-2-3-1,3-5-2,Samuel Barrott,Match Report,,,,,,,,Nottingham Forest
+2,2024-08-31,15:00,Premier League,Matchweek 3,Sat,Home,D,1,1,Wolves,1.0,0.7,52.0,29918.0,Morgan Gibbs-White,4-2-3-1,4-4-1-1,Simon Hooper,Match Report,,,,,,,,Nottingham Forest
+3,2024-09-14,15:00,Premier League,Matchweek 4,Sat,Away,W,1,0,Liverpool,0.4,0.9,32.0,60344.0,Ryan Yates,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Nottingham Forest
+4,2024-09-22,14:00,Premier League,Matchweek 5,Sun,Away,D,2,2,Brighton,1.4,1.0,30.0,31444.0,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,,,,,,,Nottingham Forest
+5,2024-09-28,15:00,Premier League,Matchweek 6,Sat,Home,L,0,1,Fulham,0.8,1.3,41.0,30139.0,Ryan Yates,4-4-2,4-2-3-1,Joshua Smith,Match Report,,,,,,,,Nottingham Forest
+6,2024-10-06,14:00,Premier League,Matchweek 7,Sun,Away,D,1,1,Chelsea,0.9,2.3,35.0,39501.0,Ryan Yates,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Nottingham Forest
+7,2024-10-21,20:00,Premier League,Matchweek 8,Mon,Home,W,1,0,Crystal Palace,1.7,1.0,51.0,29443.0,Ryan Yates,4-2-3-1,3-1-4-2,Tim Robinson,Match Report,,,,,,,,Nottingham Forest
+8,2024-10-25,20:00,Premier League,Matchweek 9,Fri,Away,W,3,1,Leicester City,1.7,0.8,35.0,31879.0,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Nottingham Forest
+9,2024-11-02,15:00,Premier League,Matchweek 10,Sat,Home,W,3,0,West Ham,2.2,0.1,54.0,30112.0,Ryan Yates,4-2-3-1,3-4-3,Peter Bankes,Match Report,,,,,,,,Nottingham Forest
+10,2024-11-10,14:00,Premier League,Matchweek 11,Sun,Home,L,1,3,Newcastle Utd,0.6,1.6,44.0,30145.0,Ryan Yates,4-2-3-1,4-3-3,Anthony Taylor,Match Report,,,,,,,,Nottingham Forest
+11,2024-11-23,15:00,Premier League,Matchweek 12,Sat,Away,L,0,3,Arsenal,0.3,1.2,34.0,60298.0,Ryan Yates,4-2-3-1,4-3-3,Simon Hooper,Match Report,,,,,,,,Nottingham Forest
+12,2024-11-30,15:00,Premier League,Matchweek 13,Sat,Home,W,1,0,Ipswich Town,1.6,0.6,45.0,30237.0,Ryan Yates,4-2-3-1,4-2-3-1,Tony Harrington,Match Report,,,,,,,,Nottingham Forest
+13,2024-12-04,19:30,Premier League,Matchweek 14,Wed,Away,L,0,3,Manchester City,1.0,2.4,34.0,51764.0,Ryan Yates,4-2-3-1,4-2-3-1,Michael Oliver,Match Report,,,,,,,,Nottingham Forest
+14,2024-12-07,17:30,Premier League,Matchweek 15,Sat,Away,W,3,2,Manchester Utd,0.8,1.6,29.0,73778.0,Ryan Yates,4-2-3-1,3-4-3,Darren England,Match Report,,,,,,,,Nottingham Forest
+15,2024-12-14,17:30,Premier League,Matchweek 16,Sat,Home,W,2,1,Aston Villa,1.7,0.4,50.0,30117.0,Ryan Yates,4-2-3-1,4-2-3-1,Samuel Barrott,Match Report,,,,,,,,Nottingham Forest
+16,2024-12-21,15:00,Premier League,Matchweek 17,Sat,Away,W,2,0,Brentford,0.9,0.7,36.0,17115.0,Morgan Gibbs-White,3-4-3,4-3-3,Michael Oliver,Match Report,,,,,,,,Nottingham Forest
+17,2024-12-26,15:00,Premier League,Matchweek 18,Thu,Home,W,1,0,Tottenham,1.1,0.9,30.0,30200.0,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Nottingham Forest
+18,2024-12-29,15:00,Premier League,Matchweek 19,Sun,Away,W,2,0,Everton,1.5,0.9,36.0,25414.0,Morgan Gibbs-White,4-2-3-1,4-3-3,Tony Harrington,Match Report,,,,,,,,Nottingham Forest
+19,2025-01-06,20:00,Premier League,Matchweek 20,Mon,Away,W,3,0,Wolves,2.1,1.5,40.0,29940.0,Morgan Gibbs-White,4-2-3-1,3-4-3,Peter Bankes,Match Report,,,,,,,,Nottingham Forest
+20,2025-01-14,20:00,Premier League,Matchweek 21,Tue,Home,D,1,1,Liverpool,0.3,2.0,30.0,30249.0,Ryan Yates,4-2-3-1,4-2-3-1,Chris Kavanagh,Match Report,,,,,,,,Nottingham Forest
+21,2025-01-19,14:00,Premier League,Matchweek 22,Sun,Home,W,3,2,Southampton,1.8,0.9,45.0,30180.0,Morgan Gibbs-White,4-2-3-1,3-4-1-2,Anthony Taylor,Match Report,,,,,,,,Nottingham Forest
+22,2025-01-25,15:00,Premier League,Matchweek 23,Sat,Away,L,0,5,Bournemouth,1.0,1.7,50.0,11228.0,Ryan Yates,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Nottingham Forest
+23,2025-02-01,12:30,Premier League,Matchweek 24,Sat,Home,W,7,0,Brighton,3.3,0.9,38.0,30164.0,Morgan Gibbs-White,3-5-2,4-1-4-1,Simon Hooper,Match Report,,,,,,,,Nottingham Forest
+24,2025-02-15,15:00,Premier League,Matchweek 25,Sat,Away,L,1,2,Fulham,0.4,2.1,45.0,27164.0,Morgan Gibbs-White,3-5-2,4-2-3-1,Thomas Bramall,Match Report,,,,,,,,Nottingham Forest
+25,2025-02-23,14:00,Premier League,Matchweek 26,Sun,Away,L,3,4,Newcastle Utd,1.7,2.9,43.0,52223.0,Morgan Gibbs-White,4-2-3-1,4-3-3,Jarred Gillett,Match Report,,,,,,,,Nottingham Forest
+26,2025-02-26,19:30,Premier League,Matchweek 27,Wed,Home,D,0,0,Arsenal,0.4,1.0,36.0,30200.0,Morgan Gibbs-White,4-2-3-1,4-3-3,Andy Madley,Match Report,,,,,,,,Nottingham Forest
+27,2025-03-08,12:30,Premier League,Matchweek 28,Sat,Home,W,1,0,Manchester City,0.7,0.9,31.0,30252.0,Morgan Gibbs-White,4-2-3-1,4-1-4-1,Chris Kavanagh,Match Report,,,,,,,,Nottingham Forest
+28,2025-03-15,15:00,Premier League,Matchweek 29,Sat,Away,W,4,2,Ipswich Town,1.5,0.4,45.0,29878.0,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Michael Salisbury,Match Report,,,,,,,,Nottingham Forest
+29,2025-04-01,20:00,Premier League,Matchweek 30,Tue,Home,W,1,0,Manchester Utd,0.5,1.6,32.0,30249.0,Ryan Yates,4-2-3-1,3-4-3,Jarred Gillett,Match Report,,,,,,,,Nottingham Forest
+30,2025-04-05,17:30,Premier League,Matchweek 31,Sat,Away,L,1,2,Aston Villa,1.5,3.0,48.0,42743.0,Ryan Yates,3-4-1-2,4-2-3-1,Simon Hooper,Match Report,,,,,,,,Nottingham Forest
+31,2025-04-12,15:00,Premier League,Matchweek 32,Sat,Home,L,0,1,Everton,0.5,1.4,43.0,30199.0,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Craig Pawson,Match Report,,,,,,,,Nottingham Forest
+32,2025-04-21,20:00,Premier League,Matchweek 33,Mon,Away,W,2,1,Tottenham,0.5,2.1,31.0,59314.0,Morgan Gibbs-White,4-2-2-2,4-3-3,Peter Bankes,Match Report,,,,,,,,Nottingham Forest
+33,2025-05-01,19:30,Premier League,Matchweek 34,Thu,Home,L,0,2,Brentford,0.9,1.3,55.0,29040.0,Ryan Yates,4-2-3-1,4-2-3-1,Darren England,Match Report,,,,,,,,Nottingham Forest
+34,2025-05-05,20:00,Premier League,Matchweek 35,Mon,Away,D,1,1,Crystal Palace,0.7,2.3,50.0,25096.0,Morgan Gibbs-White,4-2-3-1,3-4-3,Andy Madley,Match Report,,,,,,,,Nottingham Forest
+35,2025-05-11,14:15,Premier League,Matchweek 36,Sun,Home,D,2,2,Leicester City,1.3,1.1,55.0,30245.0,Morgan Gibbs-White,4-2-3-1,4-2-3-1,Tony Harrington,Match Report,,,,,,,,Nottingham Forest
+36,2025-05-18,14:15,Premier League,Matchweek 37,Sun,Away,W,2,1,West Ham,1.9,1.1,40.0,62466.0,Morgan Gibbs-White,4-3-1-2,3-4-1-2,Samuel Barrott,Match Report,,,,,,,,Nottingham Forest
+37,2025-05-25,16:00,Premier League,Matchweek 38,Sun,Home,L,0,1,Chelsea,1.2,1.1,52.0,30263.0,Morgan Gibbs-White,4-3-1-2,4-2-3-1,Anthony Taylor,Match Report,,,,,,,,Nottingham Forest
+0,,,,,,,,,,,,,,,,,,,,,14.0,8.0,19.2,0.0,0.0,0.0,Nottingham Forest
+1,,,,,,,,,,,,,,,,,,,,,23.0,8.0,17.2,0.0,0.0,0.0,Nottingham Forest
+2,,,,,,,,,,,,,,,,,,,,,16.0,5.0,14.6,1.0,0.0,0.0,Nottingham Forest
+3,,,,,,,,,,,,,,,,,,,,,5.0,3.0,18.6,0.0,0.0,0.0,Nottingham Forest
+4,,,,,,,,,,,,,,,,,,,,,3.0,2.0,17.4,0.0,1.0,1.0,Nottingham Forest
+5,,,,,,,,,,,,,,,,,,,,,11.0,1.0,19.3,0.0,0.0,0.0,Nottingham Forest
+6,,,,,,,,,,,,,,,,,,,,,16.0,9.0,20.2,2.0,0.0,0.0,Nottingham Forest
+7,,,,,,,,,,,,,,,,,,,,,20.0,6.0,18.0,0.0,0.0,0.0,Nottingham Forest
+8,,,,,,,,,,,,,,,,,,,,,20.0,5.0,21.6,1.0,0.0,0.0,Nottingham Forest
+9,,,,,,,,,,,,,,,,,,,,,19.0,6.0,18.7,1.0,0.0,0.0,Nottingham Forest
+10,,,,,,,,,,,,,,,,,,,,,9.0,3.0,16.4,0.0,0.0,0.0,Nottingham Forest
+11,,,,,,,,,,,,,,,,,,,,,7.0,0.0,16.3,1.0,0.0,0.0,Nottingham Forest
+12,,,,,,,,,,,,,,,,,,,,,11.0,4.0,16.9,1.0,1.0,1.0,Nottingham Forest
+13,,,,,,,,,,,,,,,,,,,,,12.0,3.0,16.6,0.0,0.0,0.0,Nottingham Forest
+14,,,,,,,,,,,,,,,,,,,,,11.0,3.0,16.3,0.0,0.0,0.0,Nottingham Forest
+15,,,,,,,,,,,,,,,,,,,,,17.0,6.0,15.2,0.0,0.0,0.0,Nottingham Forest
+16,,,,,,,,,,,,,,,,,,,,,10.0,6.0,17.4,0.0,0.0,0.0,Nottingham Forest
+17,,,,,,,,,,,,,,,,,,,,,10.0,3.0,15.5,0.0,0.0,0.0,Nottingham Forest
+18,,,,,,,,,,,,,,,,,,,,,11.0,7.0,17.4,0.0,0.0,0.0,Nottingham Forest
+19,,,,,,,,,,,,,,,,,,,,,11.0,3.0,16.2,1.0,0.0,0.0,Nottingham Forest
+20,,,,,,,,,,,,,,,,,,,,,6.0,3.0,26.8,1.0,0.0,0.0,Nottingham Forest
+21,,,,,,,,,,,,,,,,,,,,,14.0,4.0,16.0,1.0,0.0,0.0,Nottingham Forest
+22,,,,,,,,,,,,,,,,,,,,,18.0,4.0,18.0,2.0,0.0,0.0,Nottingham Forest
+23,,,,,,,,,,,,,,,,,,,,,13.0,8.0,13.4,0.0,1.0,1.0,Nottingham Forest
+24,,,,,,,,,,,,,,,,,,,,,8.0,2.0,17.8,0.0,0.0,0.0,Nottingham Forest
+25,,,,,,,,,,,,,,,,,,,,,17.0,5.0,17.0,0.0,0.0,0.0,Nottingham Forest
+26,,,,,,,,,,,,,,,,,,,,,6.0,2.0,16.9,0.0,0.0,0.0,Nottingham Forest
+27,,,,,,,,,,,,,,,,,,,,,9.0,4.0,14.8,0.0,0.0,0.0,Nottingham Forest
+28,,,,,,,,,,,,,,,,,,,,,11.0,6.0,18.2,0.0,0.0,0.0,Nottingham Forest
+29,,,,,,,,,,,,,,,,,,,,,8.0,2.0,17.9,0.0,0.0,0.0,Nottingham Forest
+30,,,,,,,,,,,,,,,,,,,,,19.0,3.0,19.0,0.0,0.0,0.0,Nottingham Forest
+31,,,,,,,,,,,,,,,,,,,,,10.0,5.0,21.4,0.0,0.0,0.0,Nottingham Forest
+32,,,,,,,,,,,,,,,,,,,,,4.0,3.0,21.4,0.0,0.0,0.0,Nottingham Forest
+33,,,,,,,,,,,,,,,,,,,,,14.0,5.0,15.4,0.0,0.0,0.0,Nottingham Forest
+34,,,,,,,,,,,,,,,,,,,,,12.0,4.0,19.2,1.0,0.0,0.0,Nottingham Forest
+35,,,,,,,,,,,,,,,,,,,,,15.0,4.0,17.1,1.0,0.0,0.0,Nottingham Forest
+36,,,,,,,,,,,,,,,,,,,,,10.0,5.0,14.9,0.0,0.0,0.0,Nottingham Forest
+37,,,,,,,,,,,,,,,,,,,,,10.0,2.0,14.0,1.0,0.0,0.0,Nottingham Forest

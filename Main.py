@@ -58,9 +58,11 @@ def web_scraping():
         shooting = shooting.drop(['Gls','SoT%','G/Sh','G/SoT','xG','npxG', 'npxG/Sh', 'G-xG','np:G-xG'],axis=1)
         index = matches[0][((matches[0].Comp != "Premier League"))].index
         matches = matches[0].drop(index)
-        matches = pd.concat([matches,shooting])
-        matches['team'] = team_name_list[i]
-        matches_csv = matches.to_csv()
+        matches = matches.reset_index(drop = True)
+        shooting = shooting.reset_index(drop = True)
+        matches_merged = pd.concat([matches,shooting], axis = 1)
+        matches_merged['team'] = team_name_list[i]
+        matches_csv = matches_merged.to_csv()
         with open("test2.csv","a") as outfile:
             outfile.write(matches_csv)
 
