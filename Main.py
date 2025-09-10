@@ -6,6 +6,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score
 from bs4 import BeautifulSoup
 import cloudscraper
+import time
 
 #load_dotenv()
 #api_key = os.getenv('KEY')
@@ -26,8 +27,10 @@ def web_scraping():
     scraper = cloudscraper.create_scraper()
     html = scraper.get(url)
     soup = BeautifulSoup(html.text)
+    print(soup)
     standings_table = soup.select('table.stats_table')[0]
     links = standings_table.find_all('a')
+    time.sleep(10)
     links = [l.get("href") for l in links]
     
     links = [l for l in links if '/squads/' in l]
@@ -43,6 +46,7 @@ def web_scraping():
         team_url = team_urls[i]
         scraper = cloudscraper.create_scraper()
         data = scraper.get(team_url)
+        time.sleep(10)
         matches = pd.read_html(data.text, match = "Scores & Fixtures")
         soup = BeautifulSoup(data.text)
         links = soup.find_all('a')
@@ -50,7 +54,7 @@ def web_scraping():
         links = [l for l in links if l and 'all_comps/shooting/' in l]
         scraper = cloudscraper.create_scraper()
         data = scraper.get(f"https://fbref.com{links[0]}")
-        
+        time.sleep(10)        
         shooting = pd.read_html(data.text,match="Shooting", header=[1])[0]    
         index = shooting[(shooting['Comp'] != "Premier League")].index
         shooting = shooting.drop(index)
@@ -111,10 +115,22 @@ def main():
     }
     mapping = MissingDict(**maps_values)
     combined["new_team"] = combined["team"].map(mapping)
-    merged = combined.merge(combined, left_on=["date","new_team"],urlright_on=["date", "opponent"])
-    print(merged[(merged["prediction_x"] == 1) & (merged["prediction_y"] == 0)]["actual_x"].value_counts())
-    print(merged)
+    merged = combined.merge(combined, left_on=["date","new_team"],right_on=["date", "opponent"])
+    
+    merged_csv = merged.to_csv()
+    with open ("predictions.csv","w") as outfile:
+        outfile.write(merged_csv)
 
+def get_prediction(home,away):
+    df = pd.read_csv('predictions.csv')
+    match = df[(df['new_team_x'] == home) & (df['new_team_y'] == away)]
+    prediction = match['prediction_x']
+    prediction = prediction.to_string(index = False)
+    if prediction == "0":
+        return(home+ " will lose to " +away)
+    elif prediction == "1": 
+        return(home+ " will beat " +away)
 
-
-web_scraping()
+#web_scraping()
+main()
+print(get_prediction("Manchester City","Chelsea"))
