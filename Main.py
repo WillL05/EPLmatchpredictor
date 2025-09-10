@@ -87,8 +87,8 @@ def rolling_averages(group,cols,new_cols):
 
 def make_predictions(data,predictors):
     random_forest = RandomForestClassifier(n_estimators=50, min_samples_split=10, random_state=1)
-    train = data[data["date"] < '2025-01-01']
-    test = data[data["date"] > "2025-01-01"]
+    train = data[data["date"] <= '2025-01-01']
+    test = data[data["date"] >= "2023-01-01"]
     random_forest.fit(train[predictors], train["target"])
     preds = random_forest.predict(test[predictors])
     combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
@@ -114,10 +114,12 @@ def main():
     maps_values = {
         "Brighton & Hove Albion": "Brighton",
         "Manchester United": "Manchester Utd",
-        "newcastle united": "Newcastle Utd",
+        "Newcastle United": "Newcastle Utd",
         "Tottenham Hotspur": "Tottenham", 
         "West Ham United": "West Ham",
         "Wolverhampton Wanderers": "Wolves",
+        "Nott'ham Forest":"Nottingham Forest",
+        "Ipswich Town": "Ipswich" 
     }
     mapping = MissingDict(**maps_values)
     combined["new_team"] = combined["team"].map(mapping)
@@ -139,4 +141,4 @@ def get_prediction(home,away):
 
 #web_scraping()
 main()
-print(get_prediction("Manchester City","Chelsea"))
+print(get_prediction("West Ham","Tottenham"))
