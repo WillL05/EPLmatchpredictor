@@ -11,7 +11,9 @@ import time
 #load_dotenv()
 #api_key = os.getenv('KEY')
 def load_csv():
-    csv = pd.read_csv("matches.csv",index_col=0)
+    csv = pd.read_csv("test2.csv",index_col=0)
+    csv.columns = csv.columns.str.lower()
+    
     csv["date"] = pd.to_datetime(csv["date"])
     csv["home/away"] = csv["venue"].astype("category").cat.codes
     csv["team_code"] = csv["team"].astype("category").cat.codes
@@ -27,10 +29,9 @@ def web_scraping():
     scraper = cloudscraper.create_scraper()
     html = scraper.get(url)
     soup = BeautifulSoup(html.text)
-    print(soup)
+    
     standings_table = soup.select('table.stats_table')[0]
     links = standings_table.find_all('a')
-    time.sleep(10)
     links = [l.get("href") for l in links]
     
     links = [l for l in links if '/squads/' in l]
@@ -54,7 +55,7 @@ def web_scraping():
         links = [l for l in links if l and 'all_comps/shooting/' in l]
         scraper = cloudscraper.create_scraper()
         data = scraper.get(f"https://fbref.com{links[0]}")
-        time.sleep(10)        
+               
         shooting = pd.read_html(data.text,match="Shooting", header=[1])[0]    
         index = shooting[(shooting['Comp'] != "Premier League")].index
         shooting = shooting.drop(index)
@@ -66,7 +67,12 @@ def web_scraping():
         shooting = shooting.reset_index(drop = True)
         matches_merged = pd.concat([matches,shooting], axis = 1)
         matches_merged['team'] = team_name_list[i]
-        matches_csv = matches_merged.to_csv()
+        
+        if(i < 1):
+            matches_csv = matches_merged.to_csv()
+        if(i >= 1):
+            matches_csv = matches_merged.to_csv(header=False)
+
         with open("test2.csv","a") as outfile:
             outfile.write(matches_csv)
 
@@ -81,8 +87,8 @@ def rolling_averages(group,cols,new_cols):
 
 def make_predictions(data,predictors):
     random_forest = RandomForestClassifier(n_estimators=50, min_samples_split=10, random_state=1)
-    train = data[data["date"] < '2022-01-01']
-    test = data[data["date"] > "2022-01-01"]
+    train = data[data["date"] < '2025-01-01']
+    test = data[data["date"] > "2025-01-01"]
     random_forest.fit(train[predictors], train["target"])
     preds = random_forest.predict(test[predictors])
     combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
