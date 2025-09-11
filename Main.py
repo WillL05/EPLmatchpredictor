@@ -113,14 +113,15 @@ def main():
     class MissingDict(dict):
         __missing__ = lambda self, key: key
     maps_values = {
-        "Brighton & Hove Albion": "Brighton",
+        "Brighton and Hove Albion": "Brighton",
         "Manchester United": "Manchester Utd",
         "Newcastle United": "Newcastle Utd",
         "Tottenham Hotspur": "Tottenham", 
         "West Ham United": "West Ham",
         "Wolverhampton Wanderers": "Wolves",
         "Nott'ham Forest":"Nottingham Forest",
-        "Ipswich Town": "Ipswich" 
+        "Ipswich Town": "Ipswich" ,
+        "Brighton": "Brighton",
     }
     mapping = MissingDict(**maps_values)
     combined["new_team"] = combined["team"].map(mapping)

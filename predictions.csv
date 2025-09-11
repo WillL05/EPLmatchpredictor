@@ -1,7 +1,7 @@
 ,actual_x,prediction_x,date,team_x,opponent_x,result_x,new_team_x,new_opponent_x,actual_y,prediction_y,team_y,opponent_y,result_y,new_team_y,new_opponent_y
 0,1,1,2024-08-17,Arsenal,Wolves,W,Arsenal,Wolves,0,0,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal
 1,1,1,2024-08-24,Arsenal,Aston Villa,W,Arsenal,Aston Villa,0,0,Aston Villa,Arsenal,L,Aston Villa,Arsenal
-2,0,0,2024-08-31,Arsenal,Brighton,D,Arsenal,Brighton,0,0,Brighton and Hove Albion,Arsenal,D,Brighton and Hove Albion,Arsenal
+2,0,0,2024-08-31,Arsenal,Brighton,D,Arsenal,Brighton,0,0,Brighton and Hove Albion,Arsenal,D,Brighton,Arsenal
 3,1,1,2024-09-15,Arsenal,Tottenham,W,Arsenal,Tottenham,0,0,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal
 4,0,0,2024-09-22,Arsenal,Manchester City,D,Arsenal,Manchester City,0,0,Manchester City,Arsenal,D,Manchester City,Arsenal
 5,1,1,2024-09-28,Arsenal,Leicester City,W,Arsenal,Leicester City,0,0,Leicester City,Arsenal,L,Leicester City,Arsenal
@@ -18,7 +18,7 @@
 16,1,1,2024-12-21,Arsenal,Crystal Palace,W,Arsenal,Crystal Palace,0,0,Crystal Palace,Arsenal,L,Crystal Palace,Arsenal
 17,1,1,2024-12-27,Arsenal,Ipswich Town,W,Arsenal,Ipswich,0,0,Ipswich Town,Arsenal,L,Ipswich,Arsenal
 18,1,1,2025-01-01,Arsenal,Brentford,W,Arsenal,Brentford,0,0,Brentford,Arsenal,L,Brentford,Arsenal
-19,0,0,2025-01-04,Arsenal,Brighton,D,Arsenal,Brighton,0,0,Brighton and Hove Albion,Arsenal,D,Brighton and Hove Albion,Arsenal
+19,0,0,2025-01-04,Arsenal,Brighton,D,Arsenal,Brighton,0,0,Brighton and Hove Albion,Arsenal,D,Brighton,Arsenal
 20,1,1,2025-01-15,Arsenal,Tottenham,W,Arsenal,Tottenham,0,0,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal
 21,0,0,2025-01-18,Arsenal,Aston Villa,D,Arsenal,Aston Villa,0,0,Aston Villa,Arsenal,D,Aston Villa,Arsenal
 22,1,1,2025-01-25,Arsenal,Wolves,W,Arsenal,Wolves,0,0,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal
@@ -55,7 +55,7 @@
 53,0,0,2024-12-14,Aston Villa,Nott'ham Forest,L,Aston Villa,Nottingham Forest,1,1,Nottingham Forest,Aston Villa,W,Nottingham Forest,Aston Villa
 54,1,1,2024-12-21,Aston Villa,Manchester City,W,Aston Villa,Manchester City,0,0,Manchester City,Aston Villa,L,Manchester City,Aston Villa
 55,0,0,2024-12-26,Aston Villa,Newcastle Utd,L,Aston Villa,Newcastle Utd,1,1,Newcastle United,Aston Villa,W,Newcastle Utd,Aston Villa
-56,0,0,2024-12-30,Aston Villa,Brighton,D,Aston Villa,Brighton,0,0,Brighton and Hove Albion,Aston Villa,D,Brighton and Hove Albion,Aston Villa
+56,0,0,2024-12-30,Aston Villa,Brighton,D,Aston Villa,Brighton,0,0,Brighton and Hove Albion,Aston Villa,D,Brighton,Aston Villa
 57,1,1,2025-01-04,Aston Villa,Leicester City,W,Aston Villa,Leicester City,0,0,Leicester City,Aston Villa,L,Leicester City,Aston Villa
 58,1,1,2025-01-15,Aston Villa,Everton,W,Aston Villa,Everton,0,0,Everton,Aston Villa,L,Everton,Aston Villa
 59,0,0,2025-01-18,Aston Villa,Arsenal,D,Aston Villa,Arsenal,0,0,Arsenal,Aston Villa,D,Arsenal,Aston Villa
@@ -66,7 +66,7 @@
 64,1,1,2025-02-22,Aston Villa,Chelsea,W,Aston Villa,Chelsea,0,0,Chelsea,Aston Villa,L,Chelsea,Aston Villa
 65,0,0,2025-02-25,Aston Villa,Crystal Palace,L,Aston Villa,Crystal Palace,1,1,Crystal Palace,Aston Villa,W,Crystal Palace,Aston Villa
 66,1,1,2025-03-08,Aston Villa,Brentford,W,Aston Villa,Brentford,0,0,Brentford,Aston Villa,L,Brentford,Aston Villa
-67,1,1,2025-04-02,Aston Villa,Brighton,W,Aston Villa,Brighton,0,0,Brighton and Hove Albion,Aston Villa,L,Brighton and Hove Albion,Aston Villa
+67,1,1,2025-04-02,Aston Villa,Brighton,W,Aston Villa,Brighton,0,0,Brighton and Hove Albion,Aston Villa,L,Brighton,Aston Villa
 68,1,1,2025-04-05,Aston Villa,Nott'ham Forest,W,Aston Villa,Nottingham Forest,0,0,Nottingham Forest,Aston Villa,L,Nottingham Forest,Aston Villa
 69,1,1,2025-04-12,Aston Villa,Southampton,W,Aston Villa,Southampton,0,0,Southampton,Aston Villa,L,Southampton,Aston Villa
 70,1,1,2025-04-19,Aston Villa,Newcastle Utd,W,Aston Villa,Newcastle Utd,0,0,Newcastle United,Aston Villa,L,Newcastle Utd,Aston Villa
@@ -86,7 +86,7 @@
 84,0,0,2024-10-26,Bournemouth,Aston Villa,D,Bournemouth,Aston Villa,0,0,Aston Villa,Bournemouth,D,Aston Villa,Bournemouth
 85,1,1,2024-11-02,Bournemouth,Manchester City,W,Bournemouth,Manchester City,0,0,Manchester City,Bournemouth,L,Manchester City,Bournemouth
 86,0,0,2024-11-09,Bournemouth,Brentford,L,Bournemouth,Brentford,1,1,Brentford,Bournemouth,W,Brentford,Bournemouth
-87,0,0,2024-11-23,Bournemouth,Brighton,L,Bournemouth,Brighton,1,1,Brighton and Hove Albion,Bournemouth,W,Brighton and Hove Albion,Bournemouth
+87,0,0,2024-11-23,Bournemouth,Brighton,L,Bournemouth,Brighton,1,1,Brighton and Hove Albion,Bournemouth,W,Brighton,Bournemouth
 88,1,1,2024-11-30,Bournemouth,Wolves,W,Bournemouth,Wolves,0,0,Wolverhampton Wanderers,Bournemouth,L,Wolves,Bournemouth
 89,1,1,2024-12-05,Bournemouth,Tottenham,W,Bournemouth,Tottenham,0,0,Tottenham Hotspur,Bournemouth,L,Tottenham,Bournemouth
 90,1,1,2024-12-08,Bournemouth,Ipswich Town,W,Bournemouth,Ipswich,0,0,Ipswich Town,Bournemouth,L,Ipswich,Bournemouth
@@ -101,7 +101,7 @@
 99,0,0,2025-02-01,Bournemouth,Liverpool,L,Bournemouth,Liverpool,1,1,Liverpool,Bournemouth,W,Liverpool,Bournemouth
 100,1,1,2025-02-15,Bournemouth,Southampton,W,Bournemouth,Southampton,0,0,Southampton,Bournemouth,L,Southampton,Bournemouth
 101,0,0,2025-02-22,Bournemouth,Wolves,L,Bournemouth,Wolves,1,1,Wolverhampton Wanderers,Bournemouth,W,Wolves,Bournemouth
-102,0,0,2025-02-25,Bournemouth,Brighton,L,Bournemouth,Brighton,1,1,Brighton and Hove Albion,Bournemouth,W,Brighton and Hove Albion,Bournemouth
+102,0,0,2025-02-25,Bournemouth,Brighton,L,Bournemouth,Brighton,1,1,Brighton and Hove Albion,Bournemouth,W,Brighton,Bournemouth
 103,0,0,2025-03-09,Bournemouth,Tottenham,D,Bournemouth,Tottenham,0,0,Tottenham Hotspur,Bournemouth,D,Tottenham,Bournemouth
 104,0,0,2025-03-15,Bournemouth,Brentford,L,Bournemouth,Brentford,1,1,Brentford,Bournemouth,W,Brentford,Bournemouth
 105,0,0,2025-04-02,Bournemouth,Ipswich Town,L,Bournemouth,Ipswich,1,1,Ipswich Town,Bournemouth,W,Ipswich,Bournemouth
@@ -130,7 +130,7 @@
 128,1,1,2024-12-07,Brentford,Newcastle Utd,W,Brentford,Newcastle Utd,0,0,Newcastle United,Brentford,L,Newcastle Utd,Brentford
 129,0,0,2024-12-15,Brentford,Chelsea,L,Brentford,Chelsea,1,1,Chelsea,Brentford,W,Chelsea,Brentford
 130,0,0,2024-12-21,Brentford,Nott'ham Forest,L,Brentford,Nottingham Forest,1,1,Nottingham Forest,Brentford,W,Nottingham Forest,Brentford
-131,0,0,2024-12-27,Brentford,Brighton,D,Brentford,Brighton,0,0,Brighton and Hove Albion,Brentford,D,Brighton and Hove Albion,Brentford
+131,0,0,2024-12-27,Brentford,Brighton,D,Brentford,Brighton,0,0,Brighton and Hove Albion,Brentford,D,Brighton,Brentford
 132,0,0,2025-01-01,Brentford,Arsenal,L,Brentford,Arsenal,1,1,Arsenal,Brentford,W,Arsenal,Brentford
 133,1,1,2025-01-04,Brentford,Southampton,W,Brentford,Southampton,0,0,Southampton,Brentford,L,Southampton,Brentford
 134,0,0,2025-01-14,Brentford,Manchester City,D,Brentford,Manchester City,0,0,Manchester City,Brentford,D,Manchester City,Brentford
@@ -145,579 +145,617 @@
 143,0,0,2025-04-02,Brentford,Newcastle Utd,L,Brentford,Newcastle Utd,1,1,Newcastle United,Brentford,W,Newcastle Utd,Brentford
 144,0,0,2025-04-06,Brentford,Chelsea,D,Brentford,Chelsea,0,0,Chelsea,Brentford,D,Chelsea,Brentford
 145,0,0,2025-04-12,Brentford,Arsenal,D,Brentford,Arsenal,0,0,Arsenal,Brentford,D,Arsenal,Brentford
-146,1,1,2025-04-19,Brentford,Brighton,W,Brentford,Brighton,0,0,Brighton and Hove Albion,Brentford,L,Brighton and Hove Albion,Brentford
+146,1,1,2025-04-19,Brentford,Brighton,W,Brentford,Brighton,0,0,Brighton and Hove Albion,Brentford,L,Brighton,Brentford
 147,1,1,2025-05-01,Brentford,Nott'ham Forest,W,Brentford,Nottingham Forest,0,0,Nottingham Forest,Brentford,L,Nottingham Forest,Brentford
 148,1,1,2025-05-04,Brentford,Manchester Utd,W,Brentford,Manchester Utd,0,0,Manchester United,Brentford,L,Manchester Utd,Brentford
 149,1,1,2025-05-10,Brentford,Ipswich Town,W,Brentford,Ipswich,0,0,Ipswich Town,Brentford,L,Ipswich,Brentford
 150,0,0,2025-05-18,Brentford,Fulham,L,Brentford,Fulham,1,1,Fulham,Brentford,W,Fulham,Brentford
 151,0,0,2025-05-25,Brentford,Wolves,D,Brentford,Wolves,0,0,Wolverhampton Wanderers,Brentford,D,Wolves,Brentford
-152,0,0,2024-08-18,Chelsea,Manchester City,L,Chelsea,Manchester City,1,1,Manchester City,Chelsea,W,Manchester City,Chelsea
-153,1,1,2024-08-25,Chelsea,Wolves,W,Chelsea,Wolves,0,0,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea
-154,0,0,2024-09-01,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace,0,0,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea
-155,1,1,2024-09-14,Chelsea,Bournemouth,W,Chelsea,Bournemouth,0,0,Bournemouth,Chelsea,L,Bournemouth,Chelsea
-156,1,1,2024-09-21,Chelsea,West Ham,W,Chelsea,West Ham,0,0,West Ham United,Chelsea,L,West Ham,Chelsea
-157,1,1,2024-09-28,Chelsea,Brighton,W,Chelsea,Brighton,0,0,Brighton and Hove Albion,Chelsea,L,Brighton and Hove Albion,Chelsea
-158,0,0,2024-10-06,Chelsea,Nott'ham Forest,D,Chelsea,Nottingham Forest,0,0,Nottingham Forest,Chelsea,D,Nottingham Forest,Chelsea
-159,0,0,2024-10-20,Chelsea,Liverpool,L,Chelsea,Liverpool,1,1,Liverpool,Chelsea,W,Liverpool,Chelsea
-160,1,1,2024-10-27,Chelsea,Newcastle Utd,W,Chelsea,Newcastle Utd,0,0,Newcastle United,Chelsea,L,Newcastle Utd,Chelsea
-161,0,0,2024-11-03,Chelsea,Manchester Utd,D,Chelsea,Manchester Utd,0,0,Manchester United,Chelsea,D,Manchester Utd,Chelsea
-162,0,0,2024-11-10,Chelsea,Arsenal,D,Chelsea,Arsenal,0,0,Arsenal,Chelsea,D,Arsenal,Chelsea
-163,1,1,2024-11-23,Chelsea,Leicester City,W,Chelsea,Leicester City,0,0,Leicester City,Chelsea,L,Leicester City,Chelsea
-164,1,1,2024-12-01,Chelsea,Aston Villa,W,Chelsea,Aston Villa,0,0,Aston Villa,Chelsea,L,Aston Villa,Chelsea
-165,1,1,2024-12-04,Chelsea,Southampton,W,Chelsea,Southampton,0,0,Southampton,Chelsea,L,Southampton,Chelsea
-166,1,1,2024-12-08,Chelsea,Tottenham,W,Chelsea,Tottenham,0,0,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea
-167,1,1,2024-12-15,Chelsea,Brentford,W,Chelsea,Brentford,0,0,Brentford,Chelsea,L,Brentford,Chelsea
-168,0,0,2024-12-22,Chelsea,Everton,D,Chelsea,Everton,0,0,Everton,Chelsea,D,Everton,Chelsea
-169,0,0,2024-12-26,Chelsea,Fulham,L,Chelsea,Fulham,1,1,Fulham,Chelsea,W,Fulham,Chelsea
-170,0,0,2024-12-30,Chelsea,Ipswich Town,L,Chelsea,Ipswich,1,1,Ipswich Town,Chelsea,W,Ipswich,Chelsea
-171,0,0,2025-01-04,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace,0,0,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea
-172,0,0,2025-01-14,Chelsea,Bournemouth,D,Chelsea,Bournemouth,0,0,Bournemouth,Chelsea,D,Bournemouth,Chelsea
-173,1,1,2025-01-20,Chelsea,Wolves,W,Chelsea,Wolves,0,0,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea
-174,0,0,2025-01-25,Chelsea,Manchester City,L,Chelsea,Manchester City,1,1,Manchester City,Chelsea,W,Manchester City,Chelsea
-175,1,1,2025-02-03,Chelsea,West Ham,W,Chelsea,West Ham,0,0,West Ham United,Chelsea,L,West Ham,Chelsea
-176,0,0,2025-02-14,Chelsea,Brighton,L,Chelsea,Brighton,1,1,Brighton and Hove Albion,Chelsea,W,Brighton and Hove Albion,Chelsea
-177,0,0,2025-02-22,Chelsea,Aston Villa,L,Chelsea,Aston Villa,1,1,Aston Villa,Chelsea,W,Aston Villa,Chelsea
-178,1,1,2025-02-25,Chelsea,Southampton,W,Chelsea,Southampton,0,0,Southampton,Chelsea,L,Southampton,Chelsea
-179,1,1,2025-03-09,Chelsea,Leicester City,W,Chelsea,Leicester City,0,0,Leicester City,Chelsea,L,Leicester City,Chelsea
-180,0,0,2025-03-16,Chelsea,Arsenal,L,Chelsea,Arsenal,1,1,Arsenal,Chelsea,W,Arsenal,Chelsea
-181,1,1,2025-04-03,Chelsea,Tottenham,W,Chelsea,Tottenham,0,0,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea
-182,0,0,2025-04-06,Chelsea,Brentford,D,Chelsea,Brentford,0,0,Brentford,Chelsea,D,Brentford,Chelsea
-183,0,0,2025-04-13,Chelsea,Ipswich Town,D,Chelsea,Ipswich,0,0,Ipswich Town,Chelsea,D,Ipswich,Chelsea
-184,1,1,2025-04-20,Chelsea,Fulham,W,Chelsea,Fulham,0,0,Fulham,Chelsea,L,Fulham,Chelsea
-185,1,1,2025-04-26,Chelsea,Everton,W,Chelsea,Everton,0,0,Everton,Chelsea,L,Everton,Chelsea
-186,1,1,2025-05-04,Chelsea,Liverpool,W,Chelsea,Liverpool,0,0,Liverpool,Chelsea,L,Liverpool,Chelsea
-187,0,0,2025-05-11,Chelsea,Newcastle Utd,L,Chelsea,Newcastle Utd,1,1,Newcastle United,Chelsea,W,Newcastle Utd,Chelsea
-188,1,1,2025-05-16,Chelsea,Manchester Utd,W,Chelsea,Manchester Utd,0,0,Manchester United,Chelsea,L,Manchester Utd,Chelsea
-189,1,1,2025-05-25,Chelsea,Nott'ham Forest,W,Chelsea,Nottingham Forest,0,0,Nottingham Forest,Chelsea,L,Nottingham Forest,Chelsea
-190,0,0,2024-08-18,Crystal Palace,Brentford,L,Crystal Palace,Brentford,1,1,Brentford,Crystal Palace,W,Brentford,Crystal Palace
-191,0,0,2024-08-24,Crystal Palace,West Ham,L,Crystal Palace,West Ham,1,1,West Ham United,Crystal Palace,W,West Ham,Crystal Palace
-192,0,0,2024-09-01,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea,0,0,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace
-193,0,0,2024-09-14,Crystal Palace,Leicester City,D,Crystal Palace,Leicester City,0,0,Leicester City,Crystal Palace,D,Leicester City,Crystal Palace
-194,0,0,2024-09-21,Crystal Palace,Manchester Utd,D,Crystal Palace,Manchester Utd,0,0,Manchester United,Crystal Palace,D,Manchester Utd,Crystal Palace
-195,0,0,2024-09-28,Crystal Palace,Everton,L,Crystal Palace,Everton,1,1,Everton,Crystal Palace,W,Everton,Crystal Palace
-196,0,0,2024-10-05,Crystal Palace,Liverpool,L,Crystal Palace,Liverpool,1,1,Liverpool,Crystal Palace,W,Liverpool,Crystal Palace
-197,0,0,2024-10-21,Crystal Palace,Nott'ham Forest,L,Crystal Palace,Nottingham Forest,1,1,Nottingham Forest,Crystal Palace,W,Nottingham Forest,Crystal Palace
-198,1,1,2024-10-27,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham,0,0,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace
-199,0,0,2024-11-02,Crystal Palace,Wolves,D,Crystal Palace,Wolves,0,0,Wolverhampton Wanderers,Crystal Palace,D,Wolves,Crystal Palace
-200,0,0,2024-11-09,Crystal Palace,Fulham,L,Crystal Palace,Fulham,1,1,Fulham,Crystal Palace,W,Fulham,Crystal Palace
-201,0,0,2024-11-23,Crystal Palace,Aston Villa,D,Crystal Palace,Aston Villa,0,0,Aston Villa,Crystal Palace,D,Aston Villa,Crystal Palace
-202,0,0,2024-11-30,Crystal Palace,Newcastle Utd,D,Crystal Palace,Newcastle Utd,0,0,Newcastle United,Crystal Palace,D,Newcastle Utd,Crystal Palace
-203,1,1,2024-12-03,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich,0,0,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace
-204,0,0,2024-12-07,Crystal Palace,Manchester City,D,Crystal Palace,Manchester City,0,0,Manchester City,Crystal Palace,D,Manchester City,Crystal Palace
-205,1,1,2024-12-15,Crystal Palace,Brighton,W,Crystal Palace,Brighton,0,0,Brighton and Hove Albion,Crystal Palace,L,Brighton and Hove Albion,Crystal Palace
-206,0,0,2024-12-21,Crystal Palace,Arsenal,L,Crystal Palace,Arsenal,1,1,Arsenal,Crystal Palace,W,Arsenal,Crystal Palace
-207,0,0,2024-12-26,Crystal Palace,Bournemouth,D,Crystal Palace,Bournemouth,0,0,Bournemouth,Crystal Palace,D,Bournemouth,Crystal Palace
-208,1,1,2024-12-29,Crystal Palace,Southampton,W,Crystal Palace,Southampton,0,0,Southampton,Crystal Palace,L,Southampton,Crystal Palace
-209,0,0,2025-01-04,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea,0,0,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace
-210,1,1,2025-01-15,Crystal Palace,Leicester City,W,Crystal Palace,Leicester City,0,0,Leicester City,Crystal Palace,L,Leicester City,Crystal Palace
-211,1,1,2025-01-18,Crystal Palace,West Ham,W,Crystal Palace,West Ham,0,0,West Ham United,Crystal Palace,L,West Ham,Crystal Palace
-212,0,0,2025-01-26,Crystal Palace,Brentford,L,Crystal Palace,Brentford,1,1,Brentford,Crystal Palace,W,Brentford,Crystal Palace
-213,1,1,2025-02-02,Crystal Palace,Manchester Utd,W,Crystal Palace,Manchester Utd,0,0,Manchester United,Crystal Palace,L,Manchester Utd,Crystal Palace
-214,0,0,2025-02-15,Crystal Palace,Everton,L,Crystal Palace,Everton,1,1,Everton,Crystal Palace,W,Everton,Crystal Palace
-215,1,1,2025-02-22,Crystal Palace,Fulham,W,Crystal Palace,Fulham,0,0,Fulham,Crystal Palace,L,Fulham,Crystal Palace
-216,1,1,2025-02-25,Crystal Palace,Aston Villa,W,Crystal Palace,Aston Villa,0,0,Aston Villa,Crystal Palace,L,Aston Villa,Crystal Palace
-217,1,1,2025-03-08,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich,0,0,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace
-218,0,0,2025-04-02,Crystal Palace,Southampton,D,Crystal Palace,Southampton,0,0,Southampton,Crystal Palace,D,Southampton,Crystal Palace
-219,1,1,2025-04-05,Crystal Palace,Brighton,W,Crystal Palace,Brighton,0,0,Brighton and Hove Albion,Crystal Palace,L,Brighton and Hove Albion,Crystal Palace
-220,0,0,2025-04-12,Crystal Palace,Manchester City,L,Crystal Palace,Manchester City,1,1,Manchester City,Crystal Palace,W,Manchester City,Crystal Palace
-221,0,0,2025-04-16,Crystal Palace,Newcastle Utd,L,Crystal Palace,Newcastle Utd,1,1,Newcastle United,Crystal Palace,W,Newcastle Utd,Crystal Palace
-222,0,0,2025-04-19,Crystal Palace,Bournemouth,D,Crystal Palace,Bournemouth,0,0,Bournemouth,Crystal Palace,D,Bournemouth,Crystal Palace
-223,0,0,2025-04-23,Crystal Palace,Arsenal,D,Crystal Palace,Arsenal,0,0,Arsenal,Crystal Palace,D,Arsenal,Crystal Palace
-224,0,0,2025-05-05,Crystal Palace,Nott'ham Forest,D,Crystal Palace,Nottingham Forest,0,0,Nottingham Forest,Crystal Palace,D,Nottingham Forest,Crystal Palace
-225,1,1,2025-05-11,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham,0,0,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace
-226,1,1,2025-05-20,Crystal Palace,Wolves,W,Crystal Palace,Wolves,0,0,Wolverhampton Wanderers,Crystal Palace,L,Wolves,Crystal Palace
-227,0,0,2025-05-25,Crystal Palace,Liverpool,D,Crystal Palace,Liverpool,0,0,Liverpool,Crystal Palace,D,Liverpool,Crystal Palace
-228,0,0,2024-08-17,Everton,Brighton,L,Everton,Brighton,1,1,Brighton and Hove Albion,Everton,W,Brighton and Hove Albion,Everton
-229,0,0,2024-08-24,Everton,Tottenham,L,Everton,Tottenham,1,1,Tottenham Hotspur,Everton,W,Tottenham,Everton
-230,0,0,2024-08-31,Everton,Bournemouth,L,Everton,Bournemouth,1,1,Bournemouth,Everton,W,Bournemouth,Everton
-231,0,0,2024-09-14,Everton,Aston Villa,L,Everton,Aston Villa,1,1,Aston Villa,Everton,W,Aston Villa,Everton
-232,0,0,2024-09-21,Everton,Leicester City,D,Everton,Leicester City,0,0,Leicester City,Everton,D,Leicester City,Everton
-233,1,1,2024-09-28,Everton,Crystal Palace,W,Everton,Crystal Palace,0,0,Crystal Palace,Everton,L,Crystal Palace,Everton
-234,0,0,2024-10-05,Everton,Newcastle Utd,D,Everton,Newcastle Utd,0,0,Newcastle United,Everton,D,Newcastle Utd,Everton
-235,1,1,2024-10-19,Everton,Ipswich Town,W,Everton,Ipswich,0,0,Ipswich Town,Everton,L,Ipswich,Everton
-236,0,0,2024-10-26,Everton,Fulham,D,Everton,Fulham,0,0,Fulham,Everton,D,Fulham,Everton
-237,0,0,2024-11-02,Everton,Southampton,L,Everton,Southampton,1,1,Southampton,Everton,W,Southampton,Everton
-238,0,0,2024-11-09,Everton,West Ham,D,Everton,West Ham,0,0,West Ham United,Everton,D,West Ham,Everton
-239,0,0,2024-11-23,Everton,Brentford,D,Everton,Brentford,0,0,Brentford,Everton,D,Brentford,Everton
-240,0,0,2024-12-01,Everton,Manchester Utd,L,Everton,Manchester Utd,1,1,Manchester United,Everton,W,Manchester Utd,Everton
-241,1,1,2024-12-04,Everton,Wolves,W,Everton,Wolves,0,0,Wolverhampton Wanderers,Everton,L,Wolves,Everton
-242,0,0,2024-12-14,Everton,Arsenal,D,Everton,Arsenal,0,0,Arsenal,Everton,D,Arsenal,Everton
-243,0,0,2024-12-22,Everton,Chelsea,D,Everton,Chelsea,0,0,Chelsea,Everton,D,Chelsea,Everton
-244,0,0,2024-12-26,Everton,Manchester City,D,Everton,Manchester City,0,0,Manchester City,Everton,D,Manchester City,Everton
-245,0,0,2024-12-29,Everton,Nott'ham Forest,L,Everton,Nottingham Forest,1,1,Nottingham Forest,Everton,W,Nottingham Forest,Everton
-246,0,0,2025-01-04,Everton,Bournemouth,L,Everton,Bournemouth,1,1,Bournemouth,Everton,W,Bournemouth,Everton
-247,0,0,2025-01-15,Everton,Aston Villa,L,Everton,Aston Villa,1,1,Aston Villa,Everton,W,Aston Villa,Everton
-248,1,1,2025-01-19,Everton,Tottenham,W,Everton,Tottenham,0,0,Tottenham Hotspur,Everton,L,Tottenham,Everton
-249,1,1,2025-01-25,Everton,Brighton,W,Everton,Brighton,0,0,Brighton and Hove Albion,Everton,L,Brighton and Hove Albion,Everton
-250,1,1,2025-02-01,Everton,Leicester City,W,Everton,Leicester City,0,0,Leicester City,Everton,L,Leicester City,Everton
-251,0,0,2025-02-12,Everton,Liverpool,D,Everton,Liverpool,0,0,Liverpool,Everton,D,Liverpool,Everton
-252,1,1,2025-02-15,Everton,Crystal Palace,W,Everton,Crystal Palace,0,0,Crystal Palace,Everton,L,Crystal Palace,Everton
-253,0,0,2025-02-22,Everton,Manchester Utd,D,Everton,Manchester Utd,0,0,Manchester United,Everton,D,Manchester Utd,Everton
-254,0,0,2025-02-26,Everton,Brentford,D,Everton,Brentford,0,0,Brentford,Everton,D,Brentford,Everton
-255,0,0,2025-03-08,Everton,Wolves,D,Everton,Wolves,0,0,Wolverhampton Wanderers,Everton,D,Wolves,Everton
-256,0,0,2025-03-15,Everton,West Ham,D,Everton,West Ham,0,0,West Ham United,Everton,D,West Ham,Everton
-257,0,0,2025-04-02,Everton,Liverpool,L,Everton,Liverpool,1,1,Liverpool,Everton,W,Liverpool,Everton
-258,0,0,2025-04-05,Everton,Arsenal,D,Everton,Arsenal,0,0,Arsenal,Everton,D,Arsenal,Everton
-259,1,1,2025-04-12,Everton,Nott'ham Forest,W,Everton,Nottingham Forest,0,0,Nottingham Forest,Everton,L,Nottingham Forest,Everton
-260,0,0,2025-04-19,Everton,Manchester City,L,Everton,Manchester City,1,1,Manchester City,Everton,W,Manchester City,Everton
-261,0,0,2025-04-26,Everton,Chelsea,L,Everton,Chelsea,1,1,Chelsea,Everton,W,Chelsea,Everton
-262,0,0,2025-05-03,Everton,Ipswich Town,D,Everton,Ipswich,0,0,Ipswich Town,Everton,D,Ipswich,Everton
-263,1,1,2025-05-10,Everton,Fulham,W,Everton,Fulham,0,0,Fulham,Everton,L,Fulham,Everton
-264,1,1,2025-05-18,Everton,Southampton,W,Everton,Southampton,0,0,Southampton,Everton,L,Southampton,Everton
-265,1,1,2025-05-25,Everton,Newcastle Utd,W,Everton,Newcastle Utd,0,0,Newcastle United,Everton,L,Newcastle Utd,Everton
-266,0,0,2024-08-16,Fulham,Manchester Utd,L,Fulham,Manchester Utd,1,1,Manchester United,Fulham,W,Manchester Utd,Fulham
-267,1,1,2024-08-24,Fulham,Leicester City,W,Fulham,Leicester City,0,0,Leicester City,Fulham,L,Leicester City,Fulham
-268,0,0,2024-08-31,Fulham,Ipswich Town,D,Fulham,Ipswich,0,0,Ipswich Town,Fulham,D,Ipswich,Fulham
-269,0,0,2024-09-14,Fulham,West Ham,D,Fulham,West Ham,0,0,West Ham United,Fulham,D,West Ham,Fulham
-270,1,1,2024-09-21,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd,0,0,Newcastle United,Fulham,L,Newcastle Utd,Fulham
-271,1,1,2024-09-28,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest,0,0,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham
-272,0,0,2024-10-05,Fulham,Manchester City,L,Fulham,Manchester City,1,1,Manchester City,Fulham,W,Manchester City,Fulham
-273,0,0,2024-10-19,Fulham,Aston Villa,L,Fulham,Aston Villa,1,1,Aston Villa,Fulham,W,Aston Villa,Fulham
-274,0,0,2024-10-26,Fulham,Everton,D,Fulham,Everton,0,0,Everton,Fulham,D,Everton,Fulham
-275,1,1,2024-11-04,Fulham,Brentford,W,Fulham,Brentford,0,0,Brentford,Fulham,L,Brentford,Fulham
-276,1,1,2024-11-09,Fulham,Crystal Palace,W,Fulham,Crystal Palace,0,0,Crystal Palace,Fulham,L,Crystal Palace,Fulham
-277,0,0,2024-11-23,Fulham,Wolves,L,Fulham,Wolves,1,1,Wolverhampton Wanderers,Fulham,W,Wolves,Fulham
-278,0,0,2024-12-01,Fulham,Tottenham,D,Fulham,Tottenham,0,0,Tottenham Hotspur,Fulham,D,Tottenham,Fulham
-279,1,1,2024-12-05,Fulham,Brighton,W,Fulham,Brighton,0,0,Brighton and Hove Albion,Fulham,L,Brighton and Hove Albion,Fulham
-280,0,0,2024-12-08,Fulham,Arsenal,D,Fulham,Arsenal,0,0,Arsenal,Fulham,D,Arsenal,Fulham
-281,0,0,2024-12-14,Fulham,Liverpool,D,Fulham,Liverpool,0,0,Liverpool,Fulham,D,Liverpool,Fulham
-282,0,0,2024-12-22,Fulham,Southampton,D,Fulham,Southampton,0,0,Southampton,Fulham,D,Southampton,Fulham
-283,1,1,2024-12-26,Fulham,Chelsea,W,Fulham,Chelsea,0,0,Chelsea,Fulham,L,Chelsea,Fulham
-284,0,0,2024-12-29,Fulham,Bournemouth,D,Fulham,Bournemouth,0,0,Bournemouth,Fulham,D,Bournemouth,Fulham
-285,0,0,2025-01-05,Fulham,Ipswich Town,D,Fulham,Ipswich,0,0,Ipswich Town,Fulham,D,Ipswich,Fulham
-286,0,0,2025-01-14,Fulham,West Ham,L,Fulham,West Ham,1,1,West Ham United,Fulham,W,West Ham,Fulham
-287,1,1,2025-01-18,Fulham,Leicester City,W,Fulham,Leicester City,0,0,Leicester City,Fulham,L,Leicester City,Fulham
-288,0,0,2025-01-26,Fulham,Manchester Utd,L,Fulham,Manchester Utd,1,1,Manchester United,Fulham,W,Manchester Utd,Fulham
-289,1,1,2025-02-01,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd,0,0,Newcastle United,Fulham,L,Newcastle Utd,Fulham
-290,1,1,2025-02-15,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest,0,0,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham
-291,0,0,2025-02-22,Fulham,Crystal Palace,L,Fulham,Crystal Palace,1,1,Crystal Palace,Fulham,W,Crystal Palace,Fulham
-292,1,1,2025-02-25,Fulham,Wolves,W,Fulham,Wolves,0,0,Wolverhampton Wanderers,Fulham,L,Wolves,Fulham
-293,0,0,2025-03-08,Fulham,Brighton,L,Fulham,Brighton,1,1,Brighton and Hove Albion,Fulham,W,Brighton and Hove Albion,Fulham
-294,1,1,2025-03-16,Fulham,Tottenham,W,Fulham,Tottenham,0,0,Tottenham Hotspur,Fulham,L,Tottenham,Fulham
-295,0,0,2025-04-01,Fulham,Arsenal,L,Fulham,Arsenal,1,1,Arsenal,Fulham,W,Arsenal,Fulham
-296,1,1,2025-04-06,Fulham,Liverpool,W,Fulham,Liverpool,0,0,Liverpool,Fulham,L,Liverpool,Fulham
-297,0,0,2025-04-14,Fulham,Bournemouth,L,Fulham,Bournemouth,1,1,Bournemouth,Fulham,W,Bournemouth,Fulham
-298,0,0,2025-04-20,Fulham,Chelsea,L,Fulham,Chelsea,1,1,Chelsea,Fulham,W,Chelsea,Fulham
-299,1,1,2025-04-26,Fulham,Southampton,W,Fulham,Southampton,0,0,Southampton,Fulham,L,Southampton,Fulham
-300,0,0,2025-05-03,Fulham,Aston Villa,L,Fulham,Aston Villa,1,1,Aston Villa,Fulham,W,Aston Villa,Fulham
-301,0,0,2025-05-10,Fulham,Everton,L,Fulham,Everton,1,1,Everton,Fulham,W,Everton,Fulham
-302,1,1,2025-05-18,Fulham,Brentford,W,Fulham,Brentford,0,0,Brentford,Fulham,L,Brentford,Fulham
-303,0,0,2025-05-25,Fulham,Manchester City,L,Fulham,Manchester City,1,1,Manchester City,Fulham,W,Manchester City,Fulham
-304,0,0,2024-08-17,Ipswich Town,Liverpool,L,Ipswich,Liverpool,1,1,Liverpool,Ipswich Town,W,Liverpool,Ipswich
-305,0,0,2024-08-24,Ipswich Town,Manchester City,L,Ipswich,Manchester City,1,1,Manchester City,Ipswich Town,W,Manchester City,Ipswich
-306,0,0,2024-08-31,Ipswich Town,Fulham,D,Ipswich,Fulham,0,0,Fulham,Ipswich Town,D,Fulham,Ipswich
-307,0,0,2024-09-14,Ipswich Town,Brighton,D,Ipswich,Brighton,0,0,Brighton and Hove Albion,Ipswich Town,D,Brighton and Hove Albion,Ipswich
-308,0,0,2024-09-21,Ipswich Town,Southampton,D,Ipswich,Southampton,0,0,Southampton,Ipswich Town,D,Southampton,Ipswich
-309,0,0,2024-09-29,Ipswich Town,Aston Villa,D,Ipswich,Aston Villa,0,0,Aston Villa,Ipswich Town,D,Aston Villa,Ipswich
-310,0,0,2024-10-05,Ipswich Town,West Ham,L,Ipswich,West Ham,1,1,West Ham United,Ipswich Town,W,West Ham,Ipswich
-311,0,0,2024-10-19,Ipswich Town,Everton,L,Ipswich,Everton,1,1,Everton,Ipswich Town,W,Everton,Ipswich
-312,0,0,2024-10-26,Ipswich Town,Brentford,L,Ipswich,Brentford,1,1,Brentford,Ipswich Town,W,Brentford,Ipswich
-313,0,0,2024-11-02,Ipswich Town,Leicester City,D,Ipswich,Leicester City,0,0,Leicester City,Ipswich Town,D,Leicester City,Ipswich
-314,1,1,2024-11-10,Ipswich Town,Tottenham,W,Ipswich,Tottenham,0,0,Tottenham Hotspur,Ipswich Town,L,Tottenham,Ipswich
-315,0,0,2024-11-24,Ipswich Town,Manchester Utd,D,Ipswich,Manchester Utd,0,0,Manchester United,Ipswich Town,D,Manchester Utd,Ipswich
-316,0,0,2024-11-30,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest,1,1,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich
-317,0,0,2024-12-03,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace,1,1,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich
-318,0,0,2024-12-08,Ipswich Town,Bournemouth,L,Ipswich,Bournemouth,1,1,Bournemouth,Ipswich Town,W,Bournemouth,Ipswich
-319,1,1,2024-12-14,Ipswich Town,Wolves,W,Ipswich,Wolves,0,0,Wolverhampton Wanderers,Ipswich Town,L,Wolves,Ipswich
-320,0,0,2024-12-21,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd,1,1,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich
-321,0,0,2024-12-27,Ipswich Town,Arsenal,L,Ipswich,Arsenal,1,1,Arsenal,Ipswich Town,W,Arsenal,Ipswich
-322,1,1,2024-12-30,Ipswich Town,Chelsea,W,Ipswich,Chelsea,0,0,Chelsea,Ipswich Town,L,Chelsea,Ipswich
-323,0,0,2025-01-05,Ipswich Town,Fulham,D,Ipswich,Fulham,0,0,Fulham,Ipswich Town,D,Fulham,Ipswich
-324,0,0,2025-01-16,Ipswich Town,Brighton,L,Ipswich,Brighton,1,1,Brighton and Hove Albion,Ipswich Town,W,Brighton and Hove Albion,Ipswich
-325,0,0,2025-01-19,Ipswich Town,Manchester City,L,Ipswich,Manchester City,1,1,Manchester City,Ipswich Town,W,Manchester City,Ipswich
-326,0,0,2025-01-25,Ipswich Town,Liverpool,L,Ipswich,Liverpool,1,1,Liverpool,Ipswich Town,W,Liverpool,Ipswich
-327,0,0,2025-02-01,Ipswich Town,Southampton,L,Ipswich,Southampton,1,1,Southampton,Ipswich Town,W,Southampton,Ipswich
-328,0,0,2025-02-15,Ipswich Town,Aston Villa,D,Ipswich,Aston Villa,0,0,Aston Villa,Ipswich Town,D,Aston Villa,Ipswich
-329,0,0,2025-02-22,Ipswich Town,Tottenham,L,Ipswich,Tottenham,1,1,Tottenham Hotspur,Ipswich Town,W,Tottenham,Ipswich
-330,0,0,2025-02-26,Ipswich Town,Manchester Utd,L,Ipswich,Manchester Utd,1,1,Manchester United,Ipswich Town,W,Manchester Utd,Ipswich
-331,0,0,2025-03-08,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace,1,1,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich
-332,0,0,2025-03-15,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest,1,1,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich
-333,1,1,2025-04-02,Ipswich Town,Bournemouth,W,Ipswich,Bournemouth,0,0,Bournemouth,Ipswich Town,L,Bournemouth,Ipswich
-334,0,0,2025-04-05,Ipswich Town,Wolves,L,Ipswich,Wolves,1,1,Wolverhampton Wanderers,Ipswich Town,W,Wolves,Ipswich
-335,0,0,2025-04-13,Ipswich Town,Chelsea,D,Ipswich,Chelsea,0,0,Chelsea,Ipswich Town,D,Chelsea,Ipswich
-336,0,0,2025-04-20,Ipswich Town,Arsenal,L,Ipswich,Arsenal,1,1,Arsenal,Ipswich Town,W,Arsenal,Ipswich
-337,0,0,2025-04-26,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd,1,1,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich
-338,0,0,2025-05-03,Ipswich Town,Everton,D,Ipswich,Everton,0,0,Everton,Ipswich Town,D,Everton,Ipswich
-339,0,0,2025-05-10,Ipswich Town,Brentford,L,Ipswich,Brentford,1,1,Brentford,Ipswich Town,W,Brentford,Ipswich
-340,0,0,2025-05-18,Ipswich Town,Leicester City,L,Ipswich,Leicester City,1,1,Leicester City,Ipswich Town,W,Leicester City,Ipswich
-341,0,0,2025-05-25,Ipswich Town,West Ham,L,Ipswich,West Ham,1,1,West Ham United,Ipswich Town,W,West Ham,Ipswich
-342,0,0,2024-08-19,Leicester City,Tottenham,D,Leicester City,Tottenham,0,0,Tottenham Hotspur,Leicester City,D,Tottenham,Leicester City
-343,0,0,2024-08-24,Leicester City,Fulham,L,Leicester City,Fulham,1,1,Fulham,Leicester City,W,Fulham,Leicester City
-344,0,0,2024-08-31,Leicester City,Aston Villa,L,Leicester City,Aston Villa,1,1,Aston Villa,Leicester City,W,Aston Villa,Leicester City
-345,0,0,2024-09-14,Leicester City,Crystal Palace,D,Leicester City,Crystal Palace,0,0,Crystal Palace,Leicester City,D,Crystal Palace,Leicester City
-346,0,0,2024-09-21,Leicester City,Everton,D,Leicester City,Everton,0,0,Everton,Leicester City,D,Everton,Leicester City
-347,0,0,2024-09-28,Leicester City,Arsenal,L,Leicester City,Arsenal,1,1,Arsenal,Leicester City,W,Arsenal,Leicester City
-348,1,1,2024-10-05,Leicester City,Bournemouth,W,Leicester City,Bournemouth,0,0,Bournemouth,Leicester City,L,Bournemouth,Leicester City
-349,1,1,2024-10-19,Leicester City,Southampton,W,Leicester City,Southampton,0,0,Southampton,Leicester City,L,Southampton,Leicester City
-350,0,0,2024-10-25,Leicester City,Nott'ham Forest,L,Leicester City,Nottingham Forest,1,1,Nottingham Forest,Leicester City,W,Nottingham Forest,Leicester City
-351,0,0,2024-11-02,Leicester City,Ipswich Town,D,Leicester City,Ipswich,0,0,Ipswich Town,Leicester City,D,Ipswich,Leicester City
-352,0,0,2024-11-10,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd,1,1,Manchester United,Leicester City,W,Manchester Utd,Leicester City
-353,0,0,2024-11-23,Leicester City,Chelsea,L,Leicester City,Chelsea,1,1,Chelsea,Leicester City,W,Chelsea,Leicester City
-354,0,0,2024-11-30,Leicester City,Brentford,L,Leicester City,Brentford,1,1,Brentford,Leicester City,W,Brentford,Leicester City
-355,1,1,2024-12-03,Leicester City,West Ham,W,Leicester City,West Ham,0,0,West Ham United,Leicester City,L,West Ham,Leicester City
-356,0,0,2024-12-08,Leicester City,Brighton,D,Leicester City,Brighton,0,0,Brighton and Hove Albion,Leicester City,D,Brighton and Hove Albion,Leicester City
-357,0,0,2024-12-14,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd,1,1,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City
-358,0,0,2024-12-22,Leicester City,Wolves,L,Leicester City,Wolves,1,1,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City
-359,0,0,2024-12-26,Leicester City,Liverpool,L,Leicester City,Liverpool,1,1,Liverpool,Leicester City,W,Liverpool,Leicester City
-360,0,0,2024-12-29,Leicester City,Manchester City,L,Leicester City,Manchester City,1,1,Manchester City,Leicester City,W,Manchester City,Leicester City
-361,0,0,2025-01-04,Leicester City,Aston Villa,L,Leicester City,Aston Villa,1,1,Aston Villa,Leicester City,W,Aston Villa,Leicester City
-362,0,0,2025-01-15,Leicester City,Crystal Palace,L,Leicester City,Crystal Palace,1,1,Crystal Palace,Leicester City,W,Crystal Palace,Leicester City
-363,0,0,2025-01-18,Leicester City,Fulham,L,Leicester City,Fulham,1,1,Fulham,Leicester City,W,Fulham,Leicester City
-364,1,1,2025-01-26,Leicester City,Tottenham,W,Leicester City,Tottenham,0,0,Tottenham Hotspur,Leicester City,L,Tottenham,Leicester City
-365,0,0,2025-02-01,Leicester City,Everton,L,Leicester City,Everton,1,1,Everton,Leicester City,W,Everton,Leicester City
-366,0,0,2025-02-15,Leicester City,Arsenal,L,Leicester City,Arsenal,1,1,Arsenal,Leicester City,W,Arsenal,Leicester City
-367,0,0,2025-02-21,Leicester City,Brentford,L,Leicester City,Brentford,1,1,Brentford,Leicester City,W,Brentford,Leicester City
-368,0,0,2025-02-27,Leicester City,West Ham,L,Leicester City,West Ham,1,1,West Ham United,Leicester City,W,West Ham,Leicester City
-369,0,0,2025-03-09,Leicester City,Chelsea,L,Leicester City,Chelsea,1,1,Chelsea,Leicester City,W,Chelsea,Leicester City
-370,0,0,2025-03-16,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd,1,1,Manchester United,Leicester City,W,Manchester Utd,Leicester City
-371,0,0,2025-04-02,Leicester City,Manchester City,L,Leicester City,Manchester City,1,1,Manchester City,Leicester City,W,Manchester City,Leicester City
-372,0,0,2025-04-07,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd,1,1,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City
-373,0,0,2025-04-12,Leicester City,Brighton,D,Leicester City,Brighton,0,0,Brighton and Hove Albion,Leicester City,D,Brighton and Hove Albion,Leicester City
-374,0,0,2025-04-20,Leicester City,Liverpool,L,Leicester City,Liverpool,1,1,Liverpool,Leicester City,W,Liverpool,Leicester City
-375,0,0,2025-04-26,Leicester City,Wolves,L,Leicester City,Wolves,1,1,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City
-376,1,1,2025-05-03,Leicester City,Southampton,W,Leicester City,Southampton,0,0,Southampton,Leicester City,L,Southampton,Leicester City
-377,0,0,2025-05-11,Leicester City,Nott'ham Forest,D,Leicester City,Nottingham Forest,0,0,Nottingham Forest,Leicester City,D,Nottingham Forest,Leicester City
-378,1,1,2025-05-18,Leicester City,Ipswich Town,W,Leicester City,Ipswich,0,0,Ipswich Town,Leicester City,L,Ipswich,Leicester City
-379,0,0,2025-05-25,Leicester City,Bournemouth,L,Leicester City,Bournemouth,1,1,Bournemouth,Leicester City,W,Bournemouth,Leicester City
-380,1,1,2024-08-17,Liverpool,Ipswich Town,W,Liverpool,Ipswich,0,0,Ipswich Town,Liverpool,L,Ipswich,Liverpool
-381,1,1,2024-08-25,Liverpool,Brentford,W,Liverpool,Brentford,0,0,Brentford,Liverpool,L,Brentford,Liverpool
-382,1,1,2024-09-01,Liverpool,Manchester Utd,W,Liverpool,Manchester Utd,0,0,Manchester United,Liverpool,L,Manchester Utd,Liverpool
-383,0,0,2024-09-14,Liverpool,Nott'ham Forest,L,Liverpool,Nottingham Forest,1,1,Nottingham Forest,Liverpool,W,Nottingham Forest,Liverpool
-384,1,1,2024-09-21,Liverpool,Bournemouth,W,Liverpool,Bournemouth,0,0,Bournemouth,Liverpool,L,Bournemouth,Liverpool
-385,1,1,2024-09-28,Liverpool,Wolves,W,Liverpool,Wolves,0,0,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool
-386,1,1,2024-10-05,Liverpool,Crystal Palace,W,Liverpool,Crystal Palace,0,0,Crystal Palace,Liverpool,L,Crystal Palace,Liverpool
-387,1,1,2024-10-20,Liverpool,Chelsea,W,Liverpool,Chelsea,0,0,Chelsea,Liverpool,L,Chelsea,Liverpool
-388,0,0,2024-10-27,Liverpool,Arsenal,D,Liverpool,Arsenal,0,0,Arsenal,Liverpool,D,Arsenal,Liverpool
-389,1,1,2024-11-02,Liverpool,Brighton,W,Liverpool,Brighton,0,0,Brighton and Hove Albion,Liverpool,L,Brighton and Hove Albion,Liverpool
-390,1,1,2024-11-09,Liverpool,Aston Villa,W,Liverpool,Aston Villa,0,0,Aston Villa,Liverpool,L,Aston Villa,Liverpool
-391,1,1,2024-11-24,Liverpool,Southampton,W,Liverpool,Southampton,0,0,Southampton,Liverpool,L,Southampton,Liverpool
-392,1,1,2024-12-01,Liverpool,Manchester City,W,Liverpool,Manchester City,0,0,Manchester City,Liverpool,L,Manchester City,Liverpool
-393,0,0,2024-12-04,Liverpool,Newcastle Utd,D,Liverpool,Newcastle Utd,0,0,Newcastle United,Liverpool,D,Newcastle Utd,Liverpool
-394,0,0,2024-12-14,Liverpool,Fulham,D,Liverpool,Fulham,0,0,Fulham,Liverpool,D,Fulham,Liverpool
-395,1,1,2024-12-22,Liverpool,Tottenham,W,Liverpool,Tottenham,0,0,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool
-396,1,1,2024-12-26,Liverpool,Leicester City,W,Liverpool,Leicester City,0,0,Leicester City,Liverpool,L,Leicester City,Liverpool
-397,1,1,2024-12-29,Liverpool,West Ham,W,Liverpool,West Ham,0,0,West Ham United,Liverpool,L,West Ham,Liverpool
-398,0,0,2025-01-05,Liverpool,Manchester Utd,D,Liverpool,Manchester Utd,0,0,Manchester United,Liverpool,D,Manchester Utd,Liverpool
-399,0,0,2025-01-14,Liverpool,Nott'ham Forest,D,Liverpool,Nottingham Forest,0,0,Nottingham Forest,Liverpool,D,Nottingham Forest,Liverpool
-400,1,1,2025-01-18,Liverpool,Brentford,W,Liverpool,Brentford,0,0,Brentford,Liverpool,L,Brentford,Liverpool
-401,1,1,2025-01-25,Liverpool,Ipswich Town,W,Liverpool,Ipswich,0,0,Ipswich Town,Liverpool,L,Ipswich,Liverpool
-402,1,1,2025-02-01,Liverpool,Bournemouth,W,Liverpool,Bournemouth,0,0,Bournemouth,Liverpool,L,Bournemouth,Liverpool
-403,0,0,2025-02-12,Liverpool,Everton,D,Liverpool,Everton,0,0,Everton,Liverpool,D,Everton,Liverpool
-404,1,1,2025-02-16,Liverpool,Wolves,W,Liverpool,Wolves,0,0,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool
-405,0,0,2025-02-19,Liverpool,Aston Villa,D,Liverpool,Aston Villa,0,0,Aston Villa,Liverpool,D,Aston Villa,Liverpool
-406,1,1,2025-02-23,Liverpool,Manchester City,W,Liverpool,Manchester City,0,0,Manchester City,Liverpool,L,Manchester City,Liverpool
-407,1,1,2025-02-26,Liverpool,Newcastle Utd,W,Liverpool,Newcastle Utd,0,0,Newcastle United,Liverpool,L,Newcastle Utd,Liverpool
-408,1,1,2025-03-08,Liverpool,Southampton,W,Liverpool,Southampton,0,0,Southampton,Liverpool,L,Southampton,Liverpool
-409,1,1,2025-04-02,Liverpool,Everton,W,Liverpool,Everton,0,0,Everton,Liverpool,L,Everton,Liverpool
-410,0,0,2025-04-06,Liverpool,Fulham,L,Liverpool,Fulham,1,1,Fulham,Liverpool,W,Fulham,Liverpool
-411,1,1,2025-04-13,Liverpool,West Ham,W,Liverpool,West Ham,0,0,West Ham United,Liverpool,L,West Ham,Liverpool
-412,1,1,2025-04-20,Liverpool,Leicester City,W,Liverpool,Leicester City,0,0,Leicester City,Liverpool,L,Leicester City,Liverpool
-413,1,1,2025-04-27,Liverpool,Tottenham,W,Liverpool,Tottenham,0,0,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool
-414,0,0,2025-05-04,Liverpool,Chelsea,L,Liverpool,Chelsea,1,1,Chelsea,Liverpool,W,Chelsea,Liverpool
-415,0,0,2025-05-11,Liverpool,Arsenal,D,Liverpool,Arsenal,0,0,Arsenal,Liverpool,D,Arsenal,Liverpool
-416,0,0,2025-05-19,Liverpool,Brighton,L,Liverpool,Brighton,1,1,Brighton and Hove Albion,Liverpool,W,Brighton and Hove Albion,Liverpool
-417,0,0,2025-05-25,Liverpool,Crystal Palace,D,Liverpool,Crystal Palace,0,0,Crystal Palace,Liverpool,D,Crystal Palace,Liverpool
-418,1,1,2024-08-18,Manchester City,Chelsea,W,Manchester City,Chelsea,0,0,Chelsea,Manchester City,L,Chelsea,Manchester City
-419,1,1,2024-08-24,Manchester City,Ipswich Town,W,Manchester City,Ipswich,0,0,Ipswich Town,Manchester City,L,Ipswich,Manchester City
-420,1,1,2024-08-31,Manchester City,West Ham,W,Manchester City,West Ham,0,0,West Ham United,Manchester City,L,West Ham,Manchester City
-421,1,1,2024-09-14,Manchester City,Brentford,W,Manchester City,Brentford,0,0,Brentford,Manchester City,L,Brentford,Manchester City
-422,0,0,2024-09-22,Manchester City,Arsenal,D,Manchester City,Arsenal,0,0,Arsenal,Manchester City,D,Arsenal,Manchester City
-423,0,0,2024-09-28,Manchester City,Newcastle Utd,D,Manchester City,Newcastle Utd,0,0,Newcastle United,Manchester City,D,Newcastle Utd,Manchester City
-424,1,1,2024-10-05,Manchester City,Fulham,W,Manchester City,Fulham,0,0,Fulham,Manchester City,L,Fulham,Manchester City
-425,1,1,2024-10-20,Manchester City,Wolves,W,Manchester City,Wolves,0,0,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City
-426,1,1,2024-10-26,Manchester City,Southampton,W,Manchester City,Southampton,0,0,Southampton,Manchester City,L,Southampton,Manchester City
-427,0,0,2024-11-02,Manchester City,Bournemouth,L,Manchester City,Bournemouth,1,1,Bournemouth,Manchester City,W,Bournemouth,Manchester City
-428,0,0,2024-11-09,Manchester City,Brighton,L,Manchester City,Brighton,1,1,Brighton and Hove Albion,Manchester City,W,Brighton and Hove Albion,Manchester City
-429,0,0,2024-11-23,Manchester City,Tottenham,L,Manchester City,Tottenham,1,1,Tottenham Hotspur,Manchester City,W,Tottenham,Manchester City
-430,0,0,2024-12-01,Manchester City,Liverpool,L,Manchester City,Liverpool,1,1,Liverpool,Manchester City,W,Liverpool,Manchester City
-431,1,1,2024-12-04,Manchester City,Nott'ham Forest,W,Manchester City,Nottingham Forest,0,0,Nottingham Forest,Manchester City,L,Nottingham Forest,Manchester City
-432,0,0,2024-12-07,Manchester City,Crystal Palace,D,Manchester City,Crystal Palace,0,0,Crystal Palace,Manchester City,D,Crystal Palace,Manchester City
-433,0,0,2024-12-15,Manchester City,Manchester Utd,L,Manchester City,Manchester Utd,1,1,Manchester United,Manchester City,W,Manchester Utd,Manchester City
-434,0,0,2024-12-21,Manchester City,Aston Villa,L,Manchester City,Aston Villa,1,1,Aston Villa,Manchester City,W,Aston Villa,Manchester City
-435,0,0,2024-12-26,Manchester City,Everton,D,Manchester City,Everton,0,0,Everton,Manchester City,D,Everton,Manchester City
-436,1,1,2024-12-29,Manchester City,Leicester City,W,Manchester City,Leicester City,0,0,Leicester City,Manchester City,L,Leicester City,Manchester City
-437,1,1,2025-01-04,Manchester City,West Ham,W,Manchester City,West Ham,0,0,West Ham United,Manchester City,L,West Ham,Manchester City
-438,0,0,2025-01-14,Manchester City,Brentford,D,Manchester City,Brentford,0,0,Brentford,Manchester City,D,Brentford,Manchester City
-439,1,1,2025-01-19,Manchester City,Ipswich Town,W,Manchester City,Ipswich,0,0,Ipswich Town,Manchester City,L,Ipswich,Manchester City
-440,1,1,2025-01-25,Manchester City,Chelsea,W,Manchester City,Chelsea,0,0,Chelsea,Manchester City,L,Chelsea,Manchester City
-441,0,0,2025-02-02,Manchester City,Arsenal,L,Manchester City,Arsenal,1,1,Arsenal,Manchester City,W,Arsenal,Manchester City
-442,1,1,2025-02-15,Manchester City,Newcastle Utd,W,Manchester City,Newcastle Utd,0,0,Newcastle United,Manchester City,L,Newcastle Utd,Manchester City
-443,0,0,2025-02-23,Manchester City,Liverpool,L,Manchester City,Liverpool,1,1,Liverpool,Manchester City,W,Liverpool,Manchester City
-444,1,1,2025-02-26,Manchester City,Tottenham,W,Manchester City,Tottenham,0,0,Tottenham Hotspur,Manchester City,L,Tottenham,Manchester City
-445,0,0,2025-03-08,Manchester City,Nott'ham Forest,L,Manchester City,Nottingham Forest,1,1,Nottingham Forest,Manchester City,W,Nottingham Forest,Manchester City
-446,0,0,2025-03-15,Manchester City,Brighton,D,Manchester City,Brighton,0,0,Brighton and Hove Albion,Manchester City,D,Brighton and Hove Albion,Manchester City
-447,1,1,2025-04-02,Manchester City,Leicester City,W,Manchester City,Leicester City,0,0,Leicester City,Manchester City,L,Leicester City,Manchester City
-448,0,0,2025-04-06,Manchester City,Manchester Utd,D,Manchester City,Manchester Utd,0,0,Manchester United,Manchester City,D,Manchester Utd,Manchester City
-449,1,1,2025-04-12,Manchester City,Crystal Palace,W,Manchester City,Crystal Palace,0,0,Crystal Palace,Manchester City,L,Crystal Palace,Manchester City
-450,1,1,2025-04-19,Manchester City,Everton,W,Manchester City,Everton,0,0,Everton,Manchester City,L,Everton,Manchester City
-451,1,1,2025-04-22,Manchester City,Aston Villa,W,Manchester City,Aston Villa,0,0,Aston Villa,Manchester City,L,Aston Villa,Manchester City
-452,1,1,2025-05-02,Manchester City,Wolves,W,Manchester City,Wolves,0,0,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City
-453,0,0,2025-05-10,Manchester City,Southampton,D,Manchester City,Southampton,0,0,Southampton,Manchester City,D,Southampton,Manchester City
-454,1,1,2025-05-20,Manchester City,Bournemouth,W,Manchester City,Bournemouth,0,0,Bournemouth,Manchester City,L,Bournemouth,Manchester City
-455,1,1,2025-05-25,Manchester City,Fulham,W,Manchester City,Fulham,0,0,Fulham,Manchester City,L,Fulham,Manchester City
-456,1,1,2024-08-16,Manchester United,Fulham,W,Manchester Utd,Fulham,0,0,Fulham,Manchester Utd,L,Fulham,Manchester Utd
-457,0,0,2024-08-24,Manchester United,Brighton,L,Manchester Utd,Brighton,1,1,Brighton and Hove Albion,Manchester Utd,W,Brighton and Hove Albion,Manchester Utd
-458,0,0,2024-09-01,Manchester United,Liverpool,L,Manchester Utd,Liverpool,1,1,Liverpool,Manchester Utd,W,Liverpool,Manchester Utd
-459,1,1,2024-09-14,Manchester United,Southampton,W,Manchester Utd,Southampton,0,0,Southampton,Manchester Utd,L,Southampton,Manchester Utd
-460,0,0,2024-09-21,Manchester United,Crystal Palace,D,Manchester Utd,Crystal Palace,0,0,Crystal Palace,Manchester Utd,D,Crystal Palace,Manchester Utd
-461,0,0,2024-09-29,Manchester United,Tottenham,L,Manchester Utd,Tottenham,1,1,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd
-462,0,0,2024-10-06,Manchester United,Aston Villa,D,Manchester Utd,Aston Villa,0,0,Aston Villa,Manchester Utd,D,Aston Villa,Manchester Utd
-463,1,1,2024-10-19,Manchester United,Brentford,W,Manchester Utd,Brentford,0,0,Brentford,Manchester Utd,L,Brentford,Manchester Utd
-464,0,0,2024-10-27,Manchester United,West Ham,L,Manchester Utd,West Ham,1,1,West Ham United,Manchester Utd,W,West Ham,Manchester Utd
-465,0,0,2024-11-03,Manchester United,Chelsea,D,Manchester Utd,Chelsea,0,0,Chelsea,Manchester Utd,D,Chelsea,Manchester Utd
-466,1,1,2024-11-10,Manchester United,Leicester City,W,Manchester Utd,Leicester City,0,0,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd
-467,0,0,2024-11-24,Manchester United,Ipswich Town,D,Manchester Utd,Ipswich,0,0,Ipswich Town,Manchester Utd,D,Ipswich,Manchester Utd
-468,1,1,2024-12-01,Manchester United,Everton,W,Manchester Utd,Everton,0,0,Everton,Manchester Utd,L,Everton,Manchester Utd
-469,0,0,2024-12-04,Manchester United,Arsenal,L,Manchester Utd,Arsenal,1,1,Arsenal,Manchester Utd,W,Arsenal,Manchester Utd
-470,0,0,2024-12-07,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest,1,1,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd
-471,1,1,2024-12-15,Manchester United,Manchester City,W,Manchester Utd,Manchester City,0,0,Manchester City,Manchester Utd,L,Manchester City,Manchester Utd
-472,0,0,2024-12-22,Manchester United,Bournemouth,L,Manchester Utd,Bournemouth,1,1,Bournemouth,Manchester Utd,W,Bournemouth,Manchester Utd
-473,0,0,2024-12-26,Manchester United,Wolves,L,Manchester Utd,Wolves,1,1,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd
-474,0,0,2024-12-30,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd,1,1,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd
-475,0,0,2025-01-05,Manchester United,Liverpool,D,Manchester Utd,Liverpool,0,0,Liverpool,Manchester Utd,D,Liverpool,Manchester Utd
-476,1,1,2025-01-16,Manchester United,Southampton,W,Manchester Utd,Southampton,0,0,Southampton,Manchester Utd,L,Southampton,Manchester Utd
-477,0,0,2025-01-19,Manchester United,Brighton,L,Manchester Utd,Brighton,1,1,Brighton and Hove Albion,Manchester Utd,W,Brighton and Hove Albion,Manchester Utd
-478,1,1,2025-01-26,Manchester United,Fulham,W,Manchester Utd,Fulham,0,0,Fulham,Manchester Utd,L,Fulham,Manchester Utd
-479,0,0,2025-02-02,Manchester United,Crystal Palace,L,Manchester Utd,Crystal Palace,1,1,Crystal Palace,Manchester Utd,W,Crystal Palace,Manchester Utd
-480,0,0,2025-02-16,Manchester United,Tottenham,L,Manchester Utd,Tottenham,1,1,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd
-481,0,0,2025-02-22,Manchester United,Everton,D,Manchester Utd,Everton,0,0,Everton,Manchester Utd,D,Everton,Manchester Utd
-482,1,1,2025-02-26,Manchester United,Ipswich Town,W,Manchester Utd,Ipswich,0,0,Ipswich Town,Manchester Utd,L,Ipswich,Manchester Utd
-483,0,0,2025-03-09,Manchester United,Arsenal,D,Manchester Utd,Arsenal,0,0,Arsenal,Manchester Utd,D,Arsenal,Manchester Utd
-484,1,1,2025-03-16,Manchester United,Leicester City,W,Manchester Utd,Leicester City,0,0,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd
-485,0,0,2025-04-01,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest,1,1,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd
-486,0,0,2025-04-06,Manchester United,Manchester City,D,Manchester Utd,Manchester City,0,0,Manchester City,Manchester Utd,D,Manchester City,Manchester Utd
-487,0,0,2025-04-13,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd,1,1,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd
-488,0,0,2025-04-20,Manchester United,Wolves,L,Manchester Utd,Wolves,1,1,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd
-489,0,0,2025-04-27,Manchester United,Bournemouth,D,Manchester Utd,Bournemouth,0,0,Bournemouth,Manchester Utd,D,Bournemouth,Manchester Utd
-490,0,0,2025-05-04,Manchester United,Brentford,L,Manchester Utd,Brentford,1,1,Brentford,Manchester Utd,W,Brentford,Manchester Utd
-491,0,0,2025-05-11,Manchester United,West Ham,L,Manchester Utd,West Ham,1,1,West Ham United,Manchester Utd,W,West Ham,Manchester Utd
-492,0,0,2025-05-16,Manchester United,Chelsea,L,Manchester Utd,Chelsea,1,1,Chelsea,Manchester Utd,W,Chelsea,Manchester Utd
-493,1,1,2025-05-25,Manchester United,Aston Villa,W,Manchester Utd,Aston Villa,0,0,Aston Villa,Manchester Utd,L,Aston Villa,Manchester Utd
-494,1,1,2024-08-17,Newcastle United,Southampton,W,Newcastle Utd,Southampton,0,0,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd
-495,0,0,2024-08-25,Newcastle United,Bournemouth,D,Newcastle Utd,Bournemouth,0,0,Bournemouth,Newcastle Utd,D,Bournemouth,Newcastle Utd
-496,1,1,2024-09-01,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham,0,0,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd
-497,1,1,2024-09-15,Newcastle United,Wolves,W,Newcastle Utd,Wolves,0,0,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd
-498,0,0,2024-09-21,Newcastle United,Fulham,L,Newcastle Utd,Fulham,1,1,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd
-499,0,0,2024-09-28,Newcastle United,Manchester City,D,Newcastle Utd,Manchester City,0,0,Manchester City,Newcastle Utd,D,Manchester City,Newcastle Utd
-500,0,0,2024-10-05,Newcastle United,Everton,D,Newcastle Utd,Everton,0,0,Everton,Newcastle Utd,D,Everton,Newcastle Utd
-501,0,0,2024-10-19,Newcastle United,Brighton,L,Newcastle Utd,Brighton,1,1,Brighton and Hove Albion,Newcastle Utd,W,Brighton and Hove Albion,Newcastle Utd
-502,0,0,2024-10-27,Newcastle United,Chelsea,L,Newcastle Utd,Chelsea,1,1,Chelsea,Newcastle Utd,W,Chelsea,Newcastle Utd
-503,1,1,2024-11-02,Newcastle United,Arsenal,W,Newcastle Utd,Arsenal,0,0,Arsenal,Newcastle Utd,L,Arsenal,Newcastle Utd
-504,1,1,2024-11-10,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest,0,0,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd
-505,0,0,2024-11-25,Newcastle United,West Ham,L,Newcastle Utd,West Ham,1,1,West Ham United,Newcastle Utd,W,West Ham,Newcastle Utd
-506,0,0,2024-11-30,Newcastle United,Crystal Palace,D,Newcastle Utd,Crystal Palace,0,0,Crystal Palace,Newcastle Utd,D,Crystal Palace,Newcastle Utd
-507,0,0,2024-12-04,Newcastle United,Liverpool,D,Newcastle Utd,Liverpool,0,0,Liverpool,Newcastle Utd,D,Liverpool,Newcastle Utd
-508,0,0,2024-12-07,Newcastle United,Brentford,L,Newcastle Utd,Brentford,1,1,Brentford,Newcastle Utd,W,Brentford,Newcastle Utd
-509,1,1,2024-12-14,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City,0,0,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd
-510,1,1,2024-12-21,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich,0,0,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd
-511,1,1,2024-12-26,Newcastle United,Aston Villa,W,Newcastle Utd,Aston Villa,0,0,Aston Villa,Newcastle Utd,L,Aston Villa,Newcastle Utd
-512,1,1,2024-12-30,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd,0,0,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd
-513,1,1,2025-01-04,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham,0,0,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd
-514,1,1,2025-01-15,Newcastle United,Wolves,W,Newcastle Utd,Wolves,0,0,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd
-515,0,0,2025-01-18,Newcastle United,Bournemouth,L,Newcastle Utd,Bournemouth,1,1,Bournemouth,Newcastle Utd,W,Bournemouth,Newcastle Utd
-516,1,1,2025-01-25,Newcastle United,Southampton,W,Newcastle Utd,Southampton,0,0,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd
-517,0,0,2025-02-01,Newcastle United,Fulham,L,Newcastle Utd,Fulham,1,1,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd
-518,0,0,2025-02-15,Newcastle United,Manchester City,L,Newcastle Utd,Manchester City,1,1,Manchester City,Newcastle Utd,W,Manchester City,Newcastle Utd
-519,1,1,2025-02-23,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest,0,0,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd
-520,0,0,2025-02-26,Newcastle United,Liverpool,L,Newcastle Utd,Liverpool,1,1,Liverpool,Newcastle Utd,W,Liverpool,Newcastle Utd
-521,1,1,2025-03-10,Newcastle United,West Ham,W,Newcastle Utd,West Ham,0,0,West Ham United,Newcastle Utd,L,West Ham,Newcastle Utd
-522,1,1,2025-04-02,Newcastle United,Brentford,W,Newcastle Utd,Brentford,0,0,Brentford,Newcastle Utd,L,Brentford,Newcastle Utd
-523,1,1,2025-04-07,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City,0,0,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd
-524,1,1,2025-04-13,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd,0,0,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd
-525,1,1,2025-04-16,Newcastle United,Crystal Palace,W,Newcastle Utd,Crystal Palace,0,0,Crystal Palace,Newcastle Utd,L,Crystal Palace,Newcastle Utd
-526,0,0,2025-04-19,Newcastle United,Aston Villa,L,Newcastle Utd,Aston Villa,1,1,Aston Villa,Newcastle Utd,W,Aston Villa,Newcastle Utd
-527,1,1,2025-04-26,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich,0,0,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd
-528,0,0,2025-05-04,Newcastle United,Brighton,D,Newcastle Utd,Brighton,0,0,Brighton and Hove Albion,Newcastle Utd,D,Brighton and Hove Albion,Newcastle Utd
-529,1,1,2025-05-11,Newcastle United,Chelsea,W,Newcastle Utd,Chelsea,0,0,Chelsea,Newcastle Utd,L,Chelsea,Newcastle Utd
-530,0,0,2025-05-18,Newcastle United,Arsenal,L,Newcastle Utd,Arsenal,1,1,Arsenal,Newcastle Utd,W,Arsenal,Newcastle Utd
-531,0,0,2025-05-25,Newcastle United,Everton,L,Newcastle Utd,Everton,1,1,Everton,Newcastle Utd,W,Everton,Newcastle Utd
-532,0,0,2024-08-17,Nottingham Forest,Bournemouth,D,Nottingham Forest,Bournemouth,0,0,Bournemouth,Nott'ham Forest,D,Bournemouth,Nottingham Forest
-533,1,1,2024-08-24,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton,0,0,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest
-534,0,0,2024-08-31,Nottingham Forest,Wolves,D,Nottingham Forest,Wolves,0,0,Wolverhampton Wanderers,Nott'ham Forest,D,Wolves,Nottingham Forest
-535,1,1,2024-09-14,Nottingham Forest,Liverpool,W,Nottingham Forest,Liverpool,0,0,Liverpool,Nott'ham Forest,L,Liverpool,Nottingham Forest
-536,0,0,2024-09-22,Nottingham Forest,Brighton,D,Nottingham Forest,Brighton,0,0,Brighton and Hove Albion,Nott'ham Forest,D,Brighton and Hove Albion,Nottingham Forest
-537,0,0,2024-09-28,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham,1,1,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest
-538,0,0,2024-10-06,Nottingham Forest,Chelsea,D,Nottingham Forest,Chelsea,0,0,Chelsea,Nott'ham Forest,D,Chelsea,Nottingham Forest
-539,1,1,2024-10-21,Nottingham Forest,Crystal Palace,W,Nottingham Forest,Crystal Palace,0,0,Crystal Palace,Nott'ham Forest,L,Crystal Palace,Nottingham Forest
-540,1,1,2024-10-25,Nottingham Forest,Leicester City,W,Nottingham Forest,Leicester City,0,0,Leicester City,Nott'ham Forest,L,Leicester City,Nottingham Forest
-541,1,1,2024-11-02,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham,0,0,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest
-542,0,0,2024-11-10,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd,1,1,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest
-543,0,0,2024-11-23,Nottingham Forest,Arsenal,L,Nottingham Forest,Arsenal,1,1,Arsenal,Nott'ham Forest,W,Arsenal,Nottingham Forest
-544,1,1,2024-11-30,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich,0,0,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest
-545,0,0,2024-12-04,Nottingham Forest,Manchester City,L,Nottingham Forest,Manchester City,1,1,Manchester City,Nott'ham Forest,W,Manchester City,Nottingham Forest
-546,1,1,2024-12-07,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd,0,0,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest
-547,1,1,2024-12-14,Nottingham Forest,Aston Villa,W,Nottingham Forest,Aston Villa,0,0,Aston Villa,Nott'ham Forest,L,Aston Villa,Nottingham Forest
-548,1,1,2024-12-21,Nottingham Forest,Brentford,W,Nottingham Forest,Brentford,0,0,Brentford,Nott'ham Forest,L,Brentford,Nottingham Forest
-549,1,1,2024-12-26,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham,0,0,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest
-550,1,1,2024-12-29,Nottingham Forest,Everton,W,Nottingham Forest,Everton,0,0,Everton,Nott'ham Forest,L,Everton,Nottingham Forest
-551,1,1,2025-01-06,Nottingham Forest,Wolves,W,Nottingham Forest,Wolves,0,0,Wolverhampton Wanderers,Nott'ham Forest,L,Wolves,Nottingham Forest
-552,0,0,2025-01-14,Nottingham Forest,Liverpool,D,Nottingham Forest,Liverpool,0,0,Liverpool,Nott'ham Forest,D,Liverpool,Nottingham Forest
-553,1,1,2025-01-19,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton,0,0,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest
-554,0,0,2025-01-25,Nottingham Forest,Bournemouth,L,Nottingham Forest,Bournemouth,1,1,Bournemouth,Nott'ham Forest,W,Bournemouth,Nottingham Forest
-555,1,1,2025-02-01,Nottingham Forest,Brighton,W,Nottingham Forest,Brighton,0,0,Brighton and Hove Albion,Nott'ham Forest,L,Brighton and Hove Albion,Nottingham Forest
-556,0,0,2025-02-15,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham,1,1,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest
-557,0,0,2025-02-23,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd,1,1,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest
-558,0,0,2025-02-26,Nottingham Forest,Arsenal,D,Nottingham Forest,Arsenal,0,0,Arsenal,Nott'ham Forest,D,Arsenal,Nottingham Forest
-559,1,1,2025-03-08,Nottingham Forest,Manchester City,W,Nottingham Forest,Manchester City,0,0,Manchester City,Nott'ham Forest,L,Manchester City,Nottingham Forest
-560,1,1,2025-03-15,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich,0,0,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest
-561,1,1,2025-04-01,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd,0,0,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest
-562,0,0,2025-04-05,Nottingham Forest,Aston Villa,L,Nottingham Forest,Aston Villa,1,1,Aston Villa,Nott'ham Forest,W,Aston Villa,Nottingham Forest
-563,0,0,2025-04-12,Nottingham Forest,Everton,L,Nottingham Forest,Everton,1,1,Everton,Nott'ham Forest,W,Everton,Nottingham Forest
-564,1,1,2025-04-21,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham,0,0,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest
-565,0,0,2025-05-01,Nottingham Forest,Brentford,L,Nottingham Forest,Brentford,1,1,Brentford,Nott'ham Forest,W,Brentford,Nottingham Forest
-566,0,0,2025-05-05,Nottingham Forest,Crystal Palace,D,Nottingham Forest,Crystal Palace,0,0,Crystal Palace,Nott'ham Forest,D,Crystal Palace,Nottingham Forest
-567,0,0,2025-05-11,Nottingham Forest,Leicester City,D,Nottingham Forest,Leicester City,0,0,Leicester City,Nott'ham Forest,D,Leicester City,Nottingham Forest
-568,1,1,2025-05-18,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham,0,0,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest
-569,0,0,2025-05-25,Nottingham Forest,Chelsea,L,Nottingham Forest,Chelsea,1,1,Chelsea,Nott'ham Forest,W,Chelsea,Nottingham Forest
-570,0,0,2024-08-17,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd,1,1,Newcastle United,Southampton,W,Newcastle Utd,Southampton
-571,0,0,2024-08-24,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest,1,1,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton
-572,0,0,2024-08-31,Southampton,Brentford,L,Southampton,Brentford,1,1,Brentford,Southampton,W,Brentford,Southampton
-573,0,0,2024-09-14,Southampton,Manchester Utd,L,Southampton,Manchester Utd,1,1,Manchester United,Southampton,W,Manchester Utd,Southampton
-574,0,0,2024-09-21,Southampton,Ipswich Town,D,Southampton,Ipswich,0,0,Ipswich Town,Southampton,D,Ipswich,Southampton
-575,0,0,2024-09-30,Southampton,Bournemouth,L,Southampton,Bournemouth,1,1,Bournemouth,Southampton,W,Bournemouth,Southampton
-576,0,0,2024-10-05,Southampton,Arsenal,L,Southampton,Arsenal,1,1,Arsenal,Southampton,W,Arsenal,Southampton
-577,0,0,2024-10-19,Southampton,Leicester City,L,Southampton,Leicester City,1,1,Leicester City,Southampton,W,Leicester City,Southampton
-578,0,0,2024-10-26,Southampton,Manchester City,L,Southampton,Manchester City,1,1,Manchester City,Southampton,W,Manchester City,Southampton
-579,1,1,2024-11-02,Southampton,Everton,W,Southampton,Everton,0,0,Everton,Southampton,L,Everton,Southampton
-580,0,0,2024-11-09,Southampton,Wolves,L,Southampton,Wolves,1,1,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton
-581,0,0,2024-11-24,Southampton,Liverpool,L,Southampton,Liverpool,1,1,Liverpool,Southampton,W,Liverpool,Southampton
-582,0,0,2024-11-29,Southampton,Brighton,D,Southampton,Brighton,0,0,Brighton and Hove Albion,Southampton,D,Brighton and Hove Albion,Southampton
-583,0,0,2024-12-04,Southampton,Chelsea,L,Southampton,Chelsea,1,1,Chelsea,Southampton,W,Chelsea,Southampton
-584,0,0,2024-12-07,Southampton,Aston Villa,L,Southampton,Aston Villa,1,1,Aston Villa,Southampton,W,Aston Villa,Southampton
-585,0,0,2024-12-15,Southampton,Tottenham,L,Southampton,Tottenham,1,1,Tottenham Hotspur,Southampton,W,Tottenham,Southampton
-586,0,0,2024-12-22,Southampton,Fulham,D,Southampton,Fulham,0,0,Fulham,Southampton,D,Fulham,Southampton
-587,0,0,2024-12-26,Southampton,West Ham,L,Southampton,West Ham,1,1,West Ham United,Southampton,W,West Ham,Southampton
-588,0,0,2024-12-29,Southampton,Crystal Palace,L,Southampton,Crystal Palace,1,1,Crystal Palace,Southampton,W,Crystal Palace,Southampton
-589,0,0,2025-01-04,Southampton,Brentford,L,Southampton,Brentford,1,1,Brentford,Southampton,W,Brentford,Southampton
-590,0,0,2025-01-16,Southampton,Manchester Utd,L,Southampton,Manchester Utd,1,1,Manchester United,Southampton,W,Manchester Utd,Southampton
-591,0,0,2025-01-19,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest,1,1,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton
-592,0,0,2025-01-25,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd,1,1,Newcastle United,Southampton,W,Newcastle Utd,Southampton
-593,1,1,2025-02-01,Southampton,Ipswich Town,W,Southampton,Ipswich,0,0,Ipswich Town,Southampton,L,Ipswich,Southampton
-594,0,0,2025-02-15,Southampton,Bournemouth,L,Southampton,Bournemouth,1,1,Bournemouth,Southampton,W,Bournemouth,Southampton
-595,0,0,2025-02-22,Southampton,Brighton,L,Southampton,Brighton,1,1,Brighton and Hove Albion,Southampton,W,Brighton and Hove Albion,Southampton
-596,0,0,2025-02-25,Southampton,Chelsea,L,Southampton,Chelsea,1,1,Chelsea,Southampton,W,Chelsea,Southampton
-597,0,0,2025-03-08,Southampton,Liverpool,L,Southampton,Liverpool,1,1,Liverpool,Southampton,W,Liverpool,Southampton
-598,0,0,2025-03-15,Southampton,Wolves,L,Southampton,Wolves,1,1,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton
-599,0,0,2025-04-02,Southampton,Crystal Palace,D,Southampton,Crystal Palace,0,0,Crystal Palace,Southampton,D,Crystal Palace,Southampton
-600,0,0,2025-04-06,Southampton,Tottenham,L,Southampton,Tottenham,1,1,Tottenham Hotspur,Southampton,W,Tottenham,Southampton
-601,0,0,2025-04-12,Southampton,Aston Villa,L,Southampton,Aston Villa,1,1,Aston Villa,Southampton,W,Aston Villa,Southampton
-602,0,0,2025-04-19,Southampton,West Ham,D,Southampton,West Ham,0,0,West Ham United,Southampton,D,West Ham,Southampton
-603,0,0,2025-04-26,Southampton,Fulham,L,Southampton,Fulham,1,1,Fulham,Southampton,W,Fulham,Southampton
-604,0,0,2025-05-03,Southampton,Leicester City,L,Southampton,Leicester City,1,1,Leicester City,Southampton,W,Leicester City,Southampton
-605,0,0,2025-05-10,Southampton,Manchester City,D,Southampton,Manchester City,0,0,Manchester City,Southampton,D,Manchester City,Southampton
-606,0,0,2025-05-18,Southampton,Everton,L,Southampton,Everton,1,1,Everton,Southampton,W,Everton,Southampton
-607,0,0,2025-05-25,Southampton,Arsenal,L,Southampton,Arsenal,1,1,Arsenal,Southampton,W,Arsenal,Southampton
-608,0,0,2024-08-19,Tottenham Hotspur,Leicester City,D,Tottenham,Leicester City,0,0,Leicester City,Tottenham,D,Leicester City,Tottenham
-609,1,1,2024-08-24,Tottenham Hotspur,Everton,W,Tottenham,Everton,0,0,Everton,Tottenham,L,Everton,Tottenham
-610,0,0,2024-09-01,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd,1,1,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham
-611,0,0,2024-09-15,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal,1,1,Arsenal,Tottenham,W,Arsenal,Tottenham
-612,1,1,2024-09-21,Tottenham Hotspur,Brentford,W,Tottenham,Brentford,0,0,Brentford,Tottenham,L,Brentford,Tottenham
-613,1,1,2024-09-29,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd,0,0,Manchester United,Tottenham,L,Manchester Utd,Tottenham
-614,0,0,2024-10-06,Tottenham Hotspur,Brighton,L,Tottenham,Brighton,1,1,Brighton and Hove Albion,Tottenham,W,Brighton and Hove Albion,Tottenham
-615,1,1,2024-10-19,Tottenham Hotspur,West Ham,W,Tottenham,West Ham,0,0,West Ham United,Tottenham,L,West Ham,Tottenham
-616,0,0,2024-10-27,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace,1,1,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham
-617,1,1,2024-11-03,Tottenham Hotspur,Aston Villa,W,Tottenham,Aston Villa,0,0,Aston Villa,Tottenham,L,Aston Villa,Tottenham
-618,0,0,2024-11-10,Tottenham Hotspur,Ipswich Town,L,Tottenham,Ipswich,1,1,Ipswich Town,Tottenham,W,Ipswich,Tottenham
-619,1,1,2024-11-23,Tottenham Hotspur,Manchester City,W,Tottenham,Manchester City,0,0,Manchester City,Tottenham,L,Manchester City,Tottenham
-620,0,0,2024-12-01,Tottenham Hotspur,Fulham,D,Tottenham,Fulham,0,0,Fulham,Tottenham,D,Fulham,Tottenham
-621,0,0,2024-12-05,Tottenham Hotspur,Bournemouth,L,Tottenham,Bournemouth,1,1,Bournemouth,Tottenham,W,Bournemouth,Tottenham
-622,0,0,2024-12-08,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea,1,1,Chelsea,Tottenham,W,Chelsea,Tottenham
-623,1,1,2024-12-15,Tottenham Hotspur,Southampton,W,Tottenham,Southampton,0,0,Southampton,Tottenham,L,Southampton,Tottenham
-624,0,0,2024-12-22,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool,1,1,Liverpool,Tottenham,W,Liverpool,Tottenham
-625,0,0,2024-12-26,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest,1,1,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham
-626,0,0,2024-12-29,Tottenham Hotspur,Wolves,D,Tottenham,Wolves,0,0,Wolverhampton Wanderers,Tottenham,D,Wolves,Tottenham
-627,0,0,2025-01-04,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd,1,1,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham
-628,0,0,2025-01-15,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal,1,1,Arsenal,Tottenham,W,Arsenal,Tottenham
-629,0,0,2025-01-19,Tottenham Hotspur,Everton,L,Tottenham,Everton,1,1,Everton,Tottenham,W,Everton,Tottenham
-630,0,0,2025-01-26,Tottenham Hotspur,Leicester City,L,Tottenham,Leicester City,1,1,Leicester City,Tottenham,W,Leicester City,Tottenham
-631,1,1,2025-02-02,Tottenham Hotspur,Brentford,W,Tottenham,Brentford,0,0,Brentford,Tottenham,L,Brentford,Tottenham
-632,1,1,2025-02-16,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd,0,0,Manchester United,Tottenham,L,Manchester Utd,Tottenham
-633,1,1,2025-02-22,Tottenham Hotspur,Ipswich Town,W,Tottenham,Ipswich,0,0,Ipswich Town,Tottenham,L,Ipswich,Tottenham
-634,0,0,2025-02-26,Tottenham Hotspur,Manchester City,L,Tottenham,Manchester City,1,1,Manchester City,Tottenham,W,Manchester City,Tottenham
-635,0,0,2025-03-09,Tottenham Hotspur,Bournemouth,D,Tottenham,Bournemouth,0,0,Bournemouth,Tottenham,D,Bournemouth,Tottenham
-636,0,0,2025-03-16,Tottenham Hotspur,Fulham,L,Tottenham,Fulham,1,1,Fulham,Tottenham,W,Fulham,Tottenham
-637,0,0,2025-04-03,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea,1,1,Chelsea,Tottenham,W,Chelsea,Tottenham
-638,1,1,2025-04-06,Tottenham Hotspur,Southampton,W,Tottenham,Southampton,0,0,Southampton,Tottenham,L,Southampton,Tottenham
-639,0,0,2025-04-13,Tottenham Hotspur,Wolves,L,Tottenham,Wolves,1,1,Wolverhampton Wanderers,Tottenham,W,Wolves,Tottenham
-640,0,0,2025-04-21,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest,1,1,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham
-641,0,0,2025-04-27,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool,1,1,Liverpool,Tottenham,W,Liverpool,Tottenham
-642,0,0,2025-05-04,Tottenham Hotspur,West Ham,D,Tottenham,West Ham,0,0,West Ham United,Tottenham,D,West Ham,Tottenham
-643,0,0,2025-05-11,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace,1,1,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham
-644,0,0,2025-05-16,Tottenham Hotspur,Aston Villa,L,Tottenham,Aston Villa,1,1,Aston Villa,Tottenham,W,Aston Villa,Tottenham
-645,0,0,2025-05-25,Tottenham Hotspur,Brighton,L,Tottenham,Brighton,1,1,Brighton and Hove Albion,Tottenham,W,Brighton and Hove Albion,Tottenham
-646,0,0,2024-08-17,West Ham United,Aston Villa,L,West Ham,Aston Villa,1,1,Aston Villa,West Ham,W,Aston Villa,West Ham
-647,1,1,2024-08-24,West Ham United,Crystal Palace,W,West Ham,Crystal Palace,0,0,Crystal Palace,West Ham,L,Crystal Palace,West Ham
-648,0,0,2024-08-31,West Ham United,Manchester City,L,West Ham,Manchester City,1,1,Manchester City,West Ham,W,Manchester City,West Ham
-649,0,0,2024-09-14,West Ham United,Fulham,D,West Ham,Fulham,0,0,Fulham,West Ham,D,Fulham,West Ham
-650,0,0,2024-09-21,West Ham United,Chelsea,L,West Ham,Chelsea,1,1,Chelsea,West Ham,W,Chelsea,West Ham
-651,0,0,2024-09-28,West Ham United,Brentford,D,West Ham,Brentford,0,0,Brentford,West Ham,D,Brentford,West Ham
-652,1,1,2024-10-05,West Ham United,Ipswich Town,W,West Ham,Ipswich,0,0,Ipswich Town,West Ham,L,Ipswich,West Ham
-653,0,0,2024-10-19,West Ham United,Tottenham,L,West Ham,Tottenham,1,1,Tottenham Hotspur,West Ham,W,Tottenham,West Ham
-654,1,1,2024-10-27,West Ham United,Manchester Utd,W,West Ham,Manchester Utd,0,0,Manchester United,West Ham,L,Manchester Utd,West Ham
-655,0,0,2024-11-02,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest,1,1,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham
-656,0,0,2024-11-09,West Ham United,Everton,D,West Ham,Everton,0,0,Everton,West Ham,D,Everton,West Ham
-657,1,1,2024-11-25,West Ham United,Newcastle Utd,W,West Ham,Newcastle Utd,0,0,Newcastle United,West Ham,L,Newcastle Utd,West Ham
-658,0,0,2024-11-30,West Ham United,Arsenal,L,West Ham,Arsenal,1,1,Arsenal,West Ham,W,Arsenal,West Ham
-659,0,0,2024-12-03,West Ham United,Leicester City,L,West Ham,Leicester City,1,1,Leicester City,West Ham,W,Leicester City,West Ham
-660,1,1,2024-12-09,West Ham United,Wolves,W,West Ham,Wolves,0,0,Wolverhampton Wanderers,West Ham,L,Wolves,West Ham
-661,0,0,2024-12-16,West Ham United,Bournemouth,D,West Ham,Bournemouth,0,0,Bournemouth,West Ham,D,Bournemouth,West Ham
-662,0,0,2024-12-21,West Ham United,Brighton,D,West Ham,Brighton,0,0,Brighton and Hove Albion,West Ham,D,Brighton and Hove Albion,West Ham
-663,1,1,2024-12-26,West Ham United,Southampton,W,West Ham,Southampton,0,0,Southampton,West Ham,L,Southampton,West Ham
-664,0,0,2024-12-29,West Ham United,Liverpool,L,West Ham,Liverpool,1,1,Liverpool,West Ham,W,Liverpool,West Ham
-665,0,0,2025-01-04,West Ham United,Manchester City,L,West Ham,Manchester City,1,1,Manchester City,West Ham,W,Manchester City,West Ham
-666,1,1,2025-01-14,West Ham United,Fulham,W,West Ham,Fulham,0,0,Fulham,West Ham,L,Fulham,West Ham
-667,0,0,2025-01-18,West Ham United,Crystal Palace,L,West Ham,Crystal Palace,1,1,Crystal Palace,West Ham,W,Crystal Palace,West Ham
-668,0,0,2025-01-26,West Ham United,Aston Villa,D,West Ham,Aston Villa,0,0,Aston Villa,West Ham,D,Aston Villa,West Ham
-669,0,0,2025-02-03,West Ham United,Chelsea,L,West Ham,Chelsea,1,1,Chelsea,West Ham,W,Chelsea,West Ham
-670,0,0,2025-02-15,West Ham United,Brentford,L,West Ham,Brentford,1,1,Brentford,West Ham,W,Brentford,West Ham
-671,1,1,2025-02-22,West Ham United,Arsenal,W,West Ham,Arsenal,0,0,Arsenal,West Ham,L,Arsenal,West Ham
-672,1,1,2025-02-27,West Ham United,Leicester City,W,West Ham,Leicester City,0,0,Leicester City,West Ham,L,Leicester City,West Ham
-673,0,0,2025-03-10,West Ham United,Newcastle Utd,L,West Ham,Newcastle Utd,1,1,Newcastle United,West Ham,W,Newcastle Utd,West Ham
-674,0,0,2025-03-15,West Ham United,Everton,D,West Ham,Everton,0,0,Everton,West Ham,D,Everton,West Ham
-675,0,0,2025-04-01,West Ham United,Wolves,L,West Ham,Wolves,1,1,Wolverhampton Wanderers,West Ham,W,Wolves,West Ham
-676,0,0,2025-04-05,West Ham United,Bournemouth,D,West Ham,Bournemouth,0,0,Bournemouth,West Ham,D,Bournemouth,West Ham
-677,0,0,2025-04-13,West Ham United,Liverpool,L,West Ham,Liverpool,1,1,Liverpool,West Ham,W,Liverpool,West Ham
-678,0,0,2025-04-19,West Ham United,Southampton,D,West Ham,Southampton,0,0,Southampton,West Ham,D,Southampton,West Ham
-679,0,0,2025-04-26,West Ham United,Brighton,L,West Ham,Brighton,1,1,Brighton and Hove Albion,West Ham,W,Brighton and Hove Albion,West Ham
-680,0,0,2025-05-04,West Ham United,Tottenham,D,West Ham,Tottenham,0,0,Tottenham Hotspur,West Ham,D,Tottenham,West Ham
-681,1,1,2025-05-11,West Ham United,Manchester Utd,W,West Ham,Manchester Utd,0,0,Manchester United,West Ham,L,Manchester Utd,West Ham
-682,0,0,2025-05-18,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest,1,1,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham
-683,1,1,2025-05-25,West Ham United,Ipswich Town,W,West Ham,Ipswich,0,0,Ipswich Town,West Ham,L,Ipswich,West Ham
-684,0,0,2024-08-17,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal,1,1,Arsenal,Wolves,W,Arsenal,Wolves
-685,0,0,2024-08-25,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea,1,1,Chelsea,Wolves,W,Chelsea,Wolves
-686,0,0,2024-08-31,Wolverhampton Wanderers,Nott'ham Forest,D,Wolves,Nottingham Forest,0,0,Nottingham Forest,Wolves,D,Nottingham Forest,Wolves
-687,0,0,2024-09-15,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd,1,1,Newcastle United,Wolves,W,Newcastle Utd,Wolves
-688,0,0,2024-09-21,Wolverhampton Wanderers,Aston Villa,L,Wolves,Aston Villa,1,1,Aston Villa,Wolves,W,Aston Villa,Wolves
-689,0,0,2024-09-28,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool,1,1,Liverpool,Wolves,W,Liverpool,Wolves
-690,0,0,2024-10-05,Wolverhampton Wanderers,Brentford,L,Wolves,Brentford,1,1,Brentford,Wolves,W,Brentford,Wolves
-691,0,0,2024-10-20,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City,1,1,Manchester City,Wolves,W,Manchester City,Wolves
-692,0,0,2024-10-26,Wolverhampton Wanderers,Brighton,D,Wolves,Brighton,0,0,Brighton and Hove Albion,Wolves,D,Brighton and Hove Albion,Wolves
-693,0,0,2024-11-02,Wolverhampton Wanderers,Crystal Palace,D,Wolves,Crystal Palace,0,0,Crystal Palace,Wolves,D,Crystal Palace,Wolves
-694,1,1,2024-11-09,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton,0,0,Southampton,Wolves,L,Southampton,Wolves
-695,1,1,2024-11-23,Wolverhampton Wanderers,Fulham,W,Wolves,Fulham,0,0,Fulham,Wolves,L,Fulham,Wolves
-696,0,0,2024-11-30,Wolverhampton Wanderers,Bournemouth,L,Wolves,Bournemouth,1,1,Bournemouth,Wolves,W,Bournemouth,Wolves
-697,0,0,2024-12-04,Wolverhampton Wanderers,Everton,L,Wolves,Everton,1,1,Everton,Wolves,W,Everton,Wolves
-698,0,0,2024-12-09,Wolverhampton Wanderers,West Ham,L,Wolves,West Ham,1,1,West Ham United,Wolves,W,West Ham,Wolves
-699,0,0,2024-12-14,Wolverhampton Wanderers,Ipswich Town,L,Wolves,Ipswich,1,1,Ipswich Town,Wolves,W,Ipswich,Wolves
-700,1,1,2024-12-22,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City,0,0,Leicester City,Wolves,L,Leicester City,Wolves
-701,1,1,2024-12-26,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd,0,0,Manchester United,Wolves,L,Manchester Utd,Wolves
-702,0,0,2024-12-29,Wolverhampton Wanderers,Tottenham,D,Wolves,Tottenham,0,0,Tottenham Hotspur,Wolves,D,Tottenham,Wolves
-703,0,0,2025-01-06,Wolverhampton Wanderers,Nott'ham Forest,L,Wolves,Nottingham Forest,1,1,Nottingham Forest,Wolves,W,Nottingham Forest,Wolves
-704,0,0,2025-01-15,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd,1,1,Newcastle United,Wolves,W,Newcastle Utd,Wolves
-705,0,0,2025-01-20,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea,1,1,Chelsea,Wolves,W,Chelsea,Wolves
-706,0,0,2025-01-25,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal,1,1,Arsenal,Wolves,W,Arsenal,Wolves
-707,1,1,2025-02-01,Wolverhampton Wanderers,Aston Villa,W,Wolves,Aston Villa,0,0,Aston Villa,Wolves,L,Aston Villa,Wolves
-708,0,0,2025-02-16,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool,1,1,Liverpool,Wolves,W,Liverpool,Wolves
-709,1,1,2025-02-22,Wolverhampton Wanderers,Bournemouth,W,Wolves,Bournemouth,0,0,Bournemouth,Wolves,L,Bournemouth,Wolves
-710,0,0,2025-02-25,Wolverhampton Wanderers,Fulham,L,Wolves,Fulham,1,1,Fulham,Wolves,W,Fulham,Wolves
-711,0,0,2025-03-08,Wolverhampton Wanderers,Everton,D,Wolves,Everton,0,0,Everton,Wolves,D,Everton,Wolves
-712,1,1,2025-03-15,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton,0,0,Southampton,Wolves,L,Southampton,Wolves
-713,1,1,2025-04-01,Wolverhampton Wanderers,West Ham,W,Wolves,West Ham,0,0,West Ham United,Wolves,L,West Ham,Wolves
-714,1,1,2025-04-05,Wolverhampton Wanderers,Ipswich Town,W,Wolves,Ipswich,0,0,Ipswich Town,Wolves,L,Ipswich,Wolves
-715,1,1,2025-04-13,Wolverhampton Wanderers,Tottenham,W,Wolves,Tottenham,0,0,Tottenham Hotspur,Wolves,L,Tottenham,Wolves
-716,1,1,2025-04-20,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd,0,0,Manchester United,Wolves,L,Manchester Utd,Wolves
-717,1,1,2025-04-26,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City,0,0,Leicester City,Wolves,L,Leicester City,Wolves
-718,0,0,2025-05-02,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City,1,1,Manchester City,Wolves,W,Manchester City,Wolves
-719,0,0,2025-05-10,Wolverhampton Wanderers,Brighton,L,Wolves,Brighton,1,1,Brighton and Hove Albion,Wolves,W,Brighton and Hove Albion,Wolves
-720,0,0,2025-05-20,Wolverhampton Wanderers,Crystal Palace,L,Wolves,Crystal Palace,1,1,Crystal Palace,Wolves,W,Crystal Palace,Wolves
-721,0,0,2025-05-25,Wolverhampton Wanderers,Brentford,D,Wolves,Brentford,0,0,Brentford,Wolves,D,Brentford,Wolves
+152,1,1,2024-08-17,Brighton and Hove Albion,Everton,W,Brighton,Everton,0,0,Everton,Brighton,L,Everton,Brighton
+153,1,1,2024-08-24,Brighton and Hove Albion,Manchester Utd,W,Brighton,Manchester Utd,0,0,Manchester United,Brighton,L,Manchester Utd,Brighton
+154,0,0,2024-08-31,Brighton and Hove Albion,Arsenal,D,Brighton,Arsenal,0,0,Arsenal,Brighton,D,Arsenal,Brighton
+155,0,0,2024-09-14,Brighton and Hove Albion,Ipswich Town,D,Brighton,Ipswich,0,0,Ipswich Town,Brighton,D,Ipswich,Brighton
+156,0,0,2024-09-22,Brighton and Hove Albion,Nott'ham Forest,D,Brighton,Nottingham Forest,0,0,Nottingham Forest,Brighton,D,Nottingham Forest,Brighton
+157,0,0,2024-09-28,Brighton and Hove Albion,Chelsea,L,Brighton,Chelsea,1,1,Chelsea,Brighton,W,Chelsea,Brighton
+158,1,1,2024-10-06,Brighton and Hove Albion,Tottenham,W,Brighton,Tottenham,0,0,Tottenham Hotspur,Brighton,L,Tottenham,Brighton
+159,1,1,2024-10-19,Brighton and Hove Albion,Newcastle Utd,W,Brighton,Newcastle Utd,0,0,Newcastle United,Brighton,L,Newcastle Utd,Brighton
+160,0,0,2024-10-26,Brighton and Hove Albion,Wolves,D,Brighton,Wolves,0,0,Wolverhampton Wanderers,Brighton,D,Wolves,Brighton
+161,0,0,2024-11-02,Brighton and Hove Albion,Liverpool,L,Brighton,Liverpool,1,1,Liverpool,Brighton,W,Liverpool,Brighton
+162,1,1,2024-11-09,Brighton and Hove Albion,Manchester City,W,Brighton,Manchester City,0,0,Manchester City,Brighton,L,Manchester City,Brighton
+163,1,1,2024-11-23,Brighton and Hove Albion,Bournemouth,W,Brighton,Bournemouth,0,0,Bournemouth,Brighton,L,Bournemouth,Brighton
+164,0,0,2024-11-29,Brighton and Hove Albion,Southampton,D,Brighton,Southampton,0,0,Southampton,Brighton,D,Southampton,Brighton
+165,0,0,2024-12-05,Brighton and Hove Albion,Fulham,L,Brighton,Fulham,1,1,Fulham,Brighton,W,Fulham,Brighton
+166,0,0,2024-12-08,Brighton and Hove Albion,Leicester City,D,Brighton,Leicester City,0,0,Leicester City,Brighton,D,Leicester City,Brighton
+167,0,0,2024-12-15,Brighton and Hove Albion,Crystal Palace,L,Brighton,Crystal Palace,1,1,Crystal Palace,Brighton,W,Crystal Palace,Brighton
+168,0,0,2024-12-21,Brighton and Hove Albion,West Ham,D,Brighton,West Ham,0,0,West Ham United,Brighton,D,West Ham,Brighton
+169,0,0,2024-12-27,Brighton and Hove Albion,Brentford,D,Brighton,Brentford,0,0,Brentford,Brighton,D,Brentford,Brighton
+170,0,0,2024-12-30,Brighton and Hove Albion,Aston Villa,D,Brighton,Aston Villa,0,0,Aston Villa,Brighton,D,Aston Villa,Brighton
+171,0,0,2025-01-04,Brighton and Hove Albion,Arsenal,D,Brighton,Arsenal,0,0,Arsenal,Brighton,D,Arsenal,Brighton
+172,1,1,2025-01-16,Brighton and Hove Albion,Ipswich Town,W,Brighton,Ipswich,0,0,Ipswich Town,Brighton,L,Ipswich,Brighton
+173,1,1,2025-01-19,Brighton and Hove Albion,Manchester Utd,W,Brighton,Manchester Utd,0,0,Manchester United,Brighton,L,Manchester Utd,Brighton
+174,0,0,2025-01-25,Brighton and Hove Albion,Everton,L,Brighton,Everton,1,1,Everton,Brighton,W,Everton,Brighton
+175,0,0,2025-02-01,Brighton and Hove Albion,Nott'ham Forest,L,Brighton,Nottingham Forest,1,1,Nottingham Forest,Brighton,W,Nottingham Forest,Brighton
+176,1,1,2025-02-14,Brighton and Hove Albion,Chelsea,W,Brighton,Chelsea,0,0,Chelsea,Brighton,L,Chelsea,Brighton
+177,1,1,2025-02-22,Brighton and Hove Albion,Southampton,W,Brighton,Southampton,0,0,Southampton,Brighton,L,Southampton,Brighton
+178,1,1,2025-02-25,Brighton and Hove Albion,Bournemouth,W,Brighton,Bournemouth,0,0,Bournemouth,Brighton,L,Bournemouth,Brighton
+179,1,1,2025-03-08,Brighton and Hove Albion,Fulham,W,Brighton,Fulham,0,0,Fulham,Brighton,L,Fulham,Brighton
+180,0,0,2025-03-15,Brighton and Hove Albion,Manchester City,D,Brighton,Manchester City,0,0,Manchester City,Brighton,D,Manchester City,Brighton
+181,0,0,2025-04-02,Brighton and Hove Albion,Aston Villa,L,Brighton,Aston Villa,1,1,Aston Villa,Brighton,W,Aston Villa,Brighton
+182,0,0,2025-04-05,Brighton and Hove Albion,Crystal Palace,L,Brighton,Crystal Palace,1,1,Crystal Palace,Brighton,W,Crystal Palace,Brighton
+183,0,0,2025-04-12,Brighton and Hove Albion,Leicester City,D,Brighton,Leicester City,0,0,Leicester City,Brighton,D,Leicester City,Brighton
+184,0,0,2025-04-19,Brighton and Hove Albion,Brentford,L,Brighton,Brentford,1,1,Brentford,Brighton,W,Brentford,Brighton
+185,1,1,2025-04-26,Brighton and Hove Albion,West Ham,W,Brighton,West Ham,0,0,West Ham United,Brighton,L,West Ham,Brighton
+186,0,0,2025-05-04,Brighton and Hove Albion,Newcastle Utd,D,Brighton,Newcastle Utd,0,0,Newcastle United,Brighton,D,Newcastle Utd,Brighton
+187,1,1,2025-05-10,Brighton and Hove Albion,Wolves,W,Brighton,Wolves,0,0,Wolverhampton Wanderers,Brighton,L,Wolves,Brighton
+188,1,1,2025-05-19,Brighton and Hove Albion,Liverpool,W,Brighton,Liverpool,0,0,Liverpool,Brighton,L,Liverpool,Brighton
+189,1,1,2025-05-25,Brighton and Hove Albion,Tottenham,W,Brighton,Tottenham,0,0,Tottenham Hotspur,Brighton,L,Tottenham,Brighton
+190,0,0,2024-08-18,Chelsea,Manchester City,L,Chelsea,Manchester City,1,1,Manchester City,Chelsea,W,Manchester City,Chelsea
+191,1,1,2024-08-25,Chelsea,Wolves,W,Chelsea,Wolves,0,0,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea
+192,0,0,2024-09-01,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace,0,0,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea
+193,1,1,2024-09-14,Chelsea,Bournemouth,W,Chelsea,Bournemouth,0,0,Bournemouth,Chelsea,L,Bournemouth,Chelsea
+194,1,1,2024-09-21,Chelsea,West Ham,W,Chelsea,West Ham,0,0,West Ham United,Chelsea,L,West Ham,Chelsea
+195,1,1,2024-09-28,Chelsea,Brighton,W,Chelsea,Brighton,0,0,Brighton and Hove Albion,Chelsea,L,Brighton,Chelsea
+196,0,0,2024-10-06,Chelsea,Nott'ham Forest,D,Chelsea,Nottingham Forest,0,0,Nottingham Forest,Chelsea,D,Nottingham Forest,Chelsea
+197,0,0,2024-10-20,Chelsea,Liverpool,L,Chelsea,Liverpool,1,1,Liverpool,Chelsea,W,Liverpool,Chelsea
+198,1,1,2024-10-27,Chelsea,Newcastle Utd,W,Chelsea,Newcastle Utd,0,0,Newcastle United,Chelsea,L,Newcastle Utd,Chelsea
+199,0,0,2024-11-03,Chelsea,Manchester Utd,D,Chelsea,Manchester Utd,0,0,Manchester United,Chelsea,D,Manchester Utd,Chelsea
+200,0,0,2024-11-10,Chelsea,Arsenal,D,Chelsea,Arsenal,0,0,Arsenal,Chelsea,D,Arsenal,Chelsea
+201,1,1,2024-11-23,Chelsea,Leicester City,W,Chelsea,Leicester City,0,0,Leicester City,Chelsea,L,Leicester City,Chelsea
+202,1,1,2024-12-01,Chelsea,Aston Villa,W,Chelsea,Aston Villa,0,0,Aston Villa,Chelsea,L,Aston Villa,Chelsea
+203,1,1,2024-12-04,Chelsea,Southampton,W,Chelsea,Southampton,0,0,Southampton,Chelsea,L,Southampton,Chelsea
+204,1,1,2024-12-08,Chelsea,Tottenham,W,Chelsea,Tottenham,0,0,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea
+205,1,1,2024-12-15,Chelsea,Brentford,W,Chelsea,Brentford,0,0,Brentford,Chelsea,L,Brentford,Chelsea
+206,0,0,2024-12-22,Chelsea,Everton,D,Chelsea,Everton,0,0,Everton,Chelsea,D,Everton,Chelsea
+207,0,0,2024-12-26,Chelsea,Fulham,L,Chelsea,Fulham,1,1,Fulham,Chelsea,W,Fulham,Chelsea
+208,0,0,2024-12-30,Chelsea,Ipswich Town,L,Chelsea,Ipswich,1,1,Ipswich Town,Chelsea,W,Ipswich,Chelsea
+209,0,0,2025-01-04,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace,0,0,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea
+210,0,0,2025-01-14,Chelsea,Bournemouth,D,Chelsea,Bournemouth,0,0,Bournemouth,Chelsea,D,Bournemouth,Chelsea
+211,1,1,2025-01-20,Chelsea,Wolves,W,Chelsea,Wolves,0,0,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea
+212,0,0,2025-01-25,Chelsea,Manchester City,L,Chelsea,Manchester City,1,1,Manchester City,Chelsea,W,Manchester City,Chelsea
+213,1,1,2025-02-03,Chelsea,West Ham,W,Chelsea,West Ham,0,0,West Ham United,Chelsea,L,West Ham,Chelsea
+214,0,0,2025-02-14,Chelsea,Brighton,L,Chelsea,Brighton,1,1,Brighton and Hove Albion,Chelsea,W,Brighton,Chelsea
+215,0,0,2025-02-22,Chelsea,Aston Villa,L,Chelsea,Aston Villa,1,1,Aston Villa,Chelsea,W,Aston Villa,Chelsea
+216,1,1,2025-02-25,Chelsea,Southampton,W,Chelsea,Southampton,0,0,Southampton,Chelsea,L,Southampton,Chelsea
+217,1,1,2025-03-09,Chelsea,Leicester City,W,Chelsea,Leicester City,0,0,Leicester City,Chelsea,L,Leicester City,Chelsea
+218,0,0,2025-03-16,Chelsea,Arsenal,L,Chelsea,Arsenal,1,1,Arsenal,Chelsea,W,Arsenal,Chelsea
+219,1,1,2025-04-03,Chelsea,Tottenham,W,Chelsea,Tottenham,0,0,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea
+220,0,0,2025-04-06,Chelsea,Brentford,D,Chelsea,Brentford,0,0,Brentford,Chelsea,D,Brentford,Chelsea
+221,0,0,2025-04-13,Chelsea,Ipswich Town,D,Chelsea,Ipswich,0,0,Ipswich Town,Chelsea,D,Ipswich,Chelsea
+222,1,1,2025-04-20,Chelsea,Fulham,W,Chelsea,Fulham,0,0,Fulham,Chelsea,L,Fulham,Chelsea
+223,1,1,2025-04-26,Chelsea,Everton,W,Chelsea,Everton,0,0,Everton,Chelsea,L,Everton,Chelsea
+224,1,1,2025-05-04,Chelsea,Liverpool,W,Chelsea,Liverpool,0,0,Liverpool,Chelsea,L,Liverpool,Chelsea
+225,0,0,2025-05-11,Chelsea,Newcastle Utd,L,Chelsea,Newcastle Utd,1,1,Newcastle United,Chelsea,W,Newcastle Utd,Chelsea
+226,1,1,2025-05-16,Chelsea,Manchester Utd,W,Chelsea,Manchester Utd,0,0,Manchester United,Chelsea,L,Manchester Utd,Chelsea
+227,1,1,2025-05-25,Chelsea,Nott'ham Forest,W,Chelsea,Nottingham Forest,0,0,Nottingham Forest,Chelsea,L,Nottingham Forest,Chelsea
+228,0,0,2024-08-18,Crystal Palace,Brentford,L,Crystal Palace,Brentford,1,1,Brentford,Crystal Palace,W,Brentford,Crystal Palace
+229,0,0,2024-08-24,Crystal Palace,West Ham,L,Crystal Palace,West Ham,1,1,West Ham United,Crystal Palace,W,West Ham,Crystal Palace
+230,0,0,2024-09-01,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea,0,0,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace
+231,0,0,2024-09-14,Crystal Palace,Leicester City,D,Crystal Palace,Leicester City,0,0,Leicester City,Crystal Palace,D,Leicester City,Crystal Palace
+232,0,0,2024-09-21,Crystal Palace,Manchester Utd,D,Crystal Palace,Manchester Utd,0,0,Manchester United,Crystal Palace,D,Manchester Utd,Crystal Palace
+233,0,0,2024-09-28,Crystal Palace,Everton,L,Crystal Palace,Everton,1,1,Everton,Crystal Palace,W,Everton,Crystal Palace
+234,0,0,2024-10-05,Crystal Palace,Liverpool,L,Crystal Palace,Liverpool,1,1,Liverpool,Crystal Palace,W,Liverpool,Crystal Palace
+235,0,0,2024-10-21,Crystal Palace,Nott'ham Forest,L,Crystal Palace,Nottingham Forest,1,1,Nottingham Forest,Crystal Palace,W,Nottingham Forest,Crystal Palace
+236,1,1,2024-10-27,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham,0,0,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace
+237,0,0,2024-11-02,Crystal Palace,Wolves,D,Crystal Palace,Wolves,0,0,Wolverhampton Wanderers,Crystal Palace,D,Wolves,Crystal Palace
+238,0,0,2024-11-09,Crystal Palace,Fulham,L,Crystal Palace,Fulham,1,1,Fulham,Crystal Palace,W,Fulham,Crystal Palace
+239,0,0,2024-11-23,Crystal Palace,Aston Villa,D,Crystal Palace,Aston Villa,0,0,Aston Villa,Crystal Palace,D,Aston Villa,Crystal Palace
+240,0,0,2024-11-30,Crystal Palace,Newcastle Utd,D,Crystal Palace,Newcastle Utd,0,0,Newcastle United,Crystal Palace,D,Newcastle Utd,Crystal Palace
+241,1,1,2024-12-03,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich,0,0,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace
+242,0,0,2024-12-07,Crystal Palace,Manchester City,D,Crystal Palace,Manchester City,0,0,Manchester City,Crystal Palace,D,Manchester City,Crystal Palace
+243,1,1,2024-12-15,Crystal Palace,Brighton,W,Crystal Palace,Brighton,0,0,Brighton and Hove Albion,Crystal Palace,L,Brighton,Crystal Palace
+244,0,0,2024-12-21,Crystal Palace,Arsenal,L,Crystal Palace,Arsenal,1,1,Arsenal,Crystal Palace,W,Arsenal,Crystal Palace
+245,0,0,2024-12-26,Crystal Palace,Bournemouth,D,Crystal Palace,Bournemouth,0,0,Bournemouth,Crystal Palace,D,Bournemouth,Crystal Palace
+246,1,1,2024-12-29,Crystal Palace,Southampton,W,Crystal Palace,Southampton,0,0,Southampton,Crystal Palace,L,Southampton,Crystal Palace
+247,0,0,2025-01-04,Crystal Palace,Chelsea,D,Crystal Palace,Chelsea,0,0,Chelsea,Crystal Palace,D,Chelsea,Crystal Palace
+248,1,1,2025-01-15,Crystal Palace,Leicester City,W,Crystal Palace,Leicester City,0,0,Leicester City,Crystal Palace,L,Leicester City,Crystal Palace
+249,1,1,2025-01-18,Crystal Palace,West Ham,W,Crystal Palace,West Ham,0,0,West Ham United,Crystal Palace,L,West Ham,Crystal Palace
+250,0,0,2025-01-26,Crystal Palace,Brentford,L,Crystal Palace,Brentford,1,1,Brentford,Crystal Palace,W,Brentford,Crystal Palace
+251,1,1,2025-02-02,Crystal Palace,Manchester Utd,W,Crystal Palace,Manchester Utd,0,0,Manchester United,Crystal Palace,L,Manchester Utd,Crystal Palace
+252,0,0,2025-02-15,Crystal Palace,Everton,L,Crystal Palace,Everton,1,1,Everton,Crystal Palace,W,Everton,Crystal Palace
+253,1,1,2025-02-22,Crystal Palace,Fulham,W,Crystal Palace,Fulham,0,0,Fulham,Crystal Palace,L,Fulham,Crystal Palace
+254,1,1,2025-02-25,Crystal Palace,Aston Villa,W,Crystal Palace,Aston Villa,0,0,Aston Villa,Crystal Palace,L,Aston Villa,Crystal Palace
+255,1,1,2025-03-08,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich,0,0,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace
+256,0,0,2025-04-02,Crystal Palace,Southampton,D,Crystal Palace,Southampton,0,0,Southampton,Crystal Palace,D,Southampton,Crystal Palace
+257,1,1,2025-04-05,Crystal Palace,Brighton,W,Crystal Palace,Brighton,0,0,Brighton and Hove Albion,Crystal Palace,L,Brighton,Crystal Palace
+258,0,0,2025-04-12,Crystal Palace,Manchester City,L,Crystal Palace,Manchester City,1,1,Manchester City,Crystal Palace,W,Manchester City,Crystal Palace
+259,0,0,2025-04-16,Crystal Palace,Newcastle Utd,L,Crystal Palace,Newcastle Utd,1,1,Newcastle United,Crystal Palace,W,Newcastle Utd,Crystal Palace
+260,0,0,2025-04-19,Crystal Palace,Bournemouth,D,Crystal Palace,Bournemouth,0,0,Bournemouth,Crystal Palace,D,Bournemouth,Crystal Palace
+261,0,0,2025-04-23,Crystal Palace,Arsenal,D,Crystal Palace,Arsenal,0,0,Arsenal,Crystal Palace,D,Arsenal,Crystal Palace
+262,0,0,2025-05-05,Crystal Palace,Nott'ham Forest,D,Crystal Palace,Nottingham Forest,0,0,Nottingham Forest,Crystal Palace,D,Nottingham Forest,Crystal Palace
+263,1,1,2025-05-11,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham,0,0,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace
+264,1,1,2025-05-20,Crystal Palace,Wolves,W,Crystal Palace,Wolves,0,0,Wolverhampton Wanderers,Crystal Palace,L,Wolves,Crystal Palace
+265,0,0,2025-05-25,Crystal Palace,Liverpool,D,Crystal Palace,Liverpool,0,0,Liverpool,Crystal Palace,D,Liverpool,Crystal Palace
+266,0,0,2024-08-17,Everton,Brighton,L,Everton,Brighton,1,1,Brighton and Hove Albion,Everton,W,Brighton,Everton
+267,0,0,2024-08-24,Everton,Tottenham,L,Everton,Tottenham,1,1,Tottenham Hotspur,Everton,W,Tottenham,Everton
+268,0,0,2024-08-31,Everton,Bournemouth,L,Everton,Bournemouth,1,1,Bournemouth,Everton,W,Bournemouth,Everton
+269,0,0,2024-09-14,Everton,Aston Villa,L,Everton,Aston Villa,1,1,Aston Villa,Everton,W,Aston Villa,Everton
+270,0,0,2024-09-21,Everton,Leicester City,D,Everton,Leicester City,0,0,Leicester City,Everton,D,Leicester City,Everton
+271,1,1,2024-09-28,Everton,Crystal Palace,W,Everton,Crystal Palace,0,0,Crystal Palace,Everton,L,Crystal Palace,Everton
+272,0,0,2024-10-05,Everton,Newcastle Utd,D,Everton,Newcastle Utd,0,0,Newcastle United,Everton,D,Newcastle Utd,Everton
+273,1,1,2024-10-19,Everton,Ipswich Town,W,Everton,Ipswich,0,0,Ipswich Town,Everton,L,Ipswich,Everton
+274,0,0,2024-10-26,Everton,Fulham,D,Everton,Fulham,0,0,Fulham,Everton,D,Fulham,Everton
+275,0,0,2024-11-02,Everton,Southampton,L,Everton,Southampton,1,1,Southampton,Everton,W,Southampton,Everton
+276,0,0,2024-11-09,Everton,West Ham,D,Everton,West Ham,0,0,West Ham United,Everton,D,West Ham,Everton
+277,0,0,2024-11-23,Everton,Brentford,D,Everton,Brentford,0,0,Brentford,Everton,D,Brentford,Everton
+278,0,0,2024-12-01,Everton,Manchester Utd,L,Everton,Manchester Utd,1,1,Manchester United,Everton,W,Manchester Utd,Everton
+279,1,1,2024-12-04,Everton,Wolves,W,Everton,Wolves,0,0,Wolverhampton Wanderers,Everton,L,Wolves,Everton
+280,0,0,2024-12-14,Everton,Arsenal,D,Everton,Arsenal,0,0,Arsenal,Everton,D,Arsenal,Everton
+281,0,0,2024-12-22,Everton,Chelsea,D,Everton,Chelsea,0,0,Chelsea,Everton,D,Chelsea,Everton
+282,0,0,2024-12-26,Everton,Manchester City,D,Everton,Manchester City,0,0,Manchester City,Everton,D,Manchester City,Everton
+283,0,0,2024-12-29,Everton,Nott'ham Forest,L,Everton,Nottingham Forest,1,1,Nottingham Forest,Everton,W,Nottingham Forest,Everton
+284,0,0,2025-01-04,Everton,Bournemouth,L,Everton,Bournemouth,1,1,Bournemouth,Everton,W,Bournemouth,Everton
+285,0,0,2025-01-15,Everton,Aston Villa,L,Everton,Aston Villa,1,1,Aston Villa,Everton,W,Aston Villa,Everton
+286,1,1,2025-01-19,Everton,Tottenham,W,Everton,Tottenham,0,0,Tottenham Hotspur,Everton,L,Tottenham,Everton
+287,1,1,2025-01-25,Everton,Brighton,W,Everton,Brighton,0,0,Brighton and Hove Albion,Everton,L,Brighton,Everton
+288,1,1,2025-02-01,Everton,Leicester City,W,Everton,Leicester City,0,0,Leicester City,Everton,L,Leicester City,Everton
+289,0,0,2025-02-12,Everton,Liverpool,D,Everton,Liverpool,0,0,Liverpool,Everton,D,Liverpool,Everton
+290,1,1,2025-02-15,Everton,Crystal Palace,W,Everton,Crystal Palace,0,0,Crystal Palace,Everton,L,Crystal Palace,Everton
+291,0,0,2025-02-22,Everton,Manchester Utd,D,Everton,Manchester Utd,0,0,Manchester United,Everton,D,Manchester Utd,Everton
+292,0,0,2025-02-26,Everton,Brentford,D,Everton,Brentford,0,0,Brentford,Everton,D,Brentford,Everton
+293,0,0,2025-03-08,Everton,Wolves,D,Everton,Wolves,0,0,Wolverhampton Wanderers,Everton,D,Wolves,Everton
+294,0,0,2025-03-15,Everton,West Ham,D,Everton,West Ham,0,0,West Ham United,Everton,D,West Ham,Everton
+295,0,0,2025-04-02,Everton,Liverpool,L,Everton,Liverpool,1,1,Liverpool,Everton,W,Liverpool,Everton
+296,0,0,2025-04-05,Everton,Arsenal,D,Everton,Arsenal,0,0,Arsenal,Everton,D,Arsenal,Everton
+297,1,1,2025-04-12,Everton,Nott'ham Forest,W,Everton,Nottingham Forest,0,0,Nottingham Forest,Everton,L,Nottingham Forest,Everton
+298,0,0,2025-04-19,Everton,Manchester City,L,Everton,Manchester City,1,1,Manchester City,Everton,W,Manchester City,Everton
+299,0,0,2025-04-26,Everton,Chelsea,L,Everton,Chelsea,1,1,Chelsea,Everton,W,Chelsea,Everton
+300,0,0,2025-05-03,Everton,Ipswich Town,D,Everton,Ipswich,0,0,Ipswich Town,Everton,D,Ipswich,Everton
+301,1,1,2025-05-10,Everton,Fulham,W,Everton,Fulham,0,0,Fulham,Everton,L,Fulham,Everton
+302,1,1,2025-05-18,Everton,Southampton,W,Everton,Southampton,0,0,Southampton,Everton,L,Southampton,Everton
+303,1,1,2025-05-25,Everton,Newcastle Utd,W,Everton,Newcastle Utd,0,0,Newcastle United,Everton,L,Newcastle Utd,Everton
+304,0,0,2024-08-16,Fulham,Manchester Utd,L,Fulham,Manchester Utd,1,1,Manchester United,Fulham,W,Manchester Utd,Fulham
+305,1,1,2024-08-24,Fulham,Leicester City,W,Fulham,Leicester City,0,0,Leicester City,Fulham,L,Leicester City,Fulham
+306,0,0,2024-08-31,Fulham,Ipswich Town,D,Fulham,Ipswich,0,0,Ipswich Town,Fulham,D,Ipswich,Fulham
+307,0,0,2024-09-14,Fulham,West Ham,D,Fulham,West Ham,0,0,West Ham United,Fulham,D,West Ham,Fulham
+308,1,1,2024-09-21,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd,0,0,Newcastle United,Fulham,L,Newcastle Utd,Fulham
+309,1,1,2024-09-28,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest,0,0,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham
+310,0,0,2024-10-05,Fulham,Manchester City,L,Fulham,Manchester City,1,1,Manchester City,Fulham,W,Manchester City,Fulham
+311,0,0,2024-10-19,Fulham,Aston Villa,L,Fulham,Aston Villa,1,1,Aston Villa,Fulham,W,Aston Villa,Fulham
+312,0,0,2024-10-26,Fulham,Everton,D,Fulham,Everton,0,0,Everton,Fulham,D,Everton,Fulham
+313,1,1,2024-11-04,Fulham,Brentford,W,Fulham,Brentford,0,0,Brentford,Fulham,L,Brentford,Fulham
+314,1,1,2024-11-09,Fulham,Crystal Palace,W,Fulham,Crystal Palace,0,0,Crystal Palace,Fulham,L,Crystal Palace,Fulham
+315,0,0,2024-11-23,Fulham,Wolves,L,Fulham,Wolves,1,1,Wolverhampton Wanderers,Fulham,W,Wolves,Fulham
+316,0,0,2024-12-01,Fulham,Tottenham,D,Fulham,Tottenham,0,0,Tottenham Hotspur,Fulham,D,Tottenham,Fulham
+317,1,1,2024-12-05,Fulham,Brighton,W,Fulham,Brighton,0,0,Brighton and Hove Albion,Fulham,L,Brighton,Fulham
+318,0,0,2024-12-08,Fulham,Arsenal,D,Fulham,Arsenal,0,0,Arsenal,Fulham,D,Arsenal,Fulham
+319,0,0,2024-12-14,Fulham,Liverpool,D,Fulham,Liverpool,0,0,Liverpool,Fulham,D,Liverpool,Fulham
+320,0,0,2024-12-22,Fulham,Southampton,D,Fulham,Southampton,0,0,Southampton,Fulham,D,Southampton,Fulham
+321,1,1,2024-12-26,Fulham,Chelsea,W,Fulham,Chelsea,0,0,Chelsea,Fulham,L,Chelsea,Fulham
+322,0,0,2024-12-29,Fulham,Bournemouth,D,Fulham,Bournemouth,0,0,Bournemouth,Fulham,D,Bournemouth,Fulham
+323,0,0,2025-01-05,Fulham,Ipswich Town,D,Fulham,Ipswich,0,0,Ipswich Town,Fulham,D,Ipswich,Fulham
+324,0,0,2025-01-14,Fulham,West Ham,L,Fulham,West Ham,1,1,West Ham United,Fulham,W,West Ham,Fulham
+325,1,1,2025-01-18,Fulham,Leicester City,W,Fulham,Leicester City,0,0,Leicester City,Fulham,L,Leicester City,Fulham
+326,0,0,2025-01-26,Fulham,Manchester Utd,L,Fulham,Manchester Utd,1,1,Manchester United,Fulham,W,Manchester Utd,Fulham
+327,1,1,2025-02-01,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd,0,0,Newcastle United,Fulham,L,Newcastle Utd,Fulham
+328,1,1,2025-02-15,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest,0,0,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham
+329,0,0,2025-02-22,Fulham,Crystal Palace,L,Fulham,Crystal Palace,1,1,Crystal Palace,Fulham,W,Crystal Palace,Fulham
+330,1,1,2025-02-25,Fulham,Wolves,W,Fulham,Wolves,0,0,Wolverhampton Wanderers,Fulham,L,Wolves,Fulham
+331,0,0,2025-03-08,Fulham,Brighton,L,Fulham,Brighton,1,1,Brighton and Hove Albion,Fulham,W,Brighton,Fulham
+332,1,1,2025-03-16,Fulham,Tottenham,W,Fulham,Tottenham,0,0,Tottenham Hotspur,Fulham,L,Tottenham,Fulham
+333,0,0,2025-04-01,Fulham,Arsenal,L,Fulham,Arsenal,1,1,Arsenal,Fulham,W,Arsenal,Fulham
+334,1,1,2025-04-06,Fulham,Liverpool,W,Fulham,Liverpool,0,0,Liverpool,Fulham,L,Liverpool,Fulham
+335,0,0,2025-04-14,Fulham,Bournemouth,L,Fulham,Bournemouth,1,1,Bournemouth,Fulham,W,Bournemouth,Fulham
+336,0,0,2025-04-20,Fulham,Chelsea,L,Fulham,Chelsea,1,1,Chelsea,Fulham,W,Chelsea,Fulham
+337,1,1,2025-04-26,Fulham,Southampton,W,Fulham,Southampton,0,0,Southampton,Fulham,L,Southampton,Fulham
+338,0,0,2025-05-03,Fulham,Aston Villa,L,Fulham,Aston Villa,1,1,Aston Villa,Fulham,W,Aston Villa,Fulham
+339,0,0,2025-05-10,Fulham,Everton,L,Fulham,Everton,1,1,Everton,Fulham,W,Everton,Fulham
+340,1,1,2025-05-18,Fulham,Brentford,W,Fulham,Brentford,0,0,Brentford,Fulham,L,Brentford,Fulham
+341,0,0,2025-05-25,Fulham,Manchester City,L,Fulham,Manchester City,1,1,Manchester City,Fulham,W,Manchester City,Fulham
+342,0,0,2024-08-17,Ipswich Town,Liverpool,L,Ipswich,Liverpool,1,1,Liverpool,Ipswich Town,W,Liverpool,Ipswich
+343,0,0,2024-08-24,Ipswich Town,Manchester City,L,Ipswich,Manchester City,1,1,Manchester City,Ipswich Town,W,Manchester City,Ipswich
+344,0,0,2024-08-31,Ipswich Town,Fulham,D,Ipswich,Fulham,0,0,Fulham,Ipswich Town,D,Fulham,Ipswich
+345,0,0,2024-09-14,Ipswich Town,Brighton,D,Ipswich,Brighton,0,0,Brighton and Hove Albion,Ipswich Town,D,Brighton,Ipswich
+346,0,0,2024-09-21,Ipswich Town,Southampton,D,Ipswich,Southampton,0,0,Southampton,Ipswich Town,D,Southampton,Ipswich
+347,0,0,2024-09-29,Ipswich Town,Aston Villa,D,Ipswich,Aston Villa,0,0,Aston Villa,Ipswich Town,D,Aston Villa,Ipswich
+348,0,0,2024-10-05,Ipswich Town,West Ham,L,Ipswich,West Ham,1,1,West Ham United,Ipswich Town,W,West Ham,Ipswich
+349,0,0,2024-10-19,Ipswich Town,Everton,L,Ipswich,Everton,1,1,Everton,Ipswich Town,W,Everton,Ipswich
+350,0,0,2024-10-26,Ipswich Town,Brentford,L,Ipswich,Brentford,1,1,Brentford,Ipswich Town,W,Brentford,Ipswich
+351,0,0,2024-11-02,Ipswich Town,Leicester City,D,Ipswich,Leicester City,0,0,Leicester City,Ipswich Town,D,Leicester City,Ipswich
+352,1,1,2024-11-10,Ipswich Town,Tottenham,W,Ipswich,Tottenham,0,0,Tottenham Hotspur,Ipswich Town,L,Tottenham,Ipswich
+353,0,0,2024-11-24,Ipswich Town,Manchester Utd,D,Ipswich,Manchester Utd,0,0,Manchester United,Ipswich Town,D,Manchester Utd,Ipswich
+354,0,0,2024-11-30,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest,1,1,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich
+355,0,0,2024-12-03,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace,1,1,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich
+356,0,0,2024-12-08,Ipswich Town,Bournemouth,L,Ipswich,Bournemouth,1,1,Bournemouth,Ipswich Town,W,Bournemouth,Ipswich
+357,1,1,2024-12-14,Ipswich Town,Wolves,W,Ipswich,Wolves,0,0,Wolverhampton Wanderers,Ipswich Town,L,Wolves,Ipswich
+358,0,0,2024-12-21,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd,1,1,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich
+359,0,0,2024-12-27,Ipswich Town,Arsenal,L,Ipswich,Arsenal,1,1,Arsenal,Ipswich Town,W,Arsenal,Ipswich
+360,1,1,2024-12-30,Ipswich Town,Chelsea,W,Ipswich,Chelsea,0,0,Chelsea,Ipswich Town,L,Chelsea,Ipswich
+361,0,0,2025-01-05,Ipswich Town,Fulham,D,Ipswich,Fulham,0,0,Fulham,Ipswich Town,D,Fulham,Ipswich
+362,0,0,2025-01-16,Ipswich Town,Brighton,L,Ipswich,Brighton,1,1,Brighton and Hove Albion,Ipswich Town,W,Brighton,Ipswich
+363,0,0,2025-01-19,Ipswich Town,Manchester City,L,Ipswich,Manchester City,1,1,Manchester City,Ipswich Town,W,Manchester City,Ipswich
+364,0,0,2025-01-25,Ipswich Town,Liverpool,L,Ipswich,Liverpool,1,1,Liverpool,Ipswich Town,W,Liverpool,Ipswich
+365,0,0,2025-02-01,Ipswich Town,Southampton,L,Ipswich,Southampton,1,1,Southampton,Ipswich Town,W,Southampton,Ipswich
+366,0,0,2025-02-15,Ipswich Town,Aston Villa,D,Ipswich,Aston Villa,0,0,Aston Villa,Ipswich Town,D,Aston Villa,Ipswich
+367,0,0,2025-02-22,Ipswich Town,Tottenham,L,Ipswich,Tottenham,1,1,Tottenham Hotspur,Ipswich Town,W,Tottenham,Ipswich
+368,0,0,2025-02-26,Ipswich Town,Manchester Utd,L,Ipswich,Manchester Utd,1,1,Manchester United,Ipswich Town,W,Manchester Utd,Ipswich
+369,0,0,2025-03-08,Ipswich Town,Crystal Palace,L,Ipswich,Crystal Palace,1,1,Crystal Palace,Ipswich Town,W,Crystal Palace,Ipswich
+370,0,0,2025-03-15,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest,1,1,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich
+371,1,1,2025-04-02,Ipswich Town,Bournemouth,W,Ipswich,Bournemouth,0,0,Bournemouth,Ipswich Town,L,Bournemouth,Ipswich
+372,0,0,2025-04-05,Ipswich Town,Wolves,L,Ipswich,Wolves,1,1,Wolverhampton Wanderers,Ipswich Town,W,Wolves,Ipswich
+373,0,0,2025-04-13,Ipswich Town,Chelsea,D,Ipswich,Chelsea,0,0,Chelsea,Ipswich Town,D,Chelsea,Ipswich
+374,0,0,2025-04-20,Ipswich Town,Arsenal,L,Ipswich,Arsenal,1,1,Arsenal,Ipswich Town,W,Arsenal,Ipswich
+375,0,0,2025-04-26,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd,1,1,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich
+376,0,0,2025-05-03,Ipswich Town,Everton,D,Ipswich,Everton,0,0,Everton,Ipswich Town,D,Everton,Ipswich
+377,0,0,2025-05-10,Ipswich Town,Brentford,L,Ipswich,Brentford,1,1,Brentford,Ipswich Town,W,Brentford,Ipswich
+378,0,0,2025-05-18,Ipswich Town,Leicester City,L,Ipswich,Leicester City,1,1,Leicester City,Ipswich Town,W,Leicester City,Ipswich
+379,0,0,2025-05-25,Ipswich Town,West Ham,L,Ipswich,West Ham,1,1,West Ham United,Ipswich Town,W,West Ham,Ipswich
+380,0,0,2024-08-19,Leicester City,Tottenham,D,Leicester City,Tottenham,0,0,Tottenham Hotspur,Leicester City,D,Tottenham,Leicester City
+381,0,0,2024-08-24,Leicester City,Fulham,L,Leicester City,Fulham,1,1,Fulham,Leicester City,W,Fulham,Leicester City
+382,0,0,2024-08-31,Leicester City,Aston Villa,L,Leicester City,Aston Villa,1,1,Aston Villa,Leicester City,W,Aston Villa,Leicester City
+383,0,0,2024-09-14,Leicester City,Crystal Palace,D,Leicester City,Crystal Palace,0,0,Crystal Palace,Leicester City,D,Crystal Palace,Leicester City
+384,0,0,2024-09-21,Leicester City,Everton,D,Leicester City,Everton,0,0,Everton,Leicester City,D,Everton,Leicester City
+385,0,0,2024-09-28,Leicester City,Arsenal,L,Leicester City,Arsenal,1,1,Arsenal,Leicester City,W,Arsenal,Leicester City
+386,1,1,2024-10-05,Leicester City,Bournemouth,W,Leicester City,Bournemouth,0,0,Bournemouth,Leicester City,L,Bournemouth,Leicester City
+387,1,1,2024-10-19,Leicester City,Southampton,W,Leicester City,Southampton,0,0,Southampton,Leicester City,L,Southampton,Leicester City
+388,0,0,2024-10-25,Leicester City,Nott'ham Forest,L,Leicester City,Nottingham Forest,1,1,Nottingham Forest,Leicester City,W,Nottingham Forest,Leicester City
+389,0,0,2024-11-02,Leicester City,Ipswich Town,D,Leicester City,Ipswich,0,0,Ipswich Town,Leicester City,D,Ipswich,Leicester City
+390,0,0,2024-11-10,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd,1,1,Manchester United,Leicester City,W,Manchester Utd,Leicester City
+391,0,0,2024-11-23,Leicester City,Chelsea,L,Leicester City,Chelsea,1,1,Chelsea,Leicester City,W,Chelsea,Leicester City
+392,0,0,2024-11-30,Leicester City,Brentford,L,Leicester City,Brentford,1,1,Brentford,Leicester City,W,Brentford,Leicester City
+393,1,1,2024-12-03,Leicester City,West Ham,W,Leicester City,West Ham,0,0,West Ham United,Leicester City,L,West Ham,Leicester City
+394,0,0,2024-12-08,Leicester City,Brighton,D,Leicester City,Brighton,0,0,Brighton and Hove Albion,Leicester City,D,Brighton,Leicester City
+395,0,0,2024-12-14,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd,1,1,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City
+396,0,0,2024-12-22,Leicester City,Wolves,L,Leicester City,Wolves,1,1,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City
+397,0,0,2024-12-26,Leicester City,Liverpool,L,Leicester City,Liverpool,1,1,Liverpool,Leicester City,W,Liverpool,Leicester City
+398,0,0,2024-12-29,Leicester City,Manchester City,L,Leicester City,Manchester City,1,1,Manchester City,Leicester City,W,Manchester City,Leicester City
+399,0,0,2025-01-04,Leicester City,Aston Villa,L,Leicester City,Aston Villa,1,1,Aston Villa,Leicester City,W,Aston Villa,Leicester City
+400,0,0,2025-01-15,Leicester City,Crystal Palace,L,Leicester City,Crystal Palace,1,1,Crystal Palace,Leicester City,W,Crystal Palace,Leicester City
+401,0,0,2025-01-18,Leicester City,Fulham,L,Leicester City,Fulham,1,1,Fulham,Leicester City,W,Fulham,Leicester City
+402,1,1,2025-01-26,Leicester City,Tottenham,W,Leicester City,Tottenham,0,0,Tottenham Hotspur,Leicester City,L,Tottenham,Leicester City
+403,0,0,2025-02-01,Leicester City,Everton,L,Leicester City,Everton,1,1,Everton,Leicester City,W,Everton,Leicester City
+404,0,0,2025-02-15,Leicester City,Arsenal,L,Leicester City,Arsenal,1,1,Arsenal,Leicester City,W,Arsenal,Leicester City
+405,0,0,2025-02-21,Leicester City,Brentford,L,Leicester City,Brentford,1,1,Brentford,Leicester City,W,Brentford,Leicester City
+406,0,0,2025-02-27,Leicester City,West Ham,L,Leicester City,West Ham,1,1,West Ham United,Leicester City,W,West Ham,Leicester City
+407,0,0,2025-03-09,Leicester City,Chelsea,L,Leicester City,Chelsea,1,1,Chelsea,Leicester City,W,Chelsea,Leicester City
+408,0,0,2025-03-16,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd,1,1,Manchester United,Leicester City,W,Manchester Utd,Leicester City
+409,0,0,2025-04-02,Leicester City,Manchester City,L,Leicester City,Manchester City,1,1,Manchester City,Leicester City,W,Manchester City,Leicester City
+410,0,0,2025-04-07,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd,1,1,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City
+411,0,0,2025-04-12,Leicester City,Brighton,D,Leicester City,Brighton,0,0,Brighton and Hove Albion,Leicester City,D,Brighton,Leicester City
+412,0,0,2025-04-20,Leicester City,Liverpool,L,Leicester City,Liverpool,1,1,Liverpool,Leicester City,W,Liverpool,Leicester City
+413,0,0,2025-04-26,Leicester City,Wolves,L,Leicester City,Wolves,1,1,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City
+414,1,1,2025-05-03,Leicester City,Southampton,W,Leicester City,Southampton,0,0,Southampton,Leicester City,L,Southampton,Leicester City
+415,0,0,2025-05-11,Leicester City,Nott'ham Forest,D,Leicester City,Nottingham Forest,0,0,Nottingham Forest,Leicester City,D,Nottingham Forest,Leicester City
+416,1,1,2025-05-18,Leicester City,Ipswich Town,W,Leicester City,Ipswich,0,0,Ipswich Town,Leicester City,L,Ipswich,Leicester City
+417,0,0,2025-05-25,Leicester City,Bournemouth,L,Leicester City,Bournemouth,1,1,Bournemouth,Leicester City,W,Bournemouth,Leicester City
+418,1,1,2024-08-17,Liverpool,Ipswich Town,W,Liverpool,Ipswich,0,0,Ipswich Town,Liverpool,L,Ipswich,Liverpool
+419,1,1,2024-08-25,Liverpool,Brentford,W,Liverpool,Brentford,0,0,Brentford,Liverpool,L,Brentford,Liverpool
+420,1,1,2024-09-01,Liverpool,Manchester Utd,W,Liverpool,Manchester Utd,0,0,Manchester United,Liverpool,L,Manchester Utd,Liverpool
+421,0,0,2024-09-14,Liverpool,Nott'ham Forest,L,Liverpool,Nottingham Forest,1,1,Nottingham Forest,Liverpool,W,Nottingham Forest,Liverpool
+422,1,1,2024-09-21,Liverpool,Bournemouth,W,Liverpool,Bournemouth,0,0,Bournemouth,Liverpool,L,Bournemouth,Liverpool
+423,1,1,2024-09-28,Liverpool,Wolves,W,Liverpool,Wolves,0,0,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool
+424,1,1,2024-10-05,Liverpool,Crystal Palace,W,Liverpool,Crystal Palace,0,0,Crystal Palace,Liverpool,L,Crystal Palace,Liverpool
+425,1,1,2024-10-20,Liverpool,Chelsea,W,Liverpool,Chelsea,0,0,Chelsea,Liverpool,L,Chelsea,Liverpool
+426,0,0,2024-10-27,Liverpool,Arsenal,D,Liverpool,Arsenal,0,0,Arsenal,Liverpool,D,Arsenal,Liverpool
+427,1,1,2024-11-02,Liverpool,Brighton,W,Liverpool,Brighton,0,0,Brighton and Hove Albion,Liverpool,L,Brighton,Liverpool
+428,1,1,2024-11-09,Liverpool,Aston Villa,W,Liverpool,Aston Villa,0,0,Aston Villa,Liverpool,L,Aston Villa,Liverpool
+429,1,1,2024-11-24,Liverpool,Southampton,W,Liverpool,Southampton,0,0,Southampton,Liverpool,L,Southampton,Liverpool
+430,1,1,2024-12-01,Liverpool,Manchester City,W,Liverpool,Manchester City,0,0,Manchester City,Liverpool,L,Manchester City,Liverpool
+431,0,0,2024-12-04,Liverpool,Newcastle Utd,D,Liverpool,Newcastle Utd,0,0,Newcastle United,Liverpool,D,Newcastle Utd,Liverpool
+432,0,0,2024-12-14,Liverpool,Fulham,D,Liverpool,Fulham,0,0,Fulham,Liverpool,D,Fulham,Liverpool
+433,1,1,2024-12-22,Liverpool,Tottenham,W,Liverpool,Tottenham,0,0,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool
+434,1,1,2024-12-26,Liverpool,Leicester City,W,Liverpool,Leicester City,0,0,Leicester City,Liverpool,L,Leicester City,Liverpool
+435,1,1,2024-12-29,Liverpool,West Ham,W,Liverpool,West Ham,0,0,West Ham United,Liverpool,L,West Ham,Liverpool
+436,0,0,2025-01-05,Liverpool,Manchester Utd,D,Liverpool,Manchester Utd,0,0,Manchester United,Liverpool,D,Manchester Utd,Liverpool
+437,0,0,2025-01-14,Liverpool,Nott'ham Forest,D,Liverpool,Nottingham Forest,0,0,Nottingham Forest,Liverpool,D,Nottingham Forest,Liverpool
+438,1,1,2025-01-18,Liverpool,Brentford,W,Liverpool,Brentford,0,0,Brentford,Liverpool,L,Brentford,Liverpool
+439,1,1,2025-01-25,Liverpool,Ipswich Town,W,Liverpool,Ipswich,0,0,Ipswich Town,Liverpool,L,Ipswich,Liverpool
+440,1,1,2025-02-01,Liverpool,Bournemouth,W,Liverpool,Bournemouth,0,0,Bournemouth,Liverpool,L,Bournemouth,Liverpool
+441,0,0,2025-02-12,Liverpool,Everton,D,Liverpool,Everton,0,0,Everton,Liverpool,D,Everton,Liverpool
+442,1,1,2025-02-16,Liverpool,Wolves,W,Liverpool,Wolves,0,0,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool
+443,0,0,2025-02-19,Liverpool,Aston Villa,D,Liverpool,Aston Villa,0,0,Aston Villa,Liverpool,D,Aston Villa,Liverpool
+444,1,1,2025-02-23,Liverpool,Manchester City,W,Liverpool,Manchester City,0,0,Manchester City,Liverpool,L,Manchester City,Liverpool
+445,1,1,2025-02-26,Liverpool,Newcastle Utd,W,Liverpool,Newcastle Utd,0,0,Newcastle United,Liverpool,L,Newcastle Utd,Liverpool
+446,1,1,2025-03-08,Liverpool,Southampton,W,Liverpool,Southampton,0,0,Southampton,Liverpool,L,Southampton,Liverpool
+447,1,1,2025-04-02,Liverpool,Everton,W,Liverpool,Everton,0,0,Everton,Liverpool,L,Everton,Liverpool
+448,0,0,2025-04-06,Liverpool,Fulham,L,Liverpool,Fulham,1,1,Fulham,Liverpool,W,Fulham,Liverpool
+449,1,1,2025-04-13,Liverpool,West Ham,W,Liverpool,West Ham,0,0,West Ham United,Liverpool,L,West Ham,Liverpool
+450,1,1,2025-04-20,Liverpool,Leicester City,W,Liverpool,Leicester City,0,0,Leicester City,Liverpool,L,Leicester City,Liverpool
+451,1,1,2025-04-27,Liverpool,Tottenham,W,Liverpool,Tottenham,0,0,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool
+452,0,0,2025-05-04,Liverpool,Chelsea,L,Liverpool,Chelsea,1,1,Chelsea,Liverpool,W,Chelsea,Liverpool
+453,0,0,2025-05-11,Liverpool,Arsenal,D,Liverpool,Arsenal,0,0,Arsenal,Liverpool,D,Arsenal,Liverpool
+454,0,0,2025-05-19,Liverpool,Brighton,L,Liverpool,Brighton,1,1,Brighton and Hove Albion,Liverpool,W,Brighton,Liverpool
+455,0,0,2025-05-25,Liverpool,Crystal Palace,D,Liverpool,Crystal Palace,0,0,Crystal Palace,Liverpool,D,Crystal Palace,Liverpool
+456,1,1,2024-08-18,Manchester City,Chelsea,W,Manchester City,Chelsea,0,0,Chelsea,Manchester City,L,Chelsea,Manchester City
+457,1,1,2024-08-24,Manchester City,Ipswich Town,W,Manchester City,Ipswich,0,0,Ipswich Town,Manchester City,L,Ipswich,Manchester City
+458,1,1,2024-08-31,Manchester City,West Ham,W,Manchester City,West Ham,0,0,West Ham United,Manchester City,L,West Ham,Manchester City
+459,1,1,2024-09-14,Manchester City,Brentford,W,Manchester City,Brentford,0,0,Brentford,Manchester City,L,Brentford,Manchester City
+460,0,0,2024-09-22,Manchester City,Arsenal,D,Manchester City,Arsenal,0,0,Arsenal,Manchester City,D,Arsenal,Manchester City
+461,0,0,2024-09-28,Manchester City,Newcastle Utd,D,Manchester City,Newcastle Utd,0,0,Newcastle United,Manchester City,D,Newcastle Utd,Manchester City
+462,1,1,2024-10-05,Manchester City,Fulham,W,Manchester City,Fulham,0,0,Fulham,Manchester City,L,Fulham,Manchester City
+463,1,1,2024-10-20,Manchester City,Wolves,W,Manchester City,Wolves,0,0,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City
+464,1,1,2024-10-26,Manchester City,Southampton,W,Manchester City,Southampton,0,0,Southampton,Manchester City,L,Southampton,Manchester City
+465,0,0,2024-11-02,Manchester City,Bournemouth,L,Manchester City,Bournemouth,1,1,Bournemouth,Manchester City,W,Bournemouth,Manchester City
+466,0,0,2024-11-09,Manchester City,Brighton,L,Manchester City,Brighton,1,1,Brighton and Hove Albion,Manchester City,W,Brighton,Manchester City
+467,0,0,2024-11-23,Manchester City,Tottenham,L,Manchester City,Tottenham,1,1,Tottenham Hotspur,Manchester City,W,Tottenham,Manchester City
+468,0,0,2024-12-01,Manchester City,Liverpool,L,Manchester City,Liverpool,1,1,Liverpool,Manchester City,W,Liverpool,Manchester City
+469,1,1,2024-12-04,Manchester City,Nott'ham Forest,W,Manchester City,Nottingham Forest,0,0,Nottingham Forest,Manchester City,L,Nottingham Forest,Manchester City
+470,0,0,2024-12-07,Manchester City,Crystal Palace,D,Manchester City,Crystal Palace,0,0,Crystal Palace,Manchester City,D,Crystal Palace,Manchester City
+471,0,0,2024-12-15,Manchester City,Manchester Utd,L,Manchester City,Manchester Utd,1,1,Manchester United,Manchester City,W,Manchester Utd,Manchester City
+472,0,0,2024-12-21,Manchester City,Aston Villa,L,Manchester City,Aston Villa,1,1,Aston Villa,Manchester City,W,Aston Villa,Manchester City
+473,0,0,2024-12-26,Manchester City,Everton,D,Manchester City,Everton,0,0,Everton,Manchester City,D,Everton,Manchester City
+474,1,1,2024-12-29,Manchester City,Leicester City,W,Manchester City,Leicester City,0,0,Leicester City,Manchester City,L,Leicester City,Manchester City
+475,1,1,2025-01-04,Manchester City,West Ham,W,Manchester City,West Ham,0,0,West Ham United,Manchester City,L,West Ham,Manchester City
+476,0,0,2025-01-14,Manchester City,Brentford,D,Manchester City,Brentford,0,0,Brentford,Manchester City,D,Brentford,Manchester City
+477,1,1,2025-01-19,Manchester City,Ipswich Town,W,Manchester City,Ipswich,0,0,Ipswich Town,Manchester City,L,Ipswich,Manchester City
+478,1,1,2025-01-25,Manchester City,Chelsea,W,Manchester City,Chelsea,0,0,Chelsea,Manchester City,L,Chelsea,Manchester City
+479,0,0,2025-02-02,Manchester City,Arsenal,L,Manchester City,Arsenal,1,1,Arsenal,Manchester City,W,Arsenal,Manchester City
+480,1,1,2025-02-15,Manchester City,Newcastle Utd,W,Manchester City,Newcastle Utd,0,0,Newcastle United,Manchester City,L,Newcastle Utd,Manchester City
+481,0,0,2025-02-23,Manchester City,Liverpool,L,Manchester City,Liverpool,1,1,Liverpool,Manchester City,W,Liverpool,Manchester City
+482,1,1,2025-02-26,Manchester City,Tottenham,W,Manchester City,Tottenham,0,0,Tottenham Hotspur,Manchester City,L,Tottenham,Manchester City
+483,0,0,2025-03-08,Manchester City,Nott'ham Forest,L,Manchester City,Nottingham Forest,1,1,Nottingham Forest,Manchester City,W,Nottingham Forest,Manchester City
+484,0,0,2025-03-15,Manchester City,Brighton,D,Manchester City,Brighton,0,0,Brighton and Hove Albion,Manchester City,D,Brighton,Manchester City
+485,1,1,2025-04-02,Manchester City,Leicester City,W,Manchester City,Leicester City,0,0,Leicester City,Manchester City,L,Leicester City,Manchester City
+486,0,0,2025-04-06,Manchester City,Manchester Utd,D,Manchester City,Manchester Utd,0,0,Manchester United,Manchester City,D,Manchester Utd,Manchester City
+487,1,1,2025-04-12,Manchester City,Crystal Palace,W,Manchester City,Crystal Palace,0,0,Crystal Palace,Manchester City,L,Crystal Palace,Manchester City
+488,1,1,2025-04-19,Manchester City,Everton,W,Manchester City,Everton,0,0,Everton,Manchester City,L,Everton,Manchester City
+489,1,1,2025-04-22,Manchester City,Aston Villa,W,Manchester City,Aston Villa,0,0,Aston Villa,Manchester City,L,Aston Villa,Manchester City
+490,1,1,2025-05-02,Manchester City,Wolves,W,Manchester City,Wolves,0,0,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City
+491,0,0,2025-05-10,Manchester City,Southampton,D,Manchester City,Southampton,0,0,Southampton,Manchester City,D,Southampton,Manchester City
+492,1,1,2025-05-20,Manchester City,Bournemouth,W,Manchester City,Bournemouth,0,0,Bournemouth,Manchester City,L,Bournemouth,Manchester City
+493,1,1,2025-05-25,Manchester City,Fulham,W,Manchester City,Fulham,0,0,Fulham,Manchester City,L,Fulham,Manchester City
+494,1,1,2024-08-16,Manchester United,Fulham,W,Manchester Utd,Fulham,0,0,Fulham,Manchester Utd,L,Fulham,Manchester Utd
+495,0,0,2024-08-24,Manchester United,Brighton,L,Manchester Utd,Brighton,1,1,Brighton and Hove Albion,Manchester Utd,W,Brighton,Manchester Utd
+496,0,0,2024-09-01,Manchester United,Liverpool,L,Manchester Utd,Liverpool,1,1,Liverpool,Manchester Utd,W,Liverpool,Manchester Utd
+497,1,1,2024-09-14,Manchester United,Southampton,W,Manchester Utd,Southampton,0,0,Southampton,Manchester Utd,L,Southampton,Manchester Utd
+498,0,0,2024-09-21,Manchester United,Crystal Palace,D,Manchester Utd,Crystal Palace,0,0,Crystal Palace,Manchester Utd,D,Crystal Palace,Manchester Utd
+499,0,0,2024-09-29,Manchester United,Tottenham,L,Manchester Utd,Tottenham,1,1,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd
+500,0,0,2024-10-06,Manchester United,Aston Villa,D,Manchester Utd,Aston Villa,0,0,Aston Villa,Manchester Utd,D,Aston Villa,Manchester Utd
+501,1,1,2024-10-19,Manchester United,Brentford,W,Manchester Utd,Brentford,0,0,Brentford,Manchester Utd,L,Brentford,Manchester Utd
+502,0,0,2024-10-27,Manchester United,West Ham,L,Manchester Utd,West Ham,1,1,West Ham United,Manchester Utd,W,West Ham,Manchester Utd
+503,0,0,2024-11-03,Manchester United,Chelsea,D,Manchester Utd,Chelsea,0,0,Chelsea,Manchester Utd,D,Chelsea,Manchester Utd
+504,1,1,2024-11-10,Manchester United,Leicester City,W,Manchester Utd,Leicester City,0,0,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd
+505,0,0,2024-11-24,Manchester United,Ipswich Town,D,Manchester Utd,Ipswich,0,0,Ipswich Town,Manchester Utd,D,Ipswich,Manchester Utd
+506,1,1,2024-12-01,Manchester United,Everton,W,Manchester Utd,Everton,0,0,Everton,Manchester Utd,L,Everton,Manchester Utd
+507,0,0,2024-12-04,Manchester United,Arsenal,L,Manchester Utd,Arsenal,1,1,Arsenal,Manchester Utd,W,Arsenal,Manchester Utd
+508,0,0,2024-12-07,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest,1,1,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd
+509,1,1,2024-12-15,Manchester United,Manchester City,W,Manchester Utd,Manchester City,0,0,Manchester City,Manchester Utd,L,Manchester City,Manchester Utd
+510,0,0,2024-12-22,Manchester United,Bournemouth,L,Manchester Utd,Bournemouth,1,1,Bournemouth,Manchester Utd,W,Bournemouth,Manchester Utd
+511,0,0,2024-12-26,Manchester United,Wolves,L,Manchester Utd,Wolves,1,1,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd
+512,0,0,2024-12-30,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd,1,1,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd
+513,0,0,2025-01-05,Manchester United,Liverpool,D,Manchester Utd,Liverpool,0,0,Liverpool,Manchester Utd,D,Liverpool,Manchester Utd
+514,1,1,2025-01-16,Manchester United,Southampton,W,Manchester Utd,Southampton,0,0,Southampton,Manchester Utd,L,Southampton,Manchester Utd
+515,0,0,2025-01-19,Manchester United,Brighton,L,Manchester Utd,Brighton,1,1,Brighton and Hove Albion,Manchester Utd,W,Brighton,Manchester Utd
+516,1,1,2025-01-26,Manchester United,Fulham,W,Manchester Utd,Fulham,0,0,Fulham,Manchester Utd,L,Fulham,Manchester Utd
+517,0,0,2025-02-02,Manchester United,Crystal Palace,L,Manchester Utd,Crystal Palace,1,1,Crystal Palace,Manchester Utd,W,Crystal Palace,Manchester Utd
+518,0,0,2025-02-16,Manchester United,Tottenham,L,Manchester Utd,Tottenham,1,1,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd
+519,0,0,2025-02-22,Manchester United,Everton,D,Manchester Utd,Everton,0,0,Everton,Manchester Utd,D,Everton,Manchester Utd
+520,1,1,2025-02-26,Manchester United,Ipswich Town,W,Manchester Utd,Ipswich,0,0,Ipswich Town,Manchester Utd,L,Ipswich,Manchester Utd
+521,0,0,2025-03-09,Manchester United,Arsenal,D,Manchester Utd,Arsenal,0,0,Arsenal,Manchester Utd,D,Arsenal,Manchester Utd
+522,1,1,2025-03-16,Manchester United,Leicester City,W,Manchester Utd,Leicester City,0,0,Leicester City,Manchester Utd,L,Leicester City,Manchester Utd
+523,0,0,2025-04-01,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest,1,1,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd
+524,0,0,2025-04-06,Manchester United,Manchester City,D,Manchester Utd,Manchester City,0,0,Manchester City,Manchester Utd,D,Manchester City,Manchester Utd
+525,0,0,2025-04-13,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd,1,1,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd
+526,0,0,2025-04-20,Manchester United,Wolves,L,Manchester Utd,Wolves,1,1,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd
+527,0,0,2025-04-27,Manchester United,Bournemouth,D,Manchester Utd,Bournemouth,0,0,Bournemouth,Manchester Utd,D,Bournemouth,Manchester Utd
+528,0,0,2025-05-04,Manchester United,Brentford,L,Manchester Utd,Brentford,1,1,Brentford,Manchester Utd,W,Brentford,Manchester Utd
+529,0,0,2025-05-11,Manchester United,West Ham,L,Manchester Utd,West Ham,1,1,West Ham United,Manchester Utd,W,West Ham,Manchester Utd
+530,0,0,2025-05-16,Manchester United,Chelsea,L,Manchester Utd,Chelsea,1,1,Chelsea,Manchester Utd,W,Chelsea,Manchester Utd
+531,1,1,2025-05-25,Manchester United,Aston Villa,W,Manchester Utd,Aston Villa,0,0,Aston Villa,Manchester Utd,L,Aston Villa,Manchester Utd
+532,1,1,2024-08-17,Newcastle United,Southampton,W,Newcastle Utd,Southampton,0,0,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd
+533,0,0,2024-08-25,Newcastle United,Bournemouth,D,Newcastle Utd,Bournemouth,0,0,Bournemouth,Newcastle Utd,D,Bournemouth,Newcastle Utd
+534,1,1,2024-09-01,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham,0,0,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd
+535,1,1,2024-09-15,Newcastle United,Wolves,W,Newcastle Utd,Wolves,0,0,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd
+536,0,0,2024-09-21,Newcastle United,Fulham,L,Newcastle Utd,Fulham,1,1,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd
+537,0,0,2024-09-28,Newcastle United,Manchester City,D,Newcastle Utd,Manchester City,0,0,Manchester City,Newcastle Utd,D,Manchester City,Newcastle Utd
+538,0,0,2024-10-05,Newcastle United,Everton,D,Newcastle Utd,Everton,0,0,Everton,Newcastle Utd,D,Everton,Newcastle Utd
+539,0,0,2024-10-19,Newcastle United,Brighton,L,Newcastle Utd,Brighton,1,1,Brighton and Hove Albion,Newcastle Utd,W,Brighton,Newcastle Utd
+540,0,0,2024-10-27,Newcastle United,Chelsea,L,Newcastle Utd,Chelsea,1,1,Chelsea,Newcastle Utd,W,Chelsea,Newcastle Utd
+541,1,1,2024-11-02,Newcastle United,Arsenal,W,Newcastle Utd,Arsenal,0,0,Arsenal,Newcastle Utd,L,Arsenal,Newcastle Utd
+542,1,1,2024-11-10,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest,0,0,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd
+543,0,0,2024-11-25,Newcastle United,West Ham,L,Newcastle Utd,West Ham,1,1,West Ham United,Newcastle Utd,W,West Ham,Newcastle Utd
+544,0,0,2024-11-30,Newcastle United,Crystal Palace,D,Newcastle Utd,Crystal Palace,0,0,Crystal Palace,Newcastle Utd,D,Crystal Palace,Newcastle Utd
+545,0,0,2024-12-04,Newcastle United,Liverpool,D,Newcastle Utd,Liverpool,0,0,Liverpool,Newcastle Utd,D,Liverpool,Newcastle Utd
+546,0,0,2024-12-07,Newcastle United,Brentford,L,Newcastle Utd,Brentford,1,1,Brentford,Newcastle Utd,W,Brentford,Newcastle Utd
+547,1,1,2024-12-14,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City,0,0,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd
+548,1,1,2024-12-21,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich,0,0,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd
+549,1,1,2024-12-26,Newcastle United,Aston Villa,W,Newcastle Utd,Aston Villa,0,0,Aston Villa,Newcastle Utd,L,Aston Villa,Newcastle Utd
+550,1,1,2024-12-30,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd,0,0,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd
+551,1,1,2025-01-04,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham,0,0,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd
+552,1,1,2025-01-15,Newcastle United,Wolves,W,Newcastle Utd,Wolves,0,0,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd
+553,0,0,2025-01-18,Newcastle United,Bournemouth,L,Newcastle Utd,Bournemouth,1,1,Bournemouth,Newcastle Utd,W,Bournemouth,Newcastle Utd
+554,1,1,2025-01-25,Newcastle United,Southampton,W,Newcastle Utd,Southampton,0,0,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd
+555,0,0,2025-02-01,Newcastle United,Fulham,L,Newcastle Utd,Fulham,1,1,Fulham,Newcastle Utd,W,Fulham,Newcastle Utd
+556,0,0,2025-02-15,Newcastle United,Manchester City,L,Newcastle Utd,Manchester City,1,1,Manchester City,Newcastle Utd,W,Manchester City,Newcastle Utd
+557,1,1,2025-02-23,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest,0,0,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd
+558,0,0,2025-02-26,Newcastle United,Liverpool,L,Newcastle Utd,Liverpool,1,1,Liverpool,Newcastle Utd,W,Liverpool,Newcastle Utd
+559,1,1,2025-03-10,Newcastle United,West Ham,W,Newcastle Utd,West Ham,0,0,West Ham United,Newcastle Utd,L,West Ham,Newcastle Utd
+560,1,1,2025-04-02,Newcastle United,Brentford,W,Newcastle Utd,Brentford,0,0,Brentford,Newcastle Utd,L,Brentford,Newcastle Utd
+561,1,1,2025-04-07,Newcastle United,Leicester City,W,Newcastle Utd,Leicester City,0,0,Leicester City,Newcastle Utd,L,Leicester City,Newcastle Utd
+562,1,1,2025-04-13,Newcastle United,Manchester Utd,W,Newcastle Utd,Manchester Utd,0,0,Manchester United,Newcastle Utd,L,Manchester Utd,Newcastle Utd
+563,1,1,2025-04-16,Newcastle United,Crystal Palace,W,Newcastle Utd,Crystal Palace,0,0,Crystal Palace,Newcastle Utd,L,Crystal Palace,Newcastle Utd
+564,0,0,2025-04-19,Newcastle United,Aston Villa,L,Newcastle Utd,Aston Villa,1,1,Aston Villa,Newcastle Utd,W,Aston Villa,Newcastle Utd
+565,1,1,2025-04-26,Newcastle United,Ipswich Town,W,Newcastle Utd,Ipswich,0,0,Ipswich Town,Newcastle Utd,L,Ipswich,Newcastle Utd
+566,0,0,2025-05-04,Newcastle United,Brighton,D,Newcastle Utd,Brighton,0,0,Brighton and Hove Albion,Newcastle Utd,D,Brighton,Newcastle Utd
+567,1,1,2025-05-11,Newcastle United,Chelsea,W,Newcastle Utd,Chelsea,0,0,Chelsea,Newcastle Utd,L,Chelsea,Newcastle Utd
+568,0,0,2025-05-18,Newcastle United,Arsenal,L,Newcastle Utd,Arsenal,1,1,Arsenal,Newcastle Utd,W,Arsenal,Newcastle Utd
+569,0,0,2025-05-25,Newcastle United,Everton,L,Newcastle Utd,Everton,1,1,Everton,Newcastle Utd,W,Everton,Newcastle Utd
+570,0,0,2024-08-17,Nottingham Forest,Bournemouth,D,Nottingham Forest,Bournemouth,0,0,Bournemouth,Nott'ham Forest,D,Bournemouth,Nottingham Forest
+571,1,1,2024-08-24,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton,0,0,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest
+572,0,0,2024-08-31,Nottingham Forest,Wolves,D,Nottingham Forest,Wolves,0,0,Wolverhampton Wanderers,Nott'ham Forest,D,Wolves,Nottingham Forest
+573,1,1,2024-09-14,Nottingham Forest,Liverpool,W,Nottingham Forest,Liverpool,0,0,Liverpool,Nott'ham Forest,L,Liverpool,Nottingham Forest
+574,0,0,2024-09-22,Nottingham Forest,Brighton,D,Nottingham Forest,Brighton,0,0,Brighton and Hove Albion,Nott'ham Forest,D,Brighton,Nottingham Forest
+575,0,0,2024-09-28,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham,1,1,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest
+576,0,0,2024-10-06,Nottingham Forest,Chelsea,D,Nottingham Forest,Chelsea,0,0,Chelsea,Nott'ham Forest,D,Chelsea,Nottingham Forest
+577,1,1,2024-10-21,Nottingham Forest,Crystal Palace,W,Nottingham Forest,Crystal Palace,0,0,Crystal Palace,Nott'ham Forest,L,Crystal Palace,Nottingham Forest
+578,1,1,2024-10-25,Nottingham Forest,Leicester City,W,Nottingham Forest,Leicester City,0,0,Leicester City,Nott'ham Forest,L,Leicester City,Nottingham Forest
+579,1,1,2024-11-02,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham,0,0,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest
+580,0,0,2024-11-10,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd,1,1,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest
+581,0,0,2024-11-23,Nottingham Forest,Arsenal,L,Nottingham Forest,Arsenal,1,1,Arsenal,Nott'ham Forest,W,Arsenal,Nottingham Forest
+582,1,1,2024-11-30,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich,0,0,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest
+583,0,0,2024-12-04,Nottingham Forest,Manchester City,L,Nottingham Forest,Manchester City,1,1,Manchester City,Nott'ham Forest,W,Manchester City,Nottingham Forest
+584,1,1,2024-12-07,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd,0,0,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest
+585,1,1,2024-12-14,Nottingham Forest,Aston Villa,W,Nottingham Forest,Aston Villa,0,0,Aston Villa,Nott'ham Forest,L,Aston Villa,Nottingham Forest
+586,1,1,2024-12-21,Nottingham Forest,Brentford,W,Nottingham Forest,Brentford,0,0,Brentford,Nott'ham Forest,L,Brentford,Nottingham Forest
+587,1,1,2024-12-26,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham,0,0,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest
+588,1,1,2024-12-29,Nottingham Forest,Everton,W,Nottingham Forest,Everton,0,0,Everton,Nott'ham Forest,L,Everton,Nottingham Forest
+589,1,1,2025-01-06,Nottingham Forest,Wolves,W,Nottingham Forest,Wolves,0,0,Wolverhampton Wanderers,Nott'ham Forest,L,Wolves,Nottingham Forest
+590,0,0,2025-01-14,Nottingham Forest,Liverpool,D,Nottingham Forest,Liverpool,0,0,Liverpool,Nott'ham Forest,D,Liverpool,Nottingham Forest
+591,1,1,2025-01-19,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton,0,0,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest
+592,0,0,2025-01-25,Nottingham Forest,Bournemouth,L,Nottingham Forest,Bournemouth,1,1,Bournemouth,Nott'ham Forest,W,Bournemouth,Nottingham Forest
+593,1,1,2025-02-01,Nottingham Forest,Brighton,W,Nottingham Forest,Brighton,0,0,Brighton and Hove Albion,Nott'ham Forest,L,Brighton,Nottingham Forest
+594,0,0,2025-02-15,Nottingham Forest,Fulham,L,Nottingham Forest,Fulham,1,1,Fulham,Nott'ham Forest,W,Fulham,Nottingham Forest
+595,0,0,2025-02-23,Nottingham Forest,Newcastle Utd,L,Nottingham Forest,Newcastle Utd,1,1,Newcastle United,Nott'ham Forest,W,Newcastle Utd,Nottingham Forest
+596,0,0,2025-02-26,Nottingham Forest,Arsenal,D,Nottingham Forest,Arsenal,0,0,Arsenal,Nott'ham Forest,D,Arsenal,Nottingham Forest
+597,1,1,2025-03-08,Nottingham Forest,Manchester City,W,Nottingham Forest,Manchester City,0,0,Manchester City,Nott'ham Forest,L,Manchester City,Nottingham Forest
+598,1,1,2025-03-15,Nottingham Forest,Ipswich Town,W,Nottingham Forest,Ipswich,0,0,Ipswich Town,Nott'ham Forest,L,Ipswich,Nottingham Forest
+599,1,1,2025-04-01,Nottingham Forest,Manchester Utd,W,Nottingham Forest,Manchester Utd,0,0,Manchester United,Nott'ham Forest,L,Manchester Utd,Nottingham Forest
+600,0,0,2025-04-05,Nottingham Forest,Aston Villa,L,Nottingham Forest,Aston Villa,1,1,Aston Villa,Nott'ham Forest,W,Aston Villa,Nottingham Forest
+601,0,0,2025-04-12,Nottingham Forest,Everton,L,Nottingham Forest,Everton,1,1,Everton,Nott'ham Forest,W,Everton,Nottingham Forest
+602,1,1,2025-04-21,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham,0,0,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest
+603,0,0,2025-05-01,Nottingham Forest,Brentford,L,Nottingham Forest,Brentford,1,1,Brentford,Nott'ham Forest,W,Brentford,Nottingham Forest
+604,0,0,2025-05-05,Nottingham Forest,Crystal Palace,D,Nottingham Forest,Crystal Palace,0,0,Crystal Palace,Nott'ham Forest,D,Crystal Palace,Nottingham Forest
+605,0,0,2025-05-11,Nottingham Forest,Leicester City,D,Nottingham Forest,Leicester City,0,0,Leicester City,Nott'ham Forest,D,Leicester City,Nottingham Forest
+606,1,1,2025-05-18,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham,0,0,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest
+607,0,0,2025-05-25,Nottingham Forest,Chelsea,L,Nottingham Forest,Chelsea,1,1,Chelsea,Nott'ham Forest,W,Chelsea,Nottingham Forest
+608,0,0,2024-08-17,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd,1,1,Newcastle United,Southampton,W,Newcastle Utd,Southampton
+609,0,0,2024-08-24,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest,1,1,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton
+610,0,0,2024-08-31,Southampton,Brentford,L,Southampton,Brentford,1,1,Brentford,Southampton,W,Brentford,Southampton
+611,0,0,2024-09-14,Southampton,Manchester Utd,L,Southampton,Manchester Utd,1,1,Manchester United,Southampton,W,Manchester Utd,Southampton
+612,0,0,2024-09-21,Southampton,Ipswich Town,D,Southampton,Ipswich,0,0,Ipswich Town,Southampton,D,Ipswich,Southampton
+613,0,0,2024-09-30,Southampton,Bournemouth,L,Southampton,Bournemouth,1,1,Bournemouth,Southampton,W,Bournemouth,Southampton
+614,0,0,2024-10-05,Southampton,Arsenal,L,Southampton,Arsenal,1,1,Arsenal,Southampton,W,Arsenal,Southampton
+615,0,0,2024-10-19,Southampton,Leicester City,L,Southampton,Leicester City,1,1,Leicester City,Southampton,W,Leicester City,Southampton
+616,0,0,2024-10-26,Southampton,Manchester City,L,Southampton,Manchester City,1,1,Manchester City,Southampton,W,Manchester City,Southampton
+617,1,1,2024-11-02,Southampton,Everton,W,Southampton,Everton,0,0,Everton,Southampton,L,Everton,Southampton
+618,0,0,2024-11-09,Southampton,Wolves,L,Southampton,Wolves,1,1,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton
+619,0,0,2024-11-24,Southampton,Liverpool,L,Southampton,Liverpool,1,1,Liverpool,Southampton,W,Liverpool,Southampton
+620,0,0,2024-11-29,Southampton,Brighton,D,Southampton,Brighton,0,0,Brighton and Hove Albion,Southampton,D,Brighton,Southampton
+621,0,0,2024-12-04,Southampton,Chelsea,L,Southampton,Chelsea,1,1,Chelsea,Southampton,W,Chelsea,Southampton
+622,0,0,2024-12-07,Southampton,Aston Villa,L,Southampton,Aston Villa,1,1,Aston Villa,Southampton,W,Aston Villa,Southampton
+623,0,0,2024-12-15,Southampton,Tottenham,L,Southampton,Tottenham,1,1,Tottenham Hotspur,Southampton,W,Tottenham,Southampton
+624,0,0,2024-12-22,Southampton,Fulham,D,Southampton,Fulham,0,0,Fulham,Southampton,D,Fulham,Southampton
+625,0,0,2024-12-26,Southampton,West Ham,L,Southampton,West Ham,1,1,West Ham United,Southampton,W,West Ham,Southampton
+626,0,0,2024-12-29,Southampton,Crystal Palace,L,Southampton,Crystal Palace,1,1,Crystal Palace,Southampton,W,Crystal Palace,Southampton
+627,0,0,2025-01-04,Southampton,Brentford,L,Southampton,Brentford,1,1,Brentford,Southampton,W,Brentford,Southampton
+628,0,0,2025-01-16,Southampton,Manchester Utd,L,Southampton,Manchester Utd,1,1,Manchester United,Southampton,W,Manchester Utd,Southampton
+629,0,0,2025-01-19,Southampton,Nott'ham Forest,L,Southampton,Nottingham Forest,1,1,Nottingham Forest,Southampton,W,Nottingham Forest,Southampton
+630,0,0,2025-01-25,Southampton,Newcastle Utd,L,Southampton,Newcastle Utd,1,1,Newcastle United,Southampton,W,Newcastle Utd,Southampton
+631,1,1,2025-02-01,Southampton,Ipswich Town,W,Southampton,Ipswich,0,0,Ipswich Town,Southampton,L,Ipswich,Southampton
+632,0,0,2025-02-15,Southampton,Bournemouth,L,Southampton,Bournemouth,1,1,Bournemouth,Southampton,W,Bournemouth,Southampton
+633,0,0,2025-02-22,Southampton,Brighton,L,Southampton,Brighton,1,1,Brighton and Hove Albion,Southampton,W,Brighton,Southampton
+634,0,0,2025-02-25,Southampton,Chelsea,L,Southampton,Chelsea,1,1,Chelsea,Southampton,W,Chelsea,Southampton
+635,0,0,2025-03-08,Southampton,Liverpool,L,Southampton,Liverpool,1,1,Liverpool,Southampton,W,Liverpool,Southampton
+636,0,0,2025-03-15,Southampton,Wolves,L,Southampton,Wolves,1,1,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton
+637,0,0,2025-04-02,Southampton,Crystal Palace,D,Southampton,Crystal Palace,0,0,Crystal Palace,Southampton,D,Crystal Palace,Southampton
+638,0,0,2025-04-06,Southampton,Tottenham,L,Southampton,Tottenham,1,1,Tottenham Hotspur,Southampton,W,Tottenham,Southampton
+639,0,0,2025-04-12,Southampton,Aston Villa,L,Southampton,Aston Villa,1,1,Aston Villa,Southampton,W,Aston Villa,Southampton
+640,0,0,2025-04-19,Southampton,West Ham,D,Southampton,West Ham,0,0,West Ham United,Southampton,D,West Ham,Southampton
+641,0,0,2025-04-26,Southampton,Fulham,L,Southampton,Fulham,1,1,Fulham,Southampton,W,Fulham,Southampton
+642,0,0,2025-05-03,Southampton,Leicester City,L,Southampton,Leicester City,1,1,Leicester City,Southampton,W,Leicester City,Southampton
+643,0,0,2025-05-10,Southampton,Manchester City,D,Southampton,Manchester City,0,0,Manchester City,Southampton,D,Manchester City,Southampton
+644,0,0,2025-05-18,Southampton,Everton,L,Southampton,Everton,1,1,Everton,Southampton,W,Everton,Southampton
+645,0,0,2025-05-25,Southampton,Arsenal,L,Southampton,Arsenal,1,1,Arsenal,Southampton,W,Arsenal,Southampton
+646,0,0,2024-08-19,Tottenham Hotspur,Leicester City,D,Tottenham,Leicester City,0,0,Leicester City,Tottenham,D,Leicester City,Tottenham
+647,1,1,2024-08-24,Tottenham Hotspur,Everton,W,Tottenham,Everton,0,0,Everton,Tottenham,L,Everton,Tottenham
+648,0,0,2024-09-01,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd,1,1,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham
+649,0,0,2024-09-15,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal,1,1,Arsenal,Tottenham,W,Arsenal,Tottenham
+650,1,1,2024-09-21,Tottenham Hotspur,Brentford,W,Tottenham,Brentford,0,0,Brentford,Tottenham,L,Brentford,Tottenham
+651,1,1,2024-09-29,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd,0,0,Manchester United,Tottenham,L,Manchester Utd,Tottenham
+652,0,0,2024-10-06,Tottenham Hotspur,Brighton,L,Tottenham,Brighton,1,1,Brighton and Hove Albion,Tottenham,W,Brighton,Tottenham
+653,1,1,2024-10-19,Tottenham Hotspur,West Ham,W,Tottenham,West Ham,0,0,West Ham United,Tottenham,L,West Ham,Tottenham
+654,0,0,2024-10-27,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace,1,1,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham
+655,1,1,2024-11-03,Tottenham Hotspur,Aston Villa,W,Tottenham,Aston Villa,0,0,Aston Villa,Tottenham,L,Aston Villa,Tottenham
+656,0,0,2024-11-10,Tottenham Hotspur,Ipswich Town,L,Tottenham,Ipswich,1,1,Ipswich Town,Tottenham,W,Ipswich,Tottenham
+657,1,1,2024-11-23,Tottenham Hotspur,Manchester City,W,Tottenham,Manchester City,0,0,Manchester City,Tottenham,L,Manchester City,Tottenham
+658,0,0,2024-12-01,Tottenham Hotspur,Fulham,D,Tottenham,Fulham,0,0,Fulham,Tottenham,D,Fulham,Tottenham
+659,0,0,2024-12-05,Tottenham Hotspur,Bournemouth,L,Tottenham,Bournemouth,1,1,Bournemouth,Tottenham,W,Bournemouth,Tottenham
+660,0,0,2024-12-08,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea,1,1,Chelsea,Tottenham,W,Chelsea,Tottenham
+661,1,1,2024-12-15,Tottenham Hotspur,Southampton,W,Tottenham,Southampton,0,0,Southampton,Tottenham,L,Southampton,Tottenham
+662,0,0,2024-12-22,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool,1,1,Liverpool,Tottenham,W,Liverpool,Tottenham
+663,0,0,2024-12-26,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest,1,1,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham
+664,0,0,2024-12-29,Tottenham Hotspur,Wolves,D,Tottenham,Wolves,0,0,Wolverhampton Wanderers,Tottenham,D,Wolves,Tottenham
+665,0,0,2025-01-04,Tottenham Hotspur,Newcastle Utd,L,Tottenham,Newcastle Utd,1,1,Newcastle United,Tottenham,W,Newcastle Utd,Tottenham
+666,0,0,2025-01-15,Tottenham Hotspur,Arsenal,L,Tottenham,Arsenal,1,1,Arsenal,Tottenham,W,Arsenal,Tottenham
+667,0,0,2025-01-19,Tottenham Hotspur,Everton,L,Tottenham,Everton,1,1,Everton,Tottenham,W,Everton,Tottenham
+668,0,0,2025-01-26,Tottenham Hotspur,Leicester City,L,Tottenham,Leicester City,1,1,Leicester City,Tottenham,W,Leicester City,Tottenham
+669,1,1,2025-02-02,Tottenham Hotspur,Brentford,W,Tottenham,Brentford,0,0,Brentford,Tottenham,L,Brentford,Tottenham
+670,1,1,2025-02-16,Tottenham Hotspur,Manchester Utd,W,Tottenham,Manchester Utd,0,0,Manchester United,Tottenham,L,Manchester Utd,Tottenham
+671,1,1,2025-02-22,Tottenham Hotspur,Ipswich Town,W,Tottenham,Ipswich,0,0,Ipswich Town,Tottenham,L,Ipswich,Tottenham
+672,0,0,2025-02-26,Tottenham Hotspur,Manchester City,L,Tottenham,Manchester City,1,1,Manchester City,Tottenham,W,Manchester City,Tottenham
+673,0,0,2025-03-09,Tottenham Hotspur,Bournemouth,D,Tottenham,Bournemouth,0,0,Bournemouth,Tottenham,D,Bournemouth,Tottenham
+674,0,0,2025-03-16,Tottenham Hotspur,Fulham,L,Tottenham,Fulham,1,1,Fulham,Tottenham,W,Fulham,Tottenham
+675,0,0,2025-04-03,Tottenham Hotspur,Chelsea,L,Tottenham,Chelsea,1,1,Chelsea,Tottenham,W,Chelsea,Tottenham
+676,1,1,2025-04-06,Tottenham Hotspur,Southampton,W,Tottenham,Southampton,0,0,Southampton,Tottenham,L,Southampton,Tottenham
+677,0,0,2025-04-13,Tottenham Hotspur,Wolves,L,Tottenham,Wolves,1,1,Wolverhampton Wanderers,Tottenham,W,Wolves,Tottenham
+678,0,0,2025-04-21,Tottenham Hotspur,Nott'ham Forest,L,Tottenham,Nottingham Forest,1,1,Nottingham Forest,Tottenham,W,Nottingham Forest,Tottenham
+679,0,0,2025-04-27,Tottenham Hotspur,Liverpool,L,Tottenham,Liverpool,1,1,Liverpool,Tottenham,W,Liverpool,Tottenham
+680,0,0,2025-05-04,Tottenham Hotspur,West Ham,D,Tottenham,West Ham,0,0,West Ham United,Tottenham,D,West Ham,Tottenham
+681,0,0,2025-05-11,Tottenham Hotspur,Crystal Palace,L,Tottenham,Crystal Palace,1,1,Crystal Palace,Tottenham,W,Crystal Palace,Tottenham
+682,0,0,2025-05-16,Tottenham Hotspur,Aston Villa,L,Tottenham,Aston Villa,1,1,Aston Villa,Tottenham,W,Aston Villa,Tottenham
+683,0,0,2025-05-25,Tottenham Hotspur,Brighton,L,Tottenham,Brighton,1,1,Brighton and Hove Albion,Tottenham,W,Brighton,Tottenham
+684,0,0,2024-08-17,West Ham United,Aston Villa,L,West Ham,Aston Villa,1,1,Aston Villa,West Ham,W,Aston Villa,West Ham
+685,1,1,2024-08-24,West Ham United,Crystal Palace,W,West Ham,Crystal Palace,0,0,Crystal Palace,West Ham,L,Crystal Palace,West Ham
+686,0,0,2024-08-31,West Ham United,Manchester City,L,West Ham,Manchester City,1,1,Manchester City,West Ham,W,Manchester City,West Ham
+687,0,0,2024-09-14,West Ham United,Fulham,D,West Ham,Fulham,0,0,Fulham,West Ham,D,Fulham,West Ham
+688,0,0,2024-09-21,West Ham United,Chelsea,L,West Ham,Chelsea,1,1,Chelsea,West Ham,W,Chelsea,West Ham
+689,0,0,2024-09-28,West Ham United,Brentford,D,West Ham,Brentford,0,0,Brentford,West Ham,D,Brentford,West Ham
+690,1,1,2024-10-05,West Ham United,Ipswich Town,W,West Ham,Ipswich,0,0,Ipswich Town,West Ham,L,Ipswich,West Ham
+691,0,0,2024-10-19,West Ham United,Tottenham,L,West Ham,Tottenham,1,1,Tottenham Hotspur,West Ham,W,Tottenham,West Ham
+692,1,1,2024-10-27,West Ham United,Manchester Utd,W,West Ham,Manchester Utd,0,0,Manchester United,West Ham,L,Manchester Utd,West Ham
+693,0,0,2024-11-02,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest,1,1,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham
+694,0,0,2024-11-09,West Ham United,Everton,D,West Ham,Everton,0,0,Everton,West Ham,D,Everton,West Ham
+695,1,1,2024-11-25,West Ham United,Newcastle Utd,W,West Ham,Newcastle Utd,0,0,Newcastle United,West Ham,L,Newcastle Utd,West Ham
+696,0,0,2024-11-30,West Ham United,Arsenal,L,West Ham,Arsenal,1,1,Arsenal,West Ham,W,Arsenal,West Ham
+697,0,0,2024-12-03,West Ham United,Leicester City,L,West Ham,Leicester City,1,1,Leicester City,West Ham,W,Leicester City,West Ham
+698,1,1,2024-12-09,West Ham United,Wolves,W,West Ham,Wolves,0,0,Wolverhampton Wanderers,West Ham,L,Wolves,West Ham
+699,0,0,2024-12-16,West Ham United,Bournemouth,D,West Ham,Bournemouth,0,0,Bournemouth,West Ham,D,Bournemouth,West Ham
+700,0,0,2024-12-21,West Ham United,Brighton,D,West Ham,Brighton,0,0,Brighton and Hove Albion,West Ham,D,Brighton,West Ham
+701,1,1,2024-12-26,West Ham United,Southampton,W,West Ham,Southampton,0,0,Southampton,West Ham,L,Southampton,West Ham
+702,0,0,2024-12-29,West Ham United,Liverpool,L,West Ham,Liverpool,1,1,Liverpool,West Ham,W,Liverpool,West Ham
+703,0,0,2025-01-04,West Ham United,Manchester City,L,West Ham,Manchester City,1,1,Manchester City,West Ham,W,Manchester City,West Ham
+704,1,1,2025-01-14,West Ham United,Fulham,W,West Ham,Fulham,0,0,Fulham,West Ham,L,Fulham,West Ham
+705,0,0,2025-01-18,West Ham United,Crystal Palace,L,West Ham,Crystal Palace,1,1,Crystal Palace,West Ham,W,Crystal Palace,West Ham
+706,0,0,2025-01-26,West Ham United,Aston Villa,D,West Ham,Aston Villa,0,0,Aston Villa,West Ham,D,Aston Villa,West Ham
+707,0,0,2025-02-03,West Ham United,Chelsea,L,West Ham,Chelsea,1,1,Chelsea,West Ham,W,Chelsea,West Ham
+708,0,0,2025-02-15,West Ham United,Brentford,L,West Ham,Brentford,1,1,Brentford,West Ham,W,Brentford,West Ham
+709,1,1,2025-02-22,West Ham United,Arsenal,W,West Ham,Arsenal,0,0,Arsenal,West Ham,L,Arsenal,West Ham
+710,1,1,2025-02-27,West Ham United,Leicester City,W,West Ham,Leicester City,0,0,Leicester City,West Ham,L,Leicester City,West Ham
+711,0,0,2025-03-10,West Ham United,Newcastle Utd,L,West Ham,Newcastle Utd,1,1,Newcastle United,West Ham,W,Newcastle Utd,West Ham
+712,0,0,2025-03-15,West Ham United,Everton,D,West Ham,Everton,0,0,Everton,West Ham,D,Everton,West Ham
+713,0,0,2025-04-01,West Ham United,Wolves,L,West Ham,Wolves,1,1,Wolverhampton Wanderers,West Ham,W,Wolves,West Ham
+714,0,0,2025-04-05,West Ham United,Bournemouth,D,West Ham,Bournemouth,0,0,Bournemouth,West Ham,D,Bournemouth,West Ham
+715,0,0,2025-04-13,West Ham United,Liverpool,L,West Ham,Liverpool,1,1,Liverpool,West Ham,W,Liverpool,West Ham
+716,0,0,2025-04-19,West Ham United,Southampton,D,West Ham,Southampton,0,0,Southampton,West Ham,D,Southampton,West Ham
+717,0,0,2025-04-26,West Ham United,Brighton,L,West Ham,Brighton,1,1,Brighton and Hove Albion,West Ham,W,Brighton,West Ham
+718,0,0,2025-05-04,West Ham United,Tottenham,D,West Ham,Tottenham,0,0,Tottenham Hotspur,West Ham,D,Tottenham,West Ham
+719,1,1,2025-05-11,West Ham United,Manchester Utd,W,West Ham,Manchester Utd,0,0,Manchester United,West Ham,L,Manchester Utd,West Ham
+720,0,0,2025-05-18,West Ham United,Nott'ham Forest,L,West Ham,Nottingham Forest,1,1,Nottingham Forest,West Ham,W,Nottingham Forest,West Ham
+721,1,1,2025-05-25,West Ham United,Ipswich Town,W,West Ham,Ipswich,0,0,Ipswich Town,West Ham,L,Ipswich,West Ham
+722,0,0,2024-08-17,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal,1,1,Arsenal,Wolves,W,Arsenal,Wolves
+723,0,0,2024-08-25,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea,1,1,Chelsea,Wolves,W,Chelsea,Wolves
+724,0,0,2024-08-31,Wolverhampton Wanderers,Nott'ham Forest,D,Wolves,Nottingham Forest,0,0,Nottingham Forest,Wolves,D,Nottingham Forest,Wolves
+725,0,0,2024-09-15,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd,1,1,Newcastle United,Wolves,W,Newcastle Utd,Wolves
+726,0,0,2024-09-21,Wolverhampton Wanderers,Aston Villa,L,Wolves,Aston Villa,1,1,Aston Villa,Wolves,W,Aston Villa,Wolves
+727,0,0,2024-09-28,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool,1,1,Liverpool,Wolves,W,Liverpool,Wolves
+728,0,0,2024-10-05,Wolverhampton Wanderers,Brentford,L,Wolves,Brentford,1,1,Brentford,Wolves,W,Brentford,Wolves
+729,0,0,2024-10-20,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City,1,1,Manchester City,Wolves,W,Manchester City,Wolves
+730,0,0,2024-10-26,Wolverhampton Wanderers,Brighton,D,Wolves,Brighton,0,0,Brighton and Hove Albion,Wolves,D,Brighton,Wolves
+731,0,0,2024-11-02,Wolverhampton Wanderers,Crystal Palace,D,Wolves,Crystal Palace,0,0,Crystal Palace,Wolves,D,Crystal Palace,Wolves
+732,1,1,2024-11-09,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton,0,0,Southampton,Wolves,L,Southampton,Wolves
+733,1,1,2024-11-23,Wolverhampton Wanderers,Fulham,W,Wolves,Fulham,0,0,Fulham,Wolves,L,Fulham,Wolves
+734,0,0,2024-11-30,Wolverhampton Wanderers,Bournemouth,L,Wolves,Bournemouth,1,1,Bournemouth,Wolves,W,Bournemouth,Wolves
+735,0,0,2024-12-04,Wolverhampton Wanderers,Everton,L,Wolves,Everton,1,1,Everton,Wolves,W,Everton,Wolves
+736,0,0,2024-12-09,Wolverhampton Wanderers,West Ham,L,Wolves,West Ham,1,1,West Ham United,Wolves,W,West Ham,Wolves
+737,0,0,2024-12-14,Wolverhampton Wanderers,Ipswich Town,L,Wolves,Ipswich,1,1,Ipswich Town,Wolves,W,Ipswich,Wolves
+738,1,1,2024-12-22,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City,0,0,Leicester City,Wolves,L,Leicester City,Wolves
+739,1,1,2024-12-26,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd,0,0,Manchester United,Wolves,L,Manchester Utd,Wolves
+740,0,0,2024-12-29,Wolverhampton Wanderers,Tottenham,D,Wolves,Tottenham,0,0,Tottenham Hotspur,Wolves,D,Tottenham,Wolves
+741,0,0,2025-01-06,Wolverhampton Wanderers,Nott'ham Forest,L,Wolves,Nottingham Forest,1,1,Nottingham Forest,Wolves,W,Nottingham Forest,Wolves
+742,0,0,2025-01-15,Wolverhampton Wanderers,Newcastle Utd,L,Wolves,Newcastle Utd,1,1,Newcastle United,Wolves,W,Newcastle Utd,Wolves
+743,0,0,2025-01-20,Wolverhampton Wanderers,Chelsea,L,Wolves,Chelsea,1,1,Chelsea,Wolves,W,Chelsea,Wolves
+744,0,0,2025-01-25,Wolverhampton Wanderers,Arsenal,L,Wolves,Arsenal,1,1,Arsenal,Wolves,W,Arsenal,Wolves
+745,1,1,2025-02-01,Wolverhampton Wanderers,Aston Villa,W,Wolves,Aston Villa,0,0,Aston Villa,Wolves,L,Aston Villa,Wolves
+746,0,0,2025-02-16,Wolverhampton Wanderers,Liverpool,L,Wolves,Liverpool,1,1,Liverpool,Wolves,W,Liverpool,Wolves
+747,1,1,2025-02-22,Wolverhampton Wanderers,Bournemouth,W,Wolves,Bournemouth,0,0,Bournemouth,Wolves,L,Bournemouth,Wolves
+748,0,0,2025-02-25,Wolverhampton Wanderers,Fulham,L,Wolves,Fulham,1,1,Fulham,Wolves,W,Fulham,Wolves
+749,0,0,2025-03-08,Wolverhampton Wanderers,Everton,D,Wolves,Everton,0,0,Everton,Wolves,D,Everton,Wolves
+750,1,1,2025-03-15,Wolverhampton Wanderers,Southampton,W,Wolves,Southampton,0,0,Southampton,Wolves,L,Southampton,Wolves
+751,1,1,2025-04-01,Wolverhampton Wanderers,West Ham,W,Wolves,West Ham,0,0,West Ham United,Wolves,L,West Ham,Wolves
+752,1,1,2025-04-05,Wolverhampton Wanderers,Ipswich Town,W,Wolves,Ipswich,0,0,Ipswich Town,Wolves,L,Ipswich,Wolves
+753,1,1,2025-04-13,Wolverhampton Wanderers,Tottenham,W,Wolves,Tottenham,0,0,Tottenham Hotspur,Wolves,L,Tottenham,Wolves
+754,1,1,2025-04-20,Wolverhampton Wanderers,Manchester Utd,W,Wolves,Manchester Utd,0,0,Manchester United,Wolves,L,Manchester Utd,Wolves
+755,1,1,2025-04-26,Wolverhampton Wanderers,Leicester City,W,Wolves,Leicester City,0,0,Leicester City,Wolves,L,Leicester City,Wolves
+756,0,0,2025-05-02,Wolverhampton Wanderers,Manchester City,L,Wolves,Manchester City,1,1,Manchester City,Wolves,W,Manchester City,Wolves
+757,0,0,2025-05-10,Wolverhampton Wanderers,Brighton,L,Wolves,Brighton,1,1,Brighton and Hove Albion,Wolves,W,Brighton,Wolves
+758,0,0,2025-05-20,Wolverhampton Wanderers,Crystal Palace,L,Wolves,Crystal Palace,1,1,Crystal Palace,Wolves,W,Crystal Palace,Wolves
+759,0,0,2025-05-25,Wolverhampton Wanderers,Brentford,D,Wolves,Brentford,0,0,Brentford,Wolves,D,Brentford,Wolves
