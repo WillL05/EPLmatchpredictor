@@ -80,8 +80,8 @@ def web_scraping():
 
 def rolling_averages(group,cols,new_cols):
     group = group.sort_values("date")
-    rolling_stats = group[cols].rolling(3,closed='left').mean()#does not include current weeks data, only previous
-    group[new_cols] = rolling_stats
+    rolling_stats = group[cols].rolling(3,closed='left',min_periods = 1 ).mean()#does not include current weeks data, only previous
+    group[new_cols] = rolling_stats.fillna(0)
     group = group.dropna(subset=new_cols)
     return group
 
@@ -93,6 +93,7 @@ def make_predictions(data,predictors):
     preds = random_forest.predict(test[predictors])
     combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
     precision = precision_score(test["target"],preds)
+    print(combined)
     return combined,precision
 
 def main():
@@ -123,14 +124,20 @@ def main():
     }
     mapping = MissingDict(**maps_values)
     combined["new_team"] = combined["team"].map(mapping)
-    merged = combined.merge(combined, left_on=["date","new_team"],right_on=["date", "opponent"])
-    
+    combined["new_opponent"] = combined["opponent"].map(mapping)
+
+    merged = combined.merge(
+        combined, 
+        left_on=["date","new_team"], 
+        right_on=["date","new_opponent"]
+    )
     merged_csv = merged.to_csv()
     with open ("predictions.csv","w") as outfile:
         outfile.write(merged_csv)
 
 def get_prediction(home,away):
     df = pd.read_csv('predictions.csv')
+    print(df["new_team_x"].value_counts())
     match = df[(df['new_team_x'] == home) & (df['new_team_y'] == away)]
     prediction = match['prediction_x']
     prediction = prediction.to_string(index = False)
