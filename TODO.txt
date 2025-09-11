@@ -1,3 +1,0 @@
-- read data for every team from API - will take time - 20 teams - 2 calls for every team  -- can also use matches.csv to extract some data - saving API calls
-- write data to csv -- don't have to call api every time - can check if exists
-- use data from csv for ML
