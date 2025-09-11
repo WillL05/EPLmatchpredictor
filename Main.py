@@ -93,7 +93,6 @@ def make_predictions(data,predictors):
     preds = random_forest.predict(test[predictors])
     combined = pd.DataFrame(dict(actual = test["target"],prediction = preds))
     precision = precision_score(test["target"],preds)
-    print(combined)
     return combined,precision
 
 def main():
@@ -150,4 +149,4 @@ def get_prediction(home,away):
 
 #web_scraping()
 main()
-print(get_prediction("Manchester City","Tottenham"))
+print(get_prediction("Tottenham","Bournemouth"))
