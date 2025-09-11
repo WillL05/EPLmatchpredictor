@@ -140,9 +140,7 @@ def get_prediction(home,away):
     df = pd.read_csv('predictions.csv')
     
     match = df[(df['new_team_x'] == home) & (df['new_opponent_x'] == away)]
-    print(match)
     match = match[match['venue_code_x'] == 1]
-    print(match)
     prediction = match['prediction_x']
     prediction = prediction.to_string(index = False)
     if prediction == "0":
