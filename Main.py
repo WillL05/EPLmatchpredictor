@@ -149,4 +149,4 @@ def get_prediction(home,away):
 
 #web_scraping()
 main()
-print(get_prediction("Tottenham","Bournemouth"))
+# print(get_prediction("Tottenham","Bournemouth"))

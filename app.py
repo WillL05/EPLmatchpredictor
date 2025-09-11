@@ -1,33 +1,38 @@
 from flask import Flask, render_template, request
+from Main import *
 
 app = Flask(__name__)
 
 # Form
 TEAMS = [
-    "Arsenal",
-    "Aston Villa",
-    "AFC Bournemouth",
-    "Brentford",
-    "Brighton & Hove Albion",
-    "Chelsea",
-    "Crystal Palace",
-    "Everton",
-    "Fulham",
-    "Ipswich Town",
-    "Leicester City",
-    "Liverpool",
-    "Manchester City",
-    "Manchester United",
-    "Newcastle United",
-    "Nottingham Forest",
-    "Southampton",
-    "Tottenham Hotspur",
-    "West Ham United",
-    "Wolverhampton Wanderers"
+    'Arsenal',
+    'Aston Villa',
+    'Bournemouth',
+    'Brentford',
+    'Brighton and Hove Albion',
+    'Chelsea',
+    'Crystal Palace',
+    'Everton',
+    'Fulham',
+    'Ipswich Town',
+    'Leicester City',
+    'Liverpool',
+    'Manchester City',
+    'Manchester United',
+    'Newcastle United',
+    'Nottingham Forest',
+    'Southampton',
+    'Tottenham Hotspur',
+    'West Ham United',
+    'Wolverhampton Wanderers'
 ]
 
 def match_sim(t1, t2):
-    return "hello"
+    if t1 != t2:
+        prediction = get_prediction(t1, t2)
+        return prediction
+    
+    return "Error: Please select different teams"
 
 @app.route("/", methods=["GET","POST"])
 def index():

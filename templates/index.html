@@ -5,33 +5,30 @@
 
 {% block content %}
 
-<form id="team_form" method="POST">
-  <div class="team_dropdown" id="team1">
-    <label for="team1">Select a team</label>
+<form id="team-form" method="POST">
+  <div class="team-dropdown" id="team1">
     <select name="team1" id="team1" required>
-      <option value="">Choose one</option>
+      <option value="">Select a team</option>
       {% for team in teams %}
-      <option value="{{ team }}">{{team}}</option>
+      <option value="{{ team }}">{{ team }}</option>
       {% endfor %}
     </select>
   </div>
 
-  <div class="team_dropdown" id="team2">
-    <label for="team2">Select a team</label>
-    <select name="team2" id="team2" required>
-      <option value="">Choose one</option>
-      {% for team in teams %}
-      <option value="{{ team }}">{{team}}</option>
-      {% endfor %}
-    </select>
-  </div>
-
-  <div class="result">
-    <button type="submit">VS</button>
+  <div id="result">
+    <button id="result-btn" type="submit">VS</button>
     {% if result %}
-    <h2>Result:</h2>
-    <p>{{ result }}</p>
+    <p id="result-text">{{ result }}</p>
     {% endif %}
+  </div>
+
+  <div class="team-dropdown" id="team2">
+    <select name="team2" id="team2" required>
+      <option value="">Select a team</option>
+      {% for team in teams %}
+      <option value="{{ team }}">{{ team }}</option>
+      {% endfor %}
+    </select>
   </div>
 </form>
 

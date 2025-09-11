@@ -58,94 +58,37 @@ body .content {
   justify-content: center;
 }
 
-#predictor {
+#team-form {
   display: flex;
-  height: auto;
-  /* border: solid 2px rgb(255, 255, 255); */
-  margin: auto;
 }
 
-.team {
-  flex-grow: 0;
-  flex-shrink: 1;
-  height: 350px;
-  width: 300px;
-  background-color: rgba(255, 255, 255, 0.051);
-  border-bottom-left-radius: 5%;
-  border-bottom-right-radius: 5%;
+@media screen and (max-width: 900px) {
+  #team-form {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 100px;
+  }
+
+  .team-dropdown > select {
+    text-align: center;
+    width: inherit;
+  }
 }
 
-.team .dropdown {
-  width: inherit;
-  position: relative;
-}
-
-.dropdown-btn {
-  width: inherit;
-  height: 50px;
-  border: none;
-  background-color: rgba(255, 255, 255, 0.077);
-  color: white;
-  font-family: "Josefin Sans";
-  font-size: 1.3rem;
-  font-weight: normal;
-  text-shadow: 1px 1px 3px black;
-}
-
-.dropdown-list {
-  opacity: 0;
-  transition: opacity 150ms ease-in-out;
-  pointer-events: none;
-  margin: 0;
-  position: absolute;
-  padding: 0;
-  width: 100%;
-  height: 400px;
-  overflow-y: scroll;
-  scrollbar-width: thin;
+#result {
   display: flex;
   flex-direction: column;
-  object-fit: contain;
-  background-color: #ffffff28;
-  list-style: none;
-  text-align: center;
-  color: white;
-  font-family: "Josefin Sans";
-  font-weight: lighter;
-  font-size: 1.3rem;
-  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.054);
-}
-
-.dropdown-list button {
-  transition: text-shadow 100ms ease-in-out;
-  padding: 10px 0;
-  background-color: transparent;
-  border-color: transparent;
-  color: white;
-  font-family: "Josefin Sans";
-  font-weight: lighter;
-  font-size: 1.2rem;
-}
-
-.dropdown-list button:hover {
-  text-shadow: 0 0 1px white;
-  background-color: #ffffff28;
-}
-
-.dropdown.active > .dropdown-btn + .dropdown-list {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.vs {
-  padding: 0;
-  margin: 0;
-  display: flex;
   align-items: center;
-  padding: 0 50px;
+  gap: 20px;
+  flex-shrink: 1;
+  max-width: 500px;
+  width: 500px;
 }
 
-.vs > button {
+#result-btn {
+  margin: 0;
   font-size: 4rem;
   font-family: "Audiowide";
   color: white;
@@ -153,6 +96,30 @@ body .content {
   border-color: transparent;
 }
 
-.vs > button:hover {
+#result-btn:hover {
   text-shadow: 0 0 6px white;
+}
+
+#result-text {
+  margin: 0;
+  font-family: "Josefin Sans";
+  text-align: center;
+  font-size: 2rem;
+  line-height: 40px;
+}
+
+.team-dropdown {
+  flex-shrink: 1;
+}
+
+.team-dropdown > select {
+  height: 50px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.077);
+  color: white;
+  font-family: "Josefin Sans";
+  font-size: 1.3rem;
+  font-weight: normal;
+  padding-right: 20px;
+  padding-left: 20px;
 }
