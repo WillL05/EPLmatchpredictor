@@ -109,7 +109,7 @@ def main():
     matches_rolling.index = range(matches_rolling.shape[0])
     predictors = ["venue_code","opponent_code","hour","day_code","target"]
     combined,precision = make_predictions(matches_rolling,predictors+new_cols)
-    combined = combined.merge(matches_rolling[["date","team","opponent","result"]],left_index=True,right_index=True)
+    combined = combined.merge(matches_rolling[["date","team","opponent","result","venue_code"]],left_index=True,right_index=True)
     class MissingDict(dict):
         __missing__ = lambda self, key: key
     maps_values = {
@@ -138,8 +138,11 @@ def main():
 
 def get_prediction(home,away):
     df = pd.read_csv('predictions.csv')
-    print(df["new_team_x"].value_counts())
-    match = df[(df['new_team_x'] == home) & (df['new_team_y'] == away)]
+    
+    match = df[(df['new_team_x'] == home) & (df['new_opponent_x'] == away)]
+    print(match)
+    match = match[match['venue_code_x'] == 1]
+    print(match)
     prediction = match['prediction_x']
     prediction = prediction.to_string(index = False)
     if prediction == "0":
@@ -149,4 +152,4 @@ def get_prediction(home,away):
 
 #web_scraping()
 main()
-print(get_prediction("West Ham","Tottenham"))
+print(get_prediction("Manchester City","Tottenham"))
